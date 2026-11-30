@@ -1,114 +1,116 @@
 {
- "date": "2026-11-27T16:20:40.066Z",
- "dureeS": 37,
+ "date": "2026-11-30T08:20:45.376Z",
+ "dureeS": 34,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "PRUDENT",
  "regimeApplique": "PRUDENT",
- "resume_marche": "Le CAC 40 progresse de 0,76 % a 8170,55 points dans l'attente du verdict de S&P sur la note de la France, tandis que la largeur de marche reste FAIBLE avec seulement 43,4 % des 122 valeurs au-dessus de leur SMA200. Ce decalage entre la hausse de l'indice et une participation etroite impose le regime PRUDENT. Le portefeuille etant deja au plafond de 8 lignes pour 53,8 % investis (valorisation 10066,14 EUR, cash 4653,40 EUR) et toutes les theses etant intactes, aucun achat ni vente n'est requis.",
+ "resume_marche": "Le CAC 40 progresse de +0,59 % a 8204,41 points en debut de seance, soutenu par le rebond des valeurs technologiques, mais la largeur de marche reste partagee avec seulement 45,1 % des 122 valeurs au-dessus de leur SMA200. Par ailleurs, les actualites font etat d'une entree en recession technique en France et d'une surveillance des taux avant les donnees d'inflation, justifiant un regime PRUDENT. Le portefeuille est au complet (8 lignes sur 8 autorisees, 53,8 % investis) et aucune opportunite ne justifie de rotation.",
  "signaux": [
+  {
+   "symbole": "AI.PA",
+   "action": "CONSERVER",
+   "confiance": 85,
+   "justification": "Cours a 192,84 EUR (+9,3 % vs PMC 176,44 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,47 %, chg126d +15,66 %, ecart_sma200_pct +13,79 %, rsi14 a 58,9) et volatilite faible a 13,9 %. La these est renforcee par Deutsche Bank qui releve son objectif de 203 a 212 EUR (Zonebourse), l'objectif du portefeuille a 202,1 EUR restant devant.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": "Cassure en cloture sous le stop a 161,50 EUR ou retournement sous la SMA200 a 169,47 EUR."
+  },
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 85,
-   "justification": "Cours a 36,12 EUR (+0,06 % sur 1j, +4,51 % sur 20j, +19,37 % sur 126j), sur son plus haut a 52 semaines, en tendance HAUSSE_CONFIRMEE (+2,28 % de pente, ecart SMA200 +11,60 %) avec un RSI14 a 69,4. L'approbation du partenariat avec Japan Post Insurance portant sur 3000 MdJPY de provisions valide la these (+4,4 % de plus-value latente vs objectif 39,63 EUR).",
-   "prix_entree": 36.12,
+   "justification": "Cours a 36,16 EUR (+4,5 % vs PMC 34,60 EUR), sur son plus haut 52 semaines (dist_plus_haut_52s_pct 0 %), en tendance HAUSSE_CONFIRMEE (pente +2,27 %, chg126d +18,4 %, rsi14 a 65,7) avec des signaux haussiers intacts selon Boursorama.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 31,70 EUR ou remise en cause de l'accord avec Japan Post Insurance."
-  },
-  {
-   "symbole": "AI.PA",
-   "action": "CONSERVER",
-   "confiance": 84,
-   "justification": "Cours a 192,16 EUR (+0,97 % sur 1j, +6,22 % sur 20j, +16,34 % sur 126j) a 0,60 % de son plus haut 52 semaines, en tendance HAUSSE_CONFIRMEE (+2,48 % de pente, ecart SMA200 +13,52 %) avec un RSI14 sain a 59,5 et une volatilite faible de 14 %. Malgre l'annonce d'un plan social a Grenoble, le titre reste solide (+8,9 % de gain latent vs objectif 202,10 EUR).",
-   "prix_entree": 192.16,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 161,50 EUR ou retournement sous la SMA200 (169,27 EUR)."
+   "invalidation": "Cassure sous le stop a 31,70 EUR ou sous la SMA200 a 32,40 EUR."
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
-   "confiance": 83,
-   "justification": "Cours a 20,32 EUR (-0,10 % sur 1j, +2,73 % sur 20j, +11,71 % sur 126j) en tendance HAUSSE_CONFIRMEE (+1,98 % de pente, ecart SMA200 +8,24 %) avec un RSI14 a 55,3 et une volatilite tres basse de 13,3 %. La position affiche +8,4 % de gain latent en direction de l'objectif a 21,47 EUR.",
-   "prix_entree": 20.32,
+   "confiance": 84,
+   "justification": "Cours a 20,42 EUR (+9,0 % vs PMC 18,74 EUR) en tendance HAUSSE_CONFIRMEE (pente +1,94 %, chg126d +12,2 %, ecart_sma200_pct +8,69 %, rsi14 a 55,8) avec une volatilite tres moderee de 13,3 % sous l'objectif de 21,47 EUR.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 17,50 EUR ou sous la SMA200 (18,77 EUR)."
+   "invalidation": "Cloture sous le stop de 17,50 EUR."
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Cours a 222,60 EUR (+0,72 % sur 1j, +13,98 % sur 63j, +21,18 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,01 % de pente, ecart SMA200 +19,57 %) avec un RSI14 detendu a 45,7. La note de Goldman Sachs dans Les Echos soutenant la poursuite du rally sur la sante conforte la these malgre un leger repli (-0,9 % latent).",
-   "prix_entree": 222.6,
+   "justification": "Cours a 222,40 EUR (-1,0 % vs PMC 224,70 EUR) en consolidation saine au sein d'une tendance HAUSSE_CONFIRMEE (pente +2,08 %, chg63d +12,38 %, chg126d +24,32 %, ecart_sma200_pct +19,31 %, rsi14 detendu a 48,7).",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 204,00 EUR ou perte de la SMA50 (217,93 EUR) sur degradation sectorielle."
+   "invalidation": "Cassure sous le stop a 204,00 EUR."
+  },
+  {
+   "symbole": "ENX.PA",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "justification": "Cours a 173,60 EUR (+7,4 % vs PMC 161,64 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,26 %, chg126d +23,91 %, ecart_sma200_pct +14,28 %). Malgre un rsi14 eleve a 72,3 (SURACHAT), Boursorama confirme des signaux haussiers intacts vers l'objectif de 185,15 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": "Cloture sous le stop a 149,00 EUR ou sous la SMA200 a 151,90 EUR."
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Cours a 93,55 EUR (+1,80 % sur 1j, +2,63 % sur 20j, +10,64 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,10 % de pente, ecart SMA200 +8,36 %) avec un RSI14 a 44,7. L'actualite reste porteuse avec l'entree au capital d'Emergence et les ETF Innovation Awards (+4,5 % latent).",
-   "prix_entree": 93.55,
+   "justification": "Cours a 94,25 EUR (+5,2 % vs PMC 89,56 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,08 %, chg126d +10,69 %, ecart_sma200_pct +9,07 %, rsi14 a 40,7), soutenu par l'annonce dans L'Agefi de l'acceleration de son offre d'ETF en marque blanche.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 83,50 EUR ou sous la SMA200 (86,33 EUR)."
-  },
-  {
-   "symbole": "ENX.PA",
-   "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Cours a 172,80 EUR (+0,76 % sur 1j, +4,41 % sur 5j, +27,81 % sur 126j) en tendance HAUSSE_CONFIRMEE (+3,27 % de pente, ecart SMA200 +13,93 %), avec +6,9 % de gain latent. Le RSI14 a 72,1 signale un SURACHAT a court terme qui invite a la vigilance a l'approche de l'objectif a 185,15 EUR sans invalider la tendance.",
-   "prix_entree": 172.8,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 149,00 EUR ou sous la SMA200 (151,67 EUR)."
+   "invalidation": "Cloture sous le stop a 83,50 EUR."
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 79,
-   "justification": "Cours a 103,05 EUR (+1,48 % sur 1j, +3,69 % sur 20j, +21,24 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,41 % de pente, ecart SMA200 +15,92 %) avec un RSI14 neutre a 50,4 et une volatilite maitrisee (20,7 %). Le titre repasse au-dessus de son prix moyen d'achat (+0,7 % latent) vers l'objectif de 117,24 EUR.",
-   "prix_entree": 103.05,
+   "justification": "Cours a 101,95 EUR (-0,4 % vs PMC 102,36 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,59 %, chg126d +16,59 %, ecart_sma50_pct +1,83 %, ecart_sma200_pct +14,28 %) avec un rsi14 detendu a 41,4 preservant la these vers 117,24 EUR.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 94,50 EUR."
+   "invalidation": "Cloture sous le stop a 94,50 EUR."
   },
   {
    "symbole": "TTE.PA",
    "action": "CONSERVER",
-   "confiance": 73,
-   "justification": "Cours a 78,60 EUR (+0,31 % sur 1j, -7,99 % sur 20j, +1,58 % sur 126j) avec un RSI14 a 49,3. Bien que l'actualite note un titre bride sous ses moyennes courtes (ecart SMA20 -1,62 %, ecart SMA50 -1,41 %), la tendance de fond reste HAUSSE_CONFIRMEE (+2,49 % de pente, ecart SMA200 +3,54 %) avec +2,5 % de gain latent.",
-   "prix_entree": 78.6,
+   "confiance": 75,
+   "justification": "Cours a 79,38 EUR (+3,5 % vs PMC 76,72 EUR, chg1d +1,04 %) en tendance HAUSSE_CONFIRMEE (pente +2,41 %, ecart_sma200_pct +4,47 %, rsi14 a 55,2) avec la finalisation de l'acquisition du projet solaire Steeple de 450 MW au Royaume-Uni (energynews.pro).",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 70,50 EUR ou perte nette de la SMA200 (75,92 EUR)."
+   "invalidation": "Cloture sous le stop a 70,50 EUR."
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [],
+ "fluxEnEchec": [
+  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Azonebourse.com%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+ ],
  "meriques": {
-  "ageJours": 74,
-  "nbPassages": 188,
-  "equity": 10066.14,
-  "perfPct": 0.66,
-  "cacPerfPct": 0.65,
-  "alphaPct": 0.01,
+  "ageJours": 77,
+  "nbPassages": 189,
+  "equity": 10081.98,
+  "perfPct": 0.82,
+  "cacPerfPct": 1.07,
+  "alphaPct": -0.25,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.53,
+  "sharpe": 0.63,
   "expositionPct": 53.8,
   "trades": {
    "nbAchats": 19,
@@ -130,9 +132,9 @@
   "signaux": {
    "achats": {
     "nb": 19,
-    "nbEvalues": 14,
-    "tauxReussitePct": 64.3,
-    "alphaMoyen1mPct": 1.2,
+    "nbEvalues": 17,
+    "tauxReussitePct": 64.7,
+    "alphaMoyen1mPct": 0.19,
     "alphaMoyen1sPct": -0.54
    },
    "ventes": {
@@ -145,22 +147,22 @@
    "calibration": [
     {
      "tranche": "70-79",
-     "nb": 9,
-     "tauxReussitePct": 66.7,
-     "alphaMoyenPct": 2.4
+     "nb": 10,
+     "tauxReussitePct": 70,
+     "alphaMoyenPct": 2.36
     },
     {
      "tranche": "80-100",
-     "nb": 5,
-     "tauxReussitePct": 60,
-     "alphaMoyenPct": -0.97
+     "nb": 7,
+     "tauxReussitePct": 57.1,
+     "alphaMoyenPct": -2.91
     }
    ]
   },
   "verdict": {
    "etat": "PAS_ENCORE_CONCLUANT",
    "raisons": [
-    "il faut 90 jours de recul (actuellement 74)",
+    "il faut 90 jours de recul (actuellement 77)",
     "il faut 20 positions soldees (actuellement 11)"
    ],
    "criteres": {
@@ -173,7 +175,7 @@
   }
  },
  "stats": {
-  "equity": 10066.14,
+  "equity": 10081.98,
   "cash": 4653.4,
   "nbPositions": 8
  }
