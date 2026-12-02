@@ -1,114 +1,119 @@
 {
- "date": "2026-12-01T16:20:43.258Z",
- "dureeS": 47,
+ "date": "2026-12-02T08:20:47.097Z",
+ "dureeS": 45,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 progresse de +0,67 % a 8 204,83 points, soutenu notamment par les semi-conducteurs selon Ideal Investisseur, malgre des inquietudes budgetaires a Paris (Bourse Direct) et un indice PMI manufacturier americain sous les attentes en novembre (Zonebourse Suisse). La largeur de marche reste toutefois partagee (45,9 % des 122 valeurs au-dessus de leur SMA200, etat PARTAGEE), ce qui invite a la selectivite. Le portefeuille etant deja investi sur le plafond de 8 lignes en tendance HAUSSE_CONFIRMEE avec 4 653,40 EUR de liquidites (part investie 54,1 %), la gestion consiste a conserver les theses valides sans initier de nouvel achat.",
+ "resume_marche": "Le CAC 40 progresse de +0,49 % a 8257,78 points en debut de seance, dans un contexte europeen prudent mais constructif malgre les tensions evoquees sur le petrole, l'IA et le budget. La largeur de marche reste PARTAGEE avec 45,1 % des 122 valeurs au-dessus de leur SMA200, ce qui invite a privilegier la selectivite et les tendances haussieres deja confirmees. Le portefeuille etant deja investi sur 8 lignes (le maximum autorise) pour 54,1 % de sa valorisation (10140,18 EUR) et les theses en cours demeurant valides, aucune rotation ni nouvel achat ne s'impose.",
  "signaux": [
-  {
-   "symbole": "SCR.PA",
-   "action": "CONSERVER",
-   "confiance": 85,
-   "justification": "Cours a 36,56 EUR (+0,61 % ce jour, +6,40 % sur 20j, +21,22 % sur 126j), soit +5,7 % par rapport au PMC de 34,60 EUR et sur son plus haut 52 semaines (36,56 EUR). La tendance reste HAUSSE_CONFIRMEE (pente +2,26 %, ecart SMA200 +12,71 %, RSI14 a 68,1, volatilite basse a 17,6 %) et ABC Bourse souligne que le reassureur retrouve ses sommets de 2020 avant son nouveau plan strategique, validant la pour",
-   "prix_entree": 36.56,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure cloturee sous le stop a 31,70 EUR ou sous la SMA200 (32,44 EUR)."
-  },
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
-   "confiance": 84,
-   "justification": "Cours a 191,76 EUR (-0,27 % ce jour, +5,04 % sur 20j, +15,95 % sur 126j), soit un gain de +8,7 % sur le PMC de 176,44 EUR, avec une faible volatilite de 14,0 % et un RSI14 detendu a 48,3. La tendance demeure HAUSSE_CONFIRMEE (pente +2,47 %, ecart SMA200 +13,02 %) ; malgré un reflux apres le franchissement de 193,32 EUR (Ideal Investisseur) et la suppression annoncee de 51 postes dans une filiale (",
-   "prix_entree": 191.76,
+   "confiance": 85,
+   "justification": "Cours a 192,72 EUR (+9,2 % vs PMC 176,44 EUR), a seulement -0,31 % de son plus haut 52 semaines, en tendance HAUSSE_CONFIRMEE (pente +2,47 %, ecart SMA200 +13,59 %, chg126d +16,53 %) avec une faible volatilite de 13,9 % et un RSI14 sain a 52,3. L'actualite du jour confirme la dynamique de croissance externe avec la prise de controle de Lumiar Healthcare.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous la SMA50 (179,35 EUR) ou sous le stop fixe a 161,50 EUR."
+   "invalidation": null
   },
   {
-   "symbole": "DIM.PA",
+   "symbole": "SCR.PA",
    "action": "CONSERVER",
-   "confiance": 83,
-   "justification": "Cours a 230,00 EUR (+2,86 % ce jour, +2,95 % sur 20j, +28,21 % sur 126j), soit +2,4 % sur le PMC de 224,70 EUR et sur son plus haut 52 semaines. Apres avoir bute sur la resistance des 228,60 EUR en matinee (Ideal Investisseur), le titre cloture au-dessus en tendance HAUSSE_CONFIRMEE (pente +2,19 %, ecart SMA200 +23,20 %, RSI14 sain a 53,7), maintenant la trajectoire vers 257,37 EUR.",
-   "prix_entree": 230,
+   "confiance": 84,
+   "justification": "Cours a 36,42 EUR (+5,3 % vs PMC 34,60 EUR), inscrivant un nouveau plus haut 52 semaines (dist_plus_haut_52s_pct 0 %), en tendance HAUSSE_CONFIRMEE (pente +2,26 %, ecart SMA200 +12,28 %, chg126d +20,76 %) avec un RSI14 a 66,9 et une volatilite maitrisee de 17,5 %. La presse souligne ce retour sur les sommets avant le prochain plan strategique.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous la SMA20 (224,16 EUR) suivie d une rupture de la SMA50 (218,84 EUR) ou du stop a 204,00 EUR."
+   "invalidation": null
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
-   "confiance": 82,
-   "justification": "Cours a 20,42 EUR (+0,10 % ce jour, +3,24 % sur 20j, +11,83 % sur 126j), en gain de +9,0 % par rapport au PMC de 18,74 EUR, a seulement -1,26 % du plus haut 52 semaines (20,68 EUR). La tendance est HAUSSE_CONFIRMEE (pente +1,92 %, ecart SMA200 +8,62 %) avec un RSI14 a 54,7 et une volatilite tres reduite de 13,3 %, justifiant de laisser courir vers l objectif de 21,47 EUR.",
-   "prix_entree": 20.42,
+   "confiance": 83,
+   "justification": "Cours a 20,54 EUR (+9,6 % vs PMC 18,74 EUR), proche de son plus haut 52 semaines (-0,68 %), en tendance HAUSSE_CONFIRMEE (pente +1,92 %, ecart SMA200 +9,25 %, chg63d +10,25 %). Le titre reste tres regulier avec un RSI14 a 58,0 et la plus faible volatilite du portefeuille a 13,4 %.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Rupture en cloture de la SMA200 (18,80 EUR) ou du stop a 17,50 EUR."
+   "invalidation": null
+  },
+  {
+   "symbole": "TTE.PA",
+   "action": "CONSERVER",
+   "confiance": 81,
+   "justification": "Cours en hausse de +2,35 % ce jour a 81,00 EUR (+5,6 % vs PMC 76,72 EUR, +4,27 % sur 5 jours), en tendance HAUSSE_CONFIRMEE (pente +2,33 %, ecart SMA200 +6,50 %) avec un RSI14 a 56,9. L'actualite du 02/12 valide la strategie du groupe via la signature d'un accord d'acquisition d'actifs solaires d'Enerparc en Allemagne.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Cours a 96,50 EUR (+1,21 % ce jour, +5,41 % sur 5j, +13,40 % sur 126j), soit +7,7 % sur le PMC de 89,56 EUR et a -1,13 % du plus haut 52 semaines (97,60 EUR). Le titre evolue en tendance HAUSSE_CONFIRMEE (pente +2,09 %, ecart SMA200 +11,54 %, RSI14 a 46,8), sans nouvelle negative sur le dossier, ce qui soutient le maintien vers 102,58 EUR.",
-   "prix_entree": 96.5,
+   "justification": "Cours a 96,10 EUR (+7,3 % vs PMC 89,56 EUR), en progression de +4,97 % sur 5 jours et +3,78 % sur 20 jours, a -1,54 % de son plus haut 52 semaines. La tendance reste HAUSSE_CONFIRMEE (pente +2,09 %, ecart SMA200 +11,08 %, chg126d +12,93 %) avec un RSI14 detendu a 45,5 laissant du potentiel vers l'objectif de 102,58 EUR.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous la SMA50 (91,50 EUR) ou sous le stop a 83,50 EUR."
+   "invalidation": null
+  },
+  {
+   "symbole": "DIM.PA",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "justification": "Cours en hausse de +2,06 % a 228,20 EUR (+1,6 % vs PMC 224,70 EUR), testant la resistance des 228,60 EUR mentionnee dans l'actualite (-0,17 % du plus haut 52 semaines). La tendance demeure HAUSSE_CONFIRMEE (pente +2,19 %, ecart SMA200 +22,24 %, chg126d +27,20 %) avec un RSI14 equilibre a 51,7.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 79,
-   "justification": "Cours a 176,60 EUR (+1,03 % ce jour, +4,56 % sur 5j, +24,19 % sur 126j), soit +9,3 % sur le PMC de 161,64 EUR, proche du plus haut 52 semaines (178,10 EUR) et de l objectif (185,15 EUR). Malgre un RSI14 en zone de surachat a 70,7, la tendance reste solidement HAUSSE_CONFIRMEE (pente +3,27 %, ecart SMA200 +16,06 %) sans signal de retournement baissier.",
-   "prix_entree": 176.6,
+   "justification": "Cours a 175,90 EUR (+8,8 % vs PMC 161,64 EUR), en hausse de +4,14 % sur 5 jours et a -1,24 % de son plus haut 52 semaines, dans une tendance HAUSSE_CONFIRMEE soutenue (pente +3,27 %, ecart SMA200 +15,60 %, chg126d +23,70 %). Le RSI14 s'approche toutefois de la zone de surachat a 69,8, ce qui justifie de conserver sans renforcer.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Retour en cloture sous la SMA20 (168,46 EUR) ou sous le stop a 149,00 EUR."
-  },
-  {
-   "symbole": "TTE.PA",
-   "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Cours a 80,46 EUR (+1,67 % ce jour, +3,58 % sur 5j, +4,03 % sur 126j), en gain de +4,9 % sur le PMC de 76,72 EUR, repasse au-dessus des SMA20 (79,56 EUR) et SMA50 (79,78 EUR). En tendance HAUSSE_CONFIRMEE (pente +2,32 %, ecart SMA200 +5,79 %, RSI14 a 54,8) et soutenu par des avancees operationnelles citees ce jour (parc eolien Centre Manche 2, cooperation methane, projet blockchain avec l AMF), le",
-   "prix_entree": 80.46,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure cloturee sous la SMA200 (76,05 EUR) ou sous le stop a 70,50 EUR."
+   "invalidation": null
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 76,
-   "justification": "Cours a 101,85 EUR (+0,49 % ce jour, +0,69 % sur 20j, +15,76 % sur 126j), legerement sous le PMC de 102,36 EUR (-0,5 %). Le titre reste soutenu par sa SMA50 (100,19 EUR, ecart +1,65 %) et une tendance HAUSSE_CONFIRMEE (pente +2,66 %, ecart SMA200 +13,99 %), avec un RSI14 detendu a 38,6 et une volatilite moderee de 20,6 % n invalidant pas la these vers 117,24 EUR.",
-   "prix_entree": 101.85,
+   "justification": "Cours a 101,80 EUR (+0,44 % ce jour, -0,5 % vs PMC 102,36 EUR), maintenant son rebond au-dessus de sa SMA50 (ecart +1,60 %) et de sa SMA200 (+13,94 %) malgre un RSI14 detendu a 38,4. La tendance de fond reste HAUSSE_CONFIRMEE (pente +2,66 %, chg126d +15,71 %) et le stop a 94,50 EUR n'est pas menace.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture nette sous la SMA50 (100,19 EUR) puis sous le stop a 94,50 EUR."
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [],
+ "fluxEnEchec": [
+  "HTTP 429 sur https://news.google.com/rss/search?q=bourse%20Paris%20actions%20France%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Aboursorama.com%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Getlink%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Amundi%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+ ],
  "meriques": {
-  "ageJours": 78,
-  "nbPassages": 198,
-  "equity": 10139.98,
+  "ageJours": 79,
+  "nbPassages": 199,
+  "equity": 10140.18,
   "perfPct": 1.4,
-  "cacPerfPct": 1.07,
-  "alphaPct": 0.33,
+  "cacPerfPct": 1.72,
+  "alphaPct": -0.32,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.97,
+  "sharpe": 0.96,
   "expositionPct": 54.1,
   "trades": {
    "nbAchats": 19,
@@ -160,7 +165,7 @@
   "verdict": {
    "etat": "PAS_ENCORE_CONCLUANT",
    "raisons": [
-    "il faut 90 jours de recul (actuellement 78)",
+    "il faut 90 jours de recul (actuellement 79)",
     "il faut 20 positions soldees (actuellement 11)"
    ],
    "criteres": {
@@ -173,7 +178,7 @@
   }
  },
  "stats": {
-  "equity": 10139.98,
+  "equity": 10140.18,
   "cash": 4653.4,
   "nbPositions": 8
  }
