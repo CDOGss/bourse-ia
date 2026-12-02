@@ -1,115 +1,117 @@
 {
- "date": "2026-12-02T14:20:45.899Z",
- "dureeS": 40,
+ "date": "2026-12-02T16:20:46.773Z",
+ "dureeS": 38,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 progresse de 1,41 % a 8333,7 points ce 2 decembre, porte notamment par Airbus (+5,16 %) et TotalEnergies (+2,06 %). Malgre ce rebond de l'indice, la largeur de marche reste partagee avec 47,5 % des 122 valeurs au-dessus de leur SMA200 (etat PARTAGEE). Le portefeuille affiche 8 positions ouvertes pour 54,3 % de part investie et toutes restent solidement orientees en tendance HAUSSE_CONFIRMEE, sans motif d'arbitrage.",
+ "resume_marche": "Le CAC 40 progresse de 1,91 % a 8 374,71 points, porte notamment par Airbus (+6,08 %), mais la largeur de marche demeure PARTAGEE avec 47,5 % des 122 valeurs au-dessus de leur SMA200. Les actualites ne montrent pas de risque systemique malgre un chomage en zone euro a 6,6 %, ce qui justifie un regime NORMAL. Le portefeuille etant deja au plafond de 8 lignes toutes en plus-value et en tendance HAUSSE_CONFIRMEE, la gestion consiste a conserver les positions ouvertes.",
  "signaux": [
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 85,
-   "justification": "Cours a 192,94 EUR (+9,4 % vs PMC 176,44 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,43 %, ecart_sma200_pct +13,61 %, chg126d +14,56 %) avec un RSI14 neutre a 50,4 et une volatilite faible de 10,9 %. Malgre le blocage sous la resistance des 193,32 EUR et l'avis neutre de JP Morgan cites dans les actualites, la these haussiere vers l'objectif de 202,1 EUR reste intacte.",
+   "justification": "Cours a 193,74 EUR (+0,89 % sur la seance, +3,41 % sur 20j) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,44 %, ecart_sma200_pct +14,07 %), avec un RSI14 a 53,5 et une faible volatilite de 11,2 %. L'annonce ce jour du rachat de Lumiar Healthcare au Bresil renforce la these avant l'objectif a 202,10 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 161,5 EUR ou retournement sous la SMA50 (179,85 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 84,
-   "justification": "Cours a 36,48 EUR (+5,4 % vs PMC 34,6 EUR, chg20d +4,53 %, chg126d +20,95 %) en tendance HAUSSE_CONFIRMEE (pente +2,24 %, ecart_sma200_pct +12,35 %). Le RSI14 a 62,1 et la volatilite moderee de 17,1 % laissent de la marge vers l'objectif de 39,63 EUR.",
+   "justification": "Cours a 36,62 EUR (+0,05 % sur la seance, +4,93 % sur 20j, chg126d +21,42 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,24 %, ecart_sma200_pct +12,78 %) et RSI14 a 64,5 (volatilite 17,0 %). Le titre reste bien oriente vers l'objectif de 39,63 EUR alors que Les Echos soulignent ce jour la presentation de ses ambitions.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 31,7 EUR ou sous la SMA200 (32,47 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 83,
-   "justification": "Cours a 20,62 EUR (+10,0 % vs PMC 18,74 EUR, chg1d +0,49 %, chg20d +3,51 %, chg126d +13,11 %), a seulement -0,29 % du plus haut 52s (20,68 EUR). Tendance HAUSSE_CONFIRMEE (pente +1,89 %, ecart_sma200_pct +9,6 %) avec RSI14 a 56,4 et volatilite basse de 13,3 %, justifiant le maintien vers l'objectif de 21,47 EUR.",
+   "justification": "Cours a 20,78 EUR (+1,27 % sur la seance, +4,32 % sur 20j) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +1,89 %, ecart_sma200_pct +10,45 %) avec un RSI14 a 60,5 et une volatilite tres basse de 13,8 %. Aucune invalidation technique ne remet en cause la poursuite vers l'objectif a 21,47 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 17,5 EUR ou rupture de la SMA200 (18,81 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "TTE.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Cours a 82,13 EUR (+7,1 % vs PMC 76,72 EUR) en nette hausse ce jour (+2,06 %, chg5d +6,28 %) apres l'annonce du rachat d'actifs solaires allemands en faillite relevee par Les Echos. Tendance HAUSSE_CONFIRMEE (pente +2,27 %, ecart_sma200_pct +7,87 %) et RSI14 sain a 56,4 en direction de l'objectif de 87,87 EUR.",
+   "justification": "Cours a 82,40 EUR (+2,40 % sur la seance, +6,63 % sur 5j) en tendance HAUSSE_CONFIRMEE (pente +2,27 %, ecart_sma200_pct +8,22 %) et RSI14 neutre a 57,4. Les actualites du jour sur le rachat d'actifs solaires allemands d'Enerparc soutiennent la trajectoire vers l'objectif a 87,87 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 70,5 EUR ou passage durable sous la SMA200 (76,14 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 81,
-   "justification": "Cours a 98,15 EUR (+9,6 % vs PMC 89,56 EUR, chg1d +1,87 %, chg5d +9,06 %, chg126d +21,7 %) sur son plus haut 52 semaines. La tendance reste HAUSSE_CONFIRMEE (pente +2,08 %, ecart_sma200_pct +13,33 %) avec un RSI14 equilibre a 52,2 vers l'objectif de 102,58 EUR.",
+   "justification": "Cours a 98,80 EUR (+2,54 % sur la seance, +9,78 % sur 5j, chg126d +22,50 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,08 %, ecart_sma200_pct +14,07 %) avec un RSI14 equilibre a 53,8. Le dossier conserve son potentiel haussier jusqu'a l'objectif a 102,58 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 83,5 EUR ou sous la SMA200 (86,61 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Cours a 227,6 EUR (+1,3 % vs PMC 224,7 EUR, chg5d +4,69 %, chg126d +28,08 %) en tendance HAUSSE_CONFIRMEE (pente +2,26 %, ecart_sma200_pct +21,77 %). Avec un RSI14 a 56,1 et une volatilite maitrisee de 23,7 %, la trajectoire vers l'objectif de 257,37 EUR demeure valide.",
+   "justification": "Cours a 229,20 EUR (+0,09 % sur la seance, +5,43 % sur 5j, chg126d +28,98 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,27 %, ecart_sma200_pct +22,62 %) et RSI14 a 58,3. La tendance de fond reste solide et laisse une marge importante sous l'objectif a 257,37 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 204 EUR ou sous la SMA50 (219,26 EUR)."
+   "invalidation": null
+  },
+  {
+   "symbole": "PUB.PA",
+   "action": "CONSERVER",
+   "confiance": 79,
+   "justification": "Cours a 104,65 EUR (+2,75 % sur la seance, chg126d +17,72 %) en tendance HAUSSE_CONFIRMEE (pente +2,74 %, ecart_sma200_pct +16,92 %) avec un RSI14 detendu a 48,1. Comme note par Ideal Investisseur aujourd'hui, le titre vise sa resistance des 105,70 EUR sur la route de l'objectif a 117,24 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 176,6 EUR (+9,3 % vs PMC 161,64 EUR, chg5d +5,43 %, chg126d +25,43 %) en tendance HAUSSE_CONFIRMEE (pente +3,28 %, ecart_sma200_pct +15,86 %). Bien que le RSI14 soit en SURACHAT a 74,8, la dynamique porte encore le titre vers l'objectif de 185,15 EUR sans signal de retournement.",
+   "justification": "Cours a 178,20 EUR (+1,37 % sur la seance, +6,39 % sur 5j, chg126d +26,56 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +3,28 %, ecart_sma200_pct +16,90 %). Malgre un RSI14 en SURACHAT a 76,5, la dynamique reste intacte sans atteinte de l'objectif a 185,15 EUR ni signal d'invalidation.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture sous la SMA20 (168,72 EUR) ou sous le stop a 149 EUR."
-  },
-  {
-   "symbole": "PUB.PA",
-   "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Cours a 103,4 EUR (+1,0 % vs PMC 102,36 EUR, chg1d +1,52 %, chg126d +16,31 %) visant la resistance des 105,70 EUR selon Ideal Investisseur. Tendance HAUSSE_CONFIRMEE (pente +2,73 %, ecart_sma200_pct +15,54 %) avec un RSI14 detendu a 43,1 et une volatilite moderee de 17,9 % vers l'objectif de 117,24 EUR.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure en cloture sous le stop a 94,5 EUR ou sous la SMA50 (100,31 EUR)."
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [],
+ "fluxEnEchec": [
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Sartorius%20Stedim%20Biotech%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+ ],
  "meriques": {
   "ageJours": 79,
-  "nbPassages": 202,
-  "equity": 10182.83,
-  "perfPct": 1.83,
-  "cacPerfPct": 2.66,
-  "alphaPct": -0.83,
+  "nbPassages": 203,
+  "equity": 10219.16,
+  "perfPct": 2.19,
+  "cacPerfPct": 3.17,
+  "alphaPct": -0.97,
   "maxDrawdownPct": -4.2,
-  "sharpe": 1.22,
-  "expositionPct": 54.3,
+  "sharpe": 1.42,
+  "expositionPct": 54.5,
   "trades": {
    "nbAchats": 19,
    "nbSolde": 11,
@@ -173,7 +175,7 @@
   }
  },
  "stats": {
-  "equity": 10182.83,
+  "equity": 10219.16,
   "cash": 4653.4,
   "nbPositions": 8
  }
