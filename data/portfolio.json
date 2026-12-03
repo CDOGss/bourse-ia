@@ -14,7 +14,7 @@
    "nom": "Euronext",
    "shares": 4,
    "pmc": 161.64,
-   "price": 172.7,
+   "price": 172.6,
    "stop": 149,
    "target": 185.15,
    "dateAchat": "2026-09-14T12:48:39.173Z",
@@ -26,7 +26,7 @@
    "nom": "Air Liquide",
    "shares": 4,
    "pmc": 176.44,
-   "price": 194.62,
+   "price": 194.66,
    "stop": 161.5,
    "target": 202.1,
    "dateAchat": "2026-10-05T07:20:38.130Z",
@@ -38,7 +38,7 @@
    "nom": "Getlink",
    "shares": 35,
    "pmc": 18.74,
-   "price": 20.74,
+   "price": 20.82,
    "stop": 17.5,
    "target": 21.47,
    "dateAchat": "2026-10-08T07:20:41.027Z",
@@ -50,7 +50,7 @@
    "nom": "TotalEnergies",
    "shares": 9,
    "pmc": 76.72,
-   "price": 81.49,
+   "price": 81.06,
    "stop": 70.5,
    "target": 87.87,
    "dateAchat": "2026-10-08T09:20:41.913Z",
@@ -62,7 +62,7 @@
    "nom": "Amundi",
    "shares": 8,
    "pmc": 89.56,
-   "price": 98.25,
+   "price": 98.9,
    "stop": 83.5,
    "target": 102.58,
    "dateAchat": "2026-10-29T08:20:41.948Z",
@@ -74,7 +74,7 @@
    "nom": "Scor",
    "shares": 20,
    "pmc": 34.6,
-   "price": 35.66,
+   "price": 35.52,
    "stop": 31.7,
    "target": 39.63,
    "dateAchat": "2026-10-30T10:20:41.725Z",
@@ -86,7 +86,7 @@
    "nom": "Publicis Groupe",
    "shares": 6,
    "pmc": 102.36,
-   "price": 103.3,
+   "price": 103.25,
    "stop": 94.5,
    "target": 117.24,
    "dateAchat": "2026-11-06T10:20:39.692Z",
@@ -98,7 +98,7 @@
    "nom": "Sartorius Stedim Biotech",
    "shares": 2,
    "pmc": 224.7,
-   "price": 229.6,
+   "price": 231.6,
    "stop": 204,
    "target": 257.37,
    "dateAchat": "2026-11-16T08:27:11.144Z",
@@ -1593,6 +1593,11 @@
    "date": "2026-12-03T14:20:44.818Z",
    "equity": 10160.19,
    "cac": 8379.8
+  },
+  {
+   "date": "2026-12-03T16:20:50.691Z",
+   "equity": 10164.98,
+   "cac": 8379.17
   }
  ],
  "signaux": [
@@ -25251,7 +25256,14 @@
     "cacChgPct": 3.36,
     "alphaPct": -9.19
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 81.06,
+    "chgPct": -1.75,
+    "cacChgPct": 4.35,
+    "alphaPct": -6.09
+   },
    "solde": null
   },
   {
@@ -25274,7 +25286,14 @@
     "cacChgPct": 3.36,
     "alphaPct": 1.28
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 194.66,
+    "chgPct": 6.91,
+    "cacChgPct": 4.35,
+    "alphaPct": 2.56
+   },
    "solde": null
   },
   {
@@ -25297,7 +25316,14 @@
     "cacChgPct": 3.36,
     "alphaPct": -2.86
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 20.82,
+    "chgPct": 3.58,
+    "cacChgPct": 4.35,
+    "alphaPct": -0.77
+   },
    "solde": null
   },
   {
@@ -25320,7 +25346,14 @@
     "cacChgPct": 3.36,
     "alphaPct": -6.79
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 172.6,
+    "chgPct": 2.31,
+    "cacChgPct": 4.35,
+    "alphaPct": -2.04
+   },
    "solde": null
   },
   {
@@ -25343,7 +25376,14 @@
     "cacChgPct": 3.36,
     "alphaPct": 1.55
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 98.9,
+    "chgPct": 6.69,
+    "cacChgPct": 4.35,
+    "alphaPct": 2.34
+   },
    "solde": null
   },
   {
@@ -25366,7 +25406,14 @@
     "cacChgPct": 3.36,
     "alphaPct": -1.07
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 35.52,
+    "chgPct": 3.92,
+    "cacChgPct": 4.35,
+    "alphaPct": -0.43
+   },
    "solde": null
   },
   {
@@ -25389,7 +25436,14 @@
     "cacChgPct": 3.36,
     "alphaPct": 6.46
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 26.66,
+    "chgPct": 7.24,
+    "cacChgPct": 4.35,
+    "alphaPct": 2.89
+   },
    "solde": null
   },
   {
@@ -25412,7 +25466,14 @@
     "cacChgPct": 3.36,
     "alphaPct": -10.13
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 30,
+    "prix": 39.14,
+    "chgPct": -3.21,
+    "cacChgPct": 4.35,
+    "alphaPct": -7.56
+   },
    "solde": null
   },
   {
@@ -38721,7 +38782,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Scor progresse de 1,69 % à 36,12 EUR (+4,4 % de plus-value latente), inscrivant un plus haut à 52 semaines en tendance HAUSSE_CONFIRMEE (pente +2,28 %, chg126d +19,84 %, écart SMA200 +11,72 %) avec un RSI14 à 68,4 sous la zone de surachat.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 35.52,
+    "chgPct": -1.66,
+    "cacChgPct": 3.11,
+    "alphaPct": -4.77
+   },
    "h1m": null,
    "solde": null
   },
@@ -38737,7 +38805,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Getlink gagne 0,69 % à 20,40 EUR (+8,9 % de gain latent) à seulement 1,35 % de son plus haut 52 semaines, portée par une tendance HAUSSE_CONFIRMEE (pente +2,01 %, écart SMA200 +8,75 %), une faible volatilité de 13,6 % et un RSI14 neutre à 55,6.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 20.82,
+    "chgPct": 2.06,
+    "cacChgPct": 3.11,
+    "alphaPct": -1.05
+   },
    "h1m": null,
    "solde": null
   },
@@ -38753,7 +38828,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Air Liquide avance de 0,84 % à 190,04 EUR (+7,7 % de gain latent) en tendance HAUSSE_CONFIRMEE (pente +2,49 %, chg126d +16,2 %, écart SMA200 +12,4 %, volatilité basse de 14,9 %), soutenue dans les actualités du jour par la poursuite de ses investissements industriels aux États-Unis.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 194.66,
+    "chgPct": 2.43,
+    "cacChgPct": 3.11,
+    "alphaPct": -0.67
+   },
    "h1m": null,
    "solde": null
   },
@@ -38769,7 +38851,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Sartorius Stedim Biotech rebondit de 1,75 % à 221,20 EUR (-1,6 % latent) en tendance HAUSSE_CONFIRMEE (pente +1,91 %, chg126d +25,33 %, écart SMA200 +18,98 %, RSI14 à 44,4), confortée ce 26 novembre par Goldman Sachs qui maintient son avis à l'achat en relevant son objectif de 235 à 265 EUR.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 231.6,
+    "chgPct": 4.7,
+    "cacChgPct": 3.11,
+    "alphaPct": 1.6
+   },
    "h1m": null,
    "solde": null
   },
@@ -38785,7 +38874,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Euronext progresse de 2,03 % à 170,90 EUR (+5,7 % latent) au-dessus de sa SMA20 (168,19 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,30 %, chg126d +25,94 %, écart SMA200 +12,86 %), avec un RSI14 équilibré à 51,6.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 172.6,
+    "chgPct": 0.99,
+    "cacChgPct": 3.11,
+    "alphaPct": -2.11
+   },
    "h1m": null,
    "solde": null
   },
@@ -38801,7 +38897,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Amundi rebondit de 2,50 % à 92,25 EUR (+3,0 % latent) en tendance HAUSSE_CONFIRMEE (pente +2,11 %, écart SMA50 +1,0 %, écart SMA200 +6,95 %, RSI14 à 44,8), tandis que l'actualité du jour mentionne une prise de participation minoritaire au capital d'Emergence.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 98.9,
+    "chgPct": 7.21,
+    "cacChgPct": 3.11,
+    "alphaPct": 4.1
+   },
    "h1m": null,
    "solde": null
   },
@@ -38817,7 +38920,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Publicis Groupe gagne 1,18 % à 102,75 EUR (+0,4 % latent), se maintenant au-dessus de sa SMA20 (102,53 EUR) et de sa SMA50 (99,93 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,41 %, chg126d +20,88 %, RSI14 à 49,2).",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 103.25,
+    "chgPct": 0.49,
+    "cacChgPct": 3.11,
+    "alphaPct": -2.62
+   },
    "h1m": null,
    "solde": null
   },
@@ -38833,7 +38943,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "TotalEnergies reprend 1,59 % à 78,51 EUR (+2,3 % latent) après un repli de 7,20 % sur 20 jours, mais préserve sa tendance HAUSSE_CONFIRMEE (pente +2,59 %, cours au-dessus de la SMA200 à 75,85 EUR soit +3,51 %) avec un RSI14 détendu à 44,9.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-03T16:20:50.691Z",
+    "jours": 7,
+    "prix": 81.06,
+    "chgPct": 3.25,
+    "cacChgPct": 3.11,
+    "alphaPct": 0.14
+   },
    "h1m": null,
    "solde": null
   },
@@ -41905,6 +42022,134 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Getlink cote 20,74 EUR (-0,29 % ce jour, +1,97 % sur 5j) pres de son plus haut 52 semaines (20,80 EUR), en tendance HAUSSE_CONFIRMEE (pente +1,84 %, ecart SMA200 +10,16 %) avec une volatilite tres basse de 11,4 % et un RSI14 a 51,9. La note prudente de Citi (Investing.com) ne remet pas en cause la t",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-AI.PA-0",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "AI.PA",
+   "nom": "Air Liquide",
+   "action": "CONSERVER",
+   "confiance": 85,
+   "prixSignal": 194.66,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 194,66 EUR (+0,69 % sur 1j, +16,06 % sur 126j) sur son plus haut 52 semaines avec un nouveau record historique en seance a 195,12 EUR cite dans l'actualite. Tendance HAUSSE_CONFIRMEE (pente +2,4 %, ecart SMA200 +14,5 %), RSI14 sain a 55 et volatilite faible a 10,4 %.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-TTE.PA-1",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "TTE.PA",
+   "nom": "TotalEnergies",
+   "action": "CONSERVER",
+   "confiance": 84,
+   "prixSignal": 81.06,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Repli modere en seance (-1,45 % a 81,06 EUR, +3,45 % sur 5j) tout en restant au-dessus de ses moyennes mobiles (ecart SMA20 +1,82 %, ecart SMA200 +6,36 %). Tendance HAUSSE_CONFIRMEE (pente +2,22 %), RSI14 detendu a 45,2 et plus-value latente de +5,7 %.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-AMUN.PA-2",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "AMUN.PA",
+   "nom": "Amundi",
+   "action": "CONSERVER",
+   "confiance": 83,
+   "prixSignal": 98.9,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 98,90 EUR (+0,46 % sur 1j, +7,62 % sur 5j) au plus haut sur 52 semaines, offrant un gain latent de +10,4 %. Tendance HAUSSE_CONFIRMEE (pente +2,08 %, ecart SMA200 +14,06 %) avec un RSI14 a 56,1 loin de la zone de surachat.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-DIM.PA-3",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "DIM.PA",
+   "nom": "Sartorius Stedim Biotech",
+   "action": "CONSERVER",
+   "confiance": 83,
+   "prixSignal": 231.6,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 231,60 EUR (+0,26 % sur 1j, +4,80 % sur 5j) sur son plus haut 52 semaines et soutenu par une actualite favorable (JP Morgan a l'achat selon Zonebourse). Tendance HAUSSE_CONFIRMEE (pente +2,38 %, ecart SMA200 +23,72 %) et RSI14 a 60,4.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-SCR.PA-4",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "SCR.PA",
+   "nom": "Scor",
+   "action": "CONSERVER",
+   "confiance": 81,
+   "prixSignal": 35.52,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Repli de 2,84 % a 35,52 EUR qui ramene le titre exactement sur sa SMA20 (ecart -0,01 %) avec un RSI14 a 46,7 et une tendance HAUSSE_CONFIRMEE (ecart SMA200 +9,29 %, pente +2,20 %). Les actualites du jour confirment l'objectif d'accroissement de la rentabilite d'ici 2029 et une croissance maitrisee.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-PUB.PA-5",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "PUB.PA",
+   "nom": "Publicis Groupe",
+   "action": "CONSERVER",
+   "confiance": 79,
+   "prixSignal": 103.25,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Consolidation maitrisee a 103,25 EUR (-1,01 % sur 1j, +0,93 % sur 5j) au contact de la SMA20 (ecart +0,64 %) avec un RSI14 detendu a 41,5. La tendance de fond reste HAUSSE_CONFIRMEE (pente +2,81 %, ecart SMA200 +15,16 %, chg126d +16,22 %).",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-ENX.PA-6",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "ENX.PA",
+   "nom": "Euronext",
+   "action": "CONSERVER",
+   "confiance": 77,
+   "prixSignal": 172.6,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Malgre un recul en seance de 2,82 % a 172,60 EUR releve par Ideal Investisseur, le titre conserve un gain sur 5j (+0,64 %) et reste au-dessus de ses moyennes mobiles (ecart SMA20 +2,32 %, ecart SMA200 +13,06 %). Tendance HAUSSE_CONFIRMEE (pente +3,25 %), RSI14 a 58 et gain latent de +6,8 %.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031620-GET.PA-7",
+   "date": "2026-12-03T16:20:50.691Z",
+   "symbole": "GET.PA",
+   "nom": "Getlink",
+   "action": "CONSERVER",
+   "confiance": 76,
+   "prixSignal": 20.82,
+   "cacAuSignal": 8379.17,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 20,82 EUR (+0,10 % sur 1j, +2,36 % sur 5j) sur son plus haut 52 semaines avec +11,1 % de gain latent, proche de l'objectif a 21,47 EUR. Malgre la prudence de Citi relayee dans l'actualite, les perspectives beneficiaires sont en hausse, la volatilite reste tres basse (11,3 %) et la tendance H",
    "h1s": null,
    "h1m": null,
    "solde": null
