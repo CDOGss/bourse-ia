@@ -14,7 +14,7 @@
    "nom": "Euronext",
    "shares": 4,
    "pmc": 161.64,
-   "price": 176,
+   "price": 174.9,
    "stop": 149,
    "target": 185.15,
    "dateAchat": "2026-09-14T12:48:39.173Z",
@@ -26,7 +26,7 @@
    "nom": "Air Liquide",
    "shares": 4,
    "pmc": 176.44,
-   "price": 194.98,
+   "price": 194.96,
    "stop": 161.5,
    "target": 202.1,
    "dateAchat": "2026-10-05T07:20:38.130Z",
@@ -38,7 +38,7 @@
    "nom": "Getlink",
    "shares": 35,
    "pmc": 18.74,
-   "price": 20.66,
+   "price": 20.76,
    "stop": 17.5,
    "target": 21.47,
    "dateAchat": "2026-10-08T07:20:41.027Z",
@@ -50,7 +50,7 @@
    "nom": "TotalEnergies",
    "shares": 9,
    "pmc": 76.72,
-   "price": 81.95,
+   "price": 81.54,
    "stop": 70.5,
    "target": 87.87,
    "dateAchat": "2026-10-08T09:20:41.913Z",
@@ -62,7 +62,7 @@
    "nom": "Amundi",
    "shares": 8,
    "pmc": 89.56,
-   "price": 98.2,
+   "price": 98.05,
    "stop": 83.5,
    "target": 102.58,
    "dateAchat": "2026-10-29T08:20:41.948Z",
@@ -74,7 +74,7 @@
    "nom": "Scor",
    "shares": 20,
    "pmc": 34.6,
-   "price": 35.92,
+   "price": 35.66,
    "stop": 31.7,
    "target": 39.63,
    "dateAchat": "2026-10-30T10:20:41.725Z",
@@ -98,7 +98,7 @@
    "nom": "Sartorius Stedim Biotech",
    "shares": 2,
    "pmc": 224.7,
-   "price": 229.2,
+   "price": 229.8,
    "stop": 204,
    "target": 257.37,
    "dateAchat": "2026-11-16T08:27:11.144Z",
@@ -1583,6 +1583,11 @@
    "date": "2026-12-03T10:20:53.808Z",
    "equity": 10181.97,
    "cac": 8375.38
+  },
+  {
+   "date": "2026-12-03T12:20:41.806Z",
+   "equity": 10172.1,
+   "cac": 8367.19
   }
  ],
  "signaux": [
@@ -24761,7 +24766,14 @@
     "cacChgPct": 3.8,
     "alphaPct": -11.08
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 81.54,
+    "chgPct": -2.71,
+    "cacChgPct": 4.3,
+    "alphaPct": -7.01
+   },
    "solde": null
   },
   {
@@ -24784,7 +24796,14 @@
     "cacChgPct": 3.8,
     "alphaPct": 0.65
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 194.96,
+    "chgPct": 7.06,
+    "cacChgPct": 4.3,
+    "alphaPct": 2.76
+   },
    "solde": null
   },
   {
@@ -24807,7 +24826,14 @@
     "cacChgPct": 3.8,
     "alphaPct": -3.6
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 20.76,
+    "chgPct": 3.59,
+    "cacChgPct": 4.3,
+    "alphaPct": -0.71
+   },
    "solde": null
   },
   {
@@ -24830,7 +24856,14 @@
     "cacChgPct": 3.8,
     "alphaPct": -8.2
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 174.9,
+    "chgPct": 2.58,
+    "cacChgPct": 4.3,
+    "alphaPct": -1.72
+   },
    "solde": null
   },
   {
@@ -24853,7 +24886,14 @@
     "cacChgPct": 3.8,
     "alphaPct": 0.95
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 98.05,
+    "chgPct": 5.77,
+    "cacChgPct": 4.3,
+    "alphaPct": 1.47
+   },
    "solde": null
   },
   {
@@ -24876,7 +24916,14 @@
     "cacChgPct": 3.8,
     "alphaPct": -2.35
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 35.66,
+    "chgPct": 3.48,
+    "cacChgPct": 4.3,
+    "alphaPct": -0.82
+   },
    "solde": null
   },
   {
@@ -24899,7 +24946,14 @@
     "cacChgPct": 3.8,
     "alphaPct": 7.67
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 26.5,
+    "chgPct": 8.52,
+    "cacChgPct": 4.3,
+    "alphaPct": 4.22
+   },
    "solde": null
   },
   {
@@ -24922,7 +24976,14 @@
     "cacChgPct": 3.8,
     "alphaPct": -8.56
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-03T12:20:41.806Z",
+    "jours": 30,
+    "prix": 38.68,
+    "chgPct": -3.2,
+    "cacChgPct": 4.3,
+    "alphaPct": -7.5
+   },
    "solde": null
   },
   {
@@ -41415,6 +41476,134 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 20,66 EUR (-0,67 % sur 1j, +1,57 % sur 5j, +11,80 % sur 126j), soit +10,2 % vs PMC (18,74 EUR) sous l'objectif de 21,47 EUR. Tendance HAUSSE_CONFIRMEE (pente +1,84 %, ecart SMA200 +9,74 %), RSI14 neutre a 49,4 et tres faible volatilite (11,6 %) ; le declassement a neutre par Citi cite par AB",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-AI.PA-0",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "AI.PA",
+   "nom": "Air Liquide",
+   "action": "CONSERVER",
+   "confiance": 85,
+   "prixSignal": 194.96,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Air Liquide inscrit un plus haut sur 52 semaines a 194,96 EUR (+0,85 % ce jour, +10,5 % sur le prix moyen d'achat) en tendance HAUSSE_CONFIRMEE (+2,4 % de pente, ecart SMA200 +14,67 %, volatilite basse de 10,6 % et RSI14 a 56). La mobilisation sociale locale contre 50 suppressions de poste signalee ",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-SCR.PA-1",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "SCR.PA",
+   "nom": "Scor",
+   "action": "CONSERVER",
+   "confiance": 84,
+   "prixSignal": 35.66,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Malgre un repli de 2,46 % a 35,66 EUR (+3,1 % vs pmc), Scor conserve une tendance HAUSSE_CONFIRMEE (+2,2 % de pente, chg126d +16,54 %, RSI14 neutre a 48,3 au-dessus de sa SMA20 a 35,53 EUR). Les actualites du jour (Les Echos et Boursorama) confirment le renforcement des ambitions strategiques avec u",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-TTE.PA-2",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "TTE.PA",
+   "nom": "TotalEnergies",
+   "action": "CONSERVER",
+   "confiance": 84,
+   "prixSignal": 81.54,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "TotalEnergies cote 81,54 EUR (-0,86 % ce jour, +4,06 % sur 5 jours, +6,3 % vs pmc) en tendance HAUSSE_CONFIRMEE (+2,23 % de pente, ecart SMA200 +6,99 %, RSI14 sain a 47,1). L'annonce ce matin du feu vert pour deux nouveaux projets gaziers offshore en Malaisie (Zonebourse, Le Revenu) conforte la thes",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-AMUN.PA-3",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "AMUN.PA",
+   "nom": "Amundi",
+   "action": "CONSERVER",
+   "confiance": 83,
+   "prixSignal": 98.05,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Amundi evolue a 98,05 EUR (-0,41 % en seance, +6,69 % sur 5 jours, +9,5 % vs pmc), tout pres de son plus haut 52 semaines de 98,45 EUR. La tendance reste HAUSSE_CONFIRMEE (+2,07 % de pente, chg126d +21,27 %, ecart SMA200 +13,08 %) avec un RSI14 non sature a 53,8.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-DIM.PA-4",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "DIM.PA",
+   "nom": "Sartorius Stedim Biotech",
+   "action": "CONSERVER",
+   "confiance": 82,
+   "prixSignal": 229.8,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Sartorius Stedim Biotech s'echange a 229,8 EUR (-0,52 % ce jour, +3,98 % sur 5 jours, +2,3 % vs pmc) en tendance HAUSSE_CONFIRMEE (+2,37 % de pente, chg126d +28,67 %, RSI14 a 58). Le titre beneficie en outre ce matin d'une recommandation a l'achat de JP Morgan relayee par Zonebourse Suisse.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-PUB.PA-5",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "PUB.PA",
+   "nom": "Publicis Groupe",
+   "action": "CONSERVER",
+   "confiance": 79,
+   "prixSignal": 103.6,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Publicis Groupe cote 103,6 EUR (-0,67 % ce jour, +1,27 % sur 5 jours, +1,2 % vs pmc) au-dessus de sa SMA20 (102,61 EUR) et de sa SMA50 (100,45 EUR). La tendance demeure HAUSSE_CONFIRMEE (+2,81 % de pente, chg126d +16,61 %) avec un RSI14 detendu a 42,6 laissant un potentiel vers l'objectif de 117,24 ",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-ENX.PA-6",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "ENX.PA",
+   "nom": "Euronext",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 174.9,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Euronext consolide a 174,9 EUR (-1,52 % ce jour, +1,98 % sur 5 jours, +8,2 % vs pmc) tout en restant en tendance HAUSSE_CONFIRMEE (+3,26 % de pente, chg126d +23,95 %, ecart SMA200 +14,56 %). Le RSI14 a 64 reste sous le seuil de surachat sans remise en cause du dossier.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-031220-GET.PA-7",
+   "date": "2026-12-03T12:20:41.806Z",
+   "symbole": "GET.PA",
+   "nom": "Getlink",
+   "action": "CONSERVER",
+   "confiance": 75,
+   "prixSignal": 20.76,
+   "cacAuSignal": 8367.19,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Getlink se maintient a 20,76 EUR (-0,19 % ce jour, +2,06 % sur 5 jours, +10,8 % vs pmc), juste sous son plus haut 52 semaines de 20,8 EUR, en tendance HAUSSE_CONFIRMEE (+1,84 % de pente, volatilite de 11,3 %, RSI14 a 52,6). Bien que Citi ait declasse la valeur a neutre aujourd'hui, son objectif de c",
    "h1s": null,
    "h1m": null,
    "solde": null
