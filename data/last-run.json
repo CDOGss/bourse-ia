@@ -1,39 +1,17 @@
 {
- "date": "2026-12-02T16:20:46.773Z",
- "dureeS": 38,
+ "date": "2026-12-03T08:20:43.477Z",
+ "dureeS": 40,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 progresse de 1,91 % a 8 374,71 points, porte notamment par Airbus (+6,08 %), mais la largeur de marche demeure PARTAGEE avec 47,5 % des 122 valeurs au-dessus de leur SMA200. Les actualites ne montrent pas de risque systemique malgre un chomage en zone euro a 6,6 %, ce qui justifie un regime NORMAL. Le portefeuille etant deja au plafond de 8 lignes toutes en plus-value et en tendance HAUSSE_CONFIRMEE, la gestion consiste a conserver les positions ouvertes.",
+ "resume_marche": "Le CAC 40 evolue quasiment a l'equilibre a 8363,93 points (+0,06 %), marquant une pause apres sa recente progression. La largeur de marche demeure PARTAGEE avec 46,7 % des 122 valeurs au-dessus de leur moyenne mobile 200 jours, sans signal de choc systemique. Le portefeuille atteignant deja le plafond de 8 positions ouvertes (54,3 % investi pour 4653,40 EUR de cash), la priorite est le maintien des theses haussieres intactes sans nouvel achat.",
  "signaux": [
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 85,
-   "justification": "Cours a 193,74 EUR (+0,89 % sur la seance, +3,41 % sur 20j) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,44 %, ecart_sma200_pct +14,07 %), avec un RSI14 a 53,5 et une faible volatilite de 11,2 %. L'annonce ce jour du rachat de Lumiar Healthcare au Bresil renforce la these avant l'objectif a 202,10 EUR.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": null
-  },
-  {
-   "symbole": "SCR.PA",
-   "action": "CONSERVER",
-   "confiance": 84,
-   "justification": "Cours a 36,62 EUR (+0,05 % sur la seance, +4,93 % sur 20j, chg126d +21,42 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,24 %, ecart_sma200_pct +12,78 %) et RSI14 a 64,5 (volatilite 17,0 %). Le titre reste bien oriente vers l'objectif de 39,63 EUR alors que Les Echos soulignent ce jour la presentation de ses ambitions.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": null
-  },
-  {
-   "symbole": "GET.PA",
-   "action": "CONSERVER",
-   "confiance": 83,
-   "justification": "Cours a 20,78 EUR (+1,27 % sur la seance, +4,32 % sur 20j) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +1,89 %, ecart_sma200_pct +10,45 %) avec un RSI14 a 60,5 et une volatilite tres basse de 13,8 %. Aucune invalidation technique ne remet en cause la poursuite vers l'objectif a 21,47 EUR.",
+   "justification": "Cours au plus haut a 52 semaines a 193,46 EUR (+0,74 % sur 1j, +14,87 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,44 % de pente) avec un ecart SMA200 de +13,91 %, un RSI14 neutre a 52,5 et une volatilite faible de 11,1 %. La these reste pleinement valide sous l'objectif de 202,10 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -43,8 +21,8 @@
   {
    "symbole": "TTE.PA",
    "action": "CONSERVER",
-   "confiance": 82,
-   "justification": "Cours a 82,40 EUR (+2,40 % sur la seance, +6,63 % sur 5j) en tendance HAUSSE_CONFIRMEE (pente +2,27 %, ecart_sma200_pct +8,22 %) et RSI14 neutre a 57,4. Les actualites du jour sur le rachat d'actifs solaires allemands d'Enerparc soutiennent la trajectoire vers l'objectif a 87,87 EUR.",
+   "confiance": 84,
+   "justification": "Titre a 82,03 EUR (+1,94 % sur 1j, +6,15 % sur 5j) en tendance HAUSSE_CONFIRMEE (+2,27 % de pente, ecart SMA200 +7,74 %, RSI14 a 56,0). L'actualite du jour renforce la these avec le lancement du developpement des champs gaziers Teja et Pepulut en Malaisie (ABC Bourse, Boursier.com).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -54,8 +32,19 @@
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
-   "confiance": 81,
-   "justification": "Cours a 98,80 EUR (+2,54 % sur la seance, +9,78 % sur 5j, chg126d +22,50 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,08 %, ecart_sma200_pct +14,07 %) avec un RSI14 equilibre a 53,8. Le dossier conserve son potentiel haussier jusqu'a l'objectif a 102,58 EUR.",
+   "confiance": 83,
+   "justification": "Amundi inscrit un nouveau plus haut 52 semaines a 98,20 EUR (+1,92 % sur 1j, +9,11 % sur 5j, +21,76 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,08 % de pente) avec un ecart SMA200 de +13,38 % et un RSI14 non sature a 52,3, toujours en route vers l'objectif de 102,58 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
+  },
+  {
+   "symbole": "SCR.PA",
+   "action": "CONSERVER",
+   "confiance": 82,
+   "justification": "Malgre un repli de -1,69 % a 35,98 EUR, le titre reste en tendance HAUSSE_CONFIRMEE (+2,23 % de pente, ecart SMA200 +10,82 %, RSI14 a 54,3) au-dessus de sa SMA20 (35,50 EUR). L'actualite du jour soutient la these fondamentale avec le plan Uplift 2029 visant +8 % de hausse du dividende par an (Ideal Investisseur).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -65,8 +54,8 @@
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
-   "confiance": 80,
-   "justification": "Cours a 229,20 EUR (+0,09 % sur la seance, +5,43 % sur 5j, chg126d +28,98 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +2,27 %, ecart_sma200_pct +22,62 %) et RSI14 a 58,3. La tendance de fond reste solide et laisse une marge importante sous l'objectif a 257,37 EUR.",
+   "confiance": 81,
+   "justification": "Sartorius Stedim Biotech atteint son plus haut 52 semaines a 231,00 EUR (+0,87 % sur 1j, +6,26 % sur 5j, +29,99 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,27 % de pente, ecart SMA200 +23,58 %, RSI14 a 60,2), soutenu par les perspectives favorables sur la demande biopharmaceutique.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -77,7 +66,18 @@
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 79,
-   "justification": "Cours a 104,65 EUR (+2,75 % sur la seance, chg126d +17,72 %) en tendance HAUSSE_CONFIRMEE (pente +2,74 %, ecart_sma200_pct +16,92 %) avec un RSI14 detendu a 48,1. Comme note par Ideal Investisseur aujourd'hui, le titre vise sa resistance des 105,70 EUR sur la route de l'objectif a 117,24 EUR.",
+   "justification": "Publicis rebondit de +1,96 % a 103,85 EUR, repassant au-dessus de sa SMA20 (102,65 EUR) avec un ecart SMA200 de +16,04 %, une tendance HAUSSE_CONFIRMEE (+2,73 % de pente) et un RSI14 detendu a 45,0, maintenant intact l'objectif de 117,24 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
+  },
+  {
+   "symbole": "GET.PA",
+   "action": "CONSERVER",
+   "confiance": 76,
+   "justification": "Cours a 20,56 EUR (+0,19 % sur 1j, +12,78 % sur 126j) en tendance HAUSSE_CONFIRMEE (+1,88 % de pente, ecart SMA200 +9,28 %, RSI14 a 54,7) avec une volatilite contenue a 13,2 %. Le declassement a neutre de Citi avec un objectif releve a 21,00 EUR (ABC Bourse) limite le potentiel a court terme mais n'invalide pas la tendance.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -87,8 +87,8 @@
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Cours a 178,20 EUR (+1,37 % sur la seance, +6,39 % sur 5j, chg126d +26,56 %) au plus haut 52s en tendance HAUSSE_CONFIRMEE (pente +3,28 %, ecart_sma200_pct +16,90 %). Malgre un RSI14 en SURACHAT a 76,5, la dynamique reste intacte sans atteinte de l'objectif a 185,15 EUR ni signal d'invalidation.",
+   "confiance": 76,
+   "justification": "Euronext progresse a 176,30 EUR (+0,28 % sur 1j, +5,25 % sur 5j, +25,21 % sur 126j) en tendance HAUSSE_CONFIRMEE (+3,28 % de pente, ecart SMA200 +15,66 %) a -1,01 % de son plus haut 52 semaines. Le RSI14 a 74,4 signale toutefois un etat de SURACHAT a surveiller a l'approche de l'objectif de 185,15 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -99,19 +99,17 @@
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Sartorius%20Stedim%20Biotech%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
- ],
+ "fluxEnEchec": [],
  "meriques": {
-  "ageJours": 79,
-  "nbPassages": 203,
-  "equity": 10219.16,
-  "perfPct": 2.19,
-  "cacPerfPct": 3.17,
-  "alphaPct": -0.97,
+  "ageJours": 80,
+  "nbPassages": 204,
+  "equity": 10180.61,
+  "perfPct": 1.81,
+  "cacPerfPct": 3.03,
+  "alphaPct": -1.23,
   "maxDrawdownPct": -4.2,
-  "sharpe": 1.42,
-  "expositionPct": 54.5,
+  "sharpe": 1.17,
+  "expositionPct": 54.3,
   "trades": {
    "nbAchats": 19,
    "nbSolde": 11,
@@ -162,7 +160,7 @@
   "verdict": {
    "etat": "PAS_ENCORE_CONCLUANT",
    "raisons": [
-    "il faut 90 jours de recul (actuellement 79)",
+    "il faut 90 jours de recul (actuellement 80)",
     "il faut 20 positions soldees (actuellement 11)"
    ],
    "criteres": {
@@ -175,7 +173,7 @@
   }
  },
  "stats": {
-  "equity": 10219.16,
+  "equity": 10180.61,
   "cash": 4653.4,
   "nbPositions": 8
  }
