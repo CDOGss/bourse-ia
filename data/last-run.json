@@ -1,119 +1,115 @@
 {
- "date": "2026-12-03T16:20:50.691Z",
- "dureeS": 40,
+ "date": "2026-12-04T08:20:43.527Z",
+ "dureeS": 31,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 progresse moderement de 0,24 % a 8379,17 points dans un contexte de detente sur les taux francais, tandis que la largeur de marche reste PARTAGEE avec 49,2 % des 122 valeurs au-dessus de leur SMA200. Le portefeuille est investi a 54,2 % sur 8 lignes, atteignant le plafond de positions autorisees, avec l'ensemble des titres en gain latent et en tendance HAUSSE_CONFIRMEE. Aucun signal d'achat ou de vente n'est requis en l'absence d'invalidation de these.",
+ "resume_marche": "Le CAC 40 évolue à l'équilibre à 8360,07 points (-0,07 %) dans une séance d'attente avant le rapport sur l'emploi américain et sur fond de doutes autour de l'IA, malgré une hausse de la production industrielle en France en octobre. La largeur de marché demeure équilibrée avec exactement 50 % des 122 valeurs de l'univers au-dessus de leur SMA200 (état PARTAGEE). Le portefeuille est investi à 54,3 % sur 8 lignes (plafond maximal atteint), toutes orientées en tendance haussière confirmée.",
  "signaux": [
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
-   "confiance": 85,
-   "justification": "Cours a 194,66 EUR (+0,69 % sur 1j, +16,06 % sur 126j) sur son plus haut 52 semaines avec un nouveau record historique en seance a 195,12 EUR cite dans l'actualite. Tendance HAUSSE_CONFIRMEE (pente +2,4 %, ecart SMA200 +14,5 %), RSI14 sain a 55 et volatilite faible a 10,4 %.",
+   "confiance": 86,
+   "justification": "Air Liquide inscrit un nouveau plus haut sur 52 semaines à 195,96 EUR (+1,37 % ce jour, chg126d +16,84 %) en tendance HAUSSE_CONFIRMEE (pente +2,4 %, écart SMA200 +15,26 %, RSI14 à 59, volatilité contenue à 11,1 %). Le titre reste sur sa trajectoire vers l'objectif de 202,10 EUR (+11,1 % de gain latent) malgré une actualité syndicale locale mineure.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure clôturée sous le stop de 161,50 EUR ou retournement sous la SMA50 à 180,41 EUR."
   },
   {
-   "symbole": "TTE.PA",
+   "symbole": "DIM.PA",
    "action": "CONSERVER",
-   "confiance": 84,
-   "justification": "Repli modere en seance (-1,45 % a 81,06 EUR, +3,45 % sur 5j) tout en restant au-dessus de ses moyennes mobiles (ecart SMA20 +1,82 %, ecart SMA200 +6,36 %). Tendance HAUSSE_CONFIRMEE (pente +2,22 %), RSI14 detendu a 45,2 et plus-value latente de +5,7 %.",
+   "confiance": 85,
+   "justification": "Sartorius Stedim Biotech atteint son plus haut de 52 semaines à 232,80 EUR (+0,78 % ce jour, chg63d +24,83 %, chg126d +30,35 %) en tendance HAUSSE_CONFIRMEE (pente +2,38 %, RSI14 à 61,5). La thèse haussière est confortée ce matin par Barclays qui maintient sa recommandation de surpondérer tout en relevant son objectif de 250 à 270 EUR, après l'avis à l'achat de JP Morgan la veille.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure clôturée sous le stop de 204 EUR ou perte de la tendance haussière sous la SMA50 à 219,67 EUR."
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 83,
-   "justification": "Cours a 98,90 EUR (+0,46 % sur 1j, +7,62 % sur 5j) au plus haut sur 52 semaines, offrant un gain latent de +10,4 %. Tendance HAUSSE_CONFIRMEE (pente +2,08 %, ecart SMA200 +14,06 %) avec un RSI14 a 56,1 loin de la zone de surachat.",
+   "justification": "Amundi touche également son plus haut sur 52 semaines à 99,05 EUR (+0,61 %, chg5d +7,78 %, chg126d +22,51 %) en tendance HAUSSE_CONFIRMEE (pente +2,08 %, écart SMA200 +14,23 %, RSI14 à 56,4). Le titre se rapproche progressivement de l'objectif de 102,58 EUR (+10,6 % de gain latent) sans signe d'essoufflement.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure clôturée sous le stop de 83,50 EUR ou passage durable sous la SMA50 à 91,80 EUR."
   },
   {
-   "symbole": "DIM.PA",
-   "action": "CONSERVER",
-   "confiance": 83,
-   "justification": "Cours a 231,60 EUR (+0,26 % sur 1j, +4,80 % sur 5j) sur son plus haut 52 semaines et soutenu par une actualite favorable (JP Morgan a l'achat selon Zonebourse). Tendance HAUSSE_CONFIRMEE (pente +2,38 %, ecart SMA200 +23,72 %) et RSI14 a 60,4.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": null
-  },
-  {
-   "symbole": "SCR.PA",
+   "symbole": "TTE.PA",
    "action": "CONSERVER",
    "confiance": 81,
-   "justification": "Repli de 2,84 % a 35,52 EUR qui ramene le titre exactement sur sa SMA20 (ecart -0,01 %) avec un RSI14 a 46,7 et une tendance HAUSSE_CONFIRMEE (ecart SMA200 +9,29 %, pente +2,20 %). Les actualites du jour confirment l'objectif d'accroissement de la rentabilite d'ici 2029 et une croissance maitrisee.",
+   "justification": "TotalEnergies consolide de -1,50 % à 81,02 EUR mais conserve une tendance HAUSSE_CONFIRMEE (pente +2,22 %, écart SMA200 +6,31 %, RSI14 détendu à 45) au-dessus de sa SMA20 (79,61 EUR) et de sa SMA50 (79,84 EUR). Les actualités du jour sont constructives avec le feu vert en Malaisie pour Teja et Pepulut et un partenariat avec les Aéroports de Lyon.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure clôturée sous le stop de 70,50 EUR ou enfoncement de la SMA200 à 76,21 EUR."
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
-   "confiance": 79,
-   "justification": "Consolidation maitrisee a 103,25 EUR (-1,01 % sur 1j, +0,93 % sur 5j) au contact de la SMA20 (ecart +0,64 %) avec un RSI14 detendu a 41,5. La tendance de fond reste HAUSSE_CONFIRMEE (pente +2,81 %, ecart SMA200 +15,16 %, chg126d +16,22 %).",
+   "confiance": 80,
+   "justification": "Publicis Groupe progresse de +0,38 % à 104,70 EUR, à seulement -0,95 % de son plus haut 52 semaines, en tendance HAUSSE_CONFIRMEE (pente +2,82 %, chg126d +17,85 %, écart SMA200 +16,77 %). Avec un RSI14 neutre à 46,4 et une volatilité modérée à 19,1 %, le dossier conserve son potentiel vers l'objectif de 117,24 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure clôturée sous le stop de 94,50 EUR ou perte du support de la SMA50 à 100,47 EUR."
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
-   "confiance": 77,
-   "justification": "Malgre un recul en seance de 2,82 % a 172,60 EUR releve par Ideal Investisseur, le titre conserve un gain sur 5j (+0,64 %) et reste au-dessus de ses moyennes mobiles (ecart SMA20 +2,32 %, ecart SMA200 +13,06 %). Tendance HAUSSE_CONFIRMEE (pente +3,25 %), RSI14 a 58 et gain latent de +6,8 %.",
+   "confiance": 78,
+   "justification": "Euronext cède -1,35 % à 175,20 EUR après une forte progression (chg126d +24,17 %) mais reste solidement ancré en tendance HAUSSE_CONFIRMEE (pente +3,26 %, écart SMA200 +14,76 %, RSI14 à 64,8) au-dessus de sa SMA20 à 168,82 EUR. La position affiche +8,4 % de plus-value latente en direction de l'objectif de 185,15 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure clôturée sous le stop de 149 EUR ou décrochage sous la SMA50 à 168,39 EUR."
+  },
+  {
+   "symbole": "SCR.PA",
+   "action": "CONSERVER",
+   "confiance": 77,
+   "justification": "Scor recule de -4,54 % à 34,90 EUR dans la foulée de sa journée stratégique, tout en préservant sa tendance HAUSSE_CONFIRMEE (pente +2,19 %, écart SMA200 +7,39 %, RSI14 à 40,8) au-dessus de la SMA50 (34,05 EUR). Le nouveau plan stratégique mettant l'IA au cœur du modèle et visant +8 % de croissance annuelle du dividende sur 2027-2029 soutient la thèse fondamentale.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": "Cassure clôturée sous le stop de 31,70 EUR ou passage sous la SMA200 à 32,50 EUR."
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
-   "confiance": 76,
-   "justification": "Cours a 20,82 EUR (+0,10 % sur 1j, +2,36 % sur 5j) sur son plus haut 52 semaines avec +11,1 % de gain latent, proche de l'objectif a 21,47 EUR. Malgre la prudence de Citi relayee dans l'actualite, les perspectives beneficiaires sont en hausse, la volatilite reste tres basse (11,3 %) et la tendance HAUSSE_CONFIRMEE (ecart SMA200 +10,58 %).",
+   "confiance": 75,
+   "justification": "Getlink inscrit un plus haut sur 52 semaines à 20,92 EUR (+0,58 %, volatilité très faible à 11,4 %) en tendance HAUSSE_CONFIRMEE (pente +1,84 %, écart SMA200 +11,11 %, RSI14 à 57,5). Bien que le cours approche de l'objectif relevé ce matin par UBS à 21 EUR (objectif portefeuille à 21,47 EUR), la dynamique haussière demeure intacte.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure clôturée sous le stop de 17,50 EUR ou perte de la SMA50 à 19,61 EUR."
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Azonebourse.com%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22TotalEnergies%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Soitec%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
- ],
+ "fluxEnEchec": [],
  "meriques": {
-  "ageJours": 80,
-  "nbPassages": 208,
-  "equity": 10164.98,
-  "perfPct": 1.65,
-  "cacPerfPct": 3.22,
-  "alphaPct": -1.57,
+  "ageJours": 81,
+  "nbPassages": 209,
+  "equity": 10183.62,
+  "perfPct": 1.84,
+  "cacPerfPct": 2.98,
+  "alphaPct": -1.15,
   "maxDrawdownPct": -4.2,
-  "sharpe": 1.07,
-  "expositionPct": 54.2,
+  "sharpe": 1.17,
+  "expositionPct": 54.3,
   "trades": {
    "nbAchats": 19,
    "nbSolde": 11,
@@ -164,7 +160,7 @@
   "verdict": {
    "etat": "PAS_ENCORE_CONCLUANT",
    "raisons": [
-    "il faut 90 jours de recul (actuellement 80)",
+    "il faut 90 jours de recul (actuellement 81)",
     "il faut 20 positions soldees (actuellement 11)"
    ],
    "criteres": {
@@ -177,7 +173,7 @@
   }
  },
  "stats": {
-  "equity": 10164.98,
+  "equity": 10183.62,
   "cash": 4653.4,
   "nbPositions": 8
  }
