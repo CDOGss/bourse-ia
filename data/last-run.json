@@ -1,99 +1,99 @@
 {
- "date": "2026-12-04T08:20:43.527Z",
- "dureeS": 31,
+ "date": "2026-12-04T10:20:42.854Z",
+ "dureeS": 34,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 évolue à l'équilibre à 8360,07 points (-0,07 %) dans une séance d'attente avant le rapport sur l'emploi américain et sur fond de doutes autour de l'IA, malgré une hausse de la production industrielle en France en octobre. La largeur de marché demeure équilibrée avec exactement 50 % des 122 valeurs de l'univers au-dessus de leur SMA200 (état PARTAGEE). Le portefeuille est investi à 54,3 % sur 8 lignes (plafond maximal atteint), toutes orientées en tendance haussière confirmée.",
+ "resume_marche": "Le CAC 40 evolue a l'equilibre a 8368,32 points (+0,03 %) dans l'attente du rapport sur l'emploi americain (NFP), alors que les valeurs liees a l'IA reculent (Soitec -6,63 %) au profit des titres defensifs. La largeur de marche reste PARTAGEE avec 50 % des 122 valeurs au-dessus de leur SMA200. Le portefeuille etant au complet avec 8 positions sur 8 autorisees, toutes en plus-value et en tendance HAUSSE_CONFIRMEE, la gestion consiste a maintenir les lignes en place.",
  "signaux": [
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 86,
-   "justification": "Air Liquide inscrit un nouveau plus haut sur 52 semaines à 195,96 EUR (+1,37 % ce jour, chg126d +16,84 %) en tendance HAUSSE_CONFIRMEE (pente +2,4 %, écart SMA200 +15,26 %, RSI14 à 59, volatilité contenue à 11,1 %). Le titre reste sur sa trajectoire vers l'objectif de 202,10 EUR (+11,1 % de gain latent) malgré une actualité syndicale locale mineure.",
+   "justification": "Cours a 195,48 EUR (+0,42 %, +10,8 % sur le PMC de 176,44 EUR) sur son plus haut 52 semaines, dans le sillage du record historique signale dans l'actualite du 03/12. Tendance HAUSSE_CONFIRMEE (pente +2,36 %, chg126d +18,46 %, ecart_sma200_pct +14,86 %), RSI14 a 58 et volatilite basse a 9,5 % : la these reste intacte.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 161,50 EUR ou retournement sous la SMA50 à 180,41 EUR."
+   "invalidation": null
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 85,
-   "justification": "Sartorius Stedim Biotech atteint son plus haut de 52 semaines à 232,80 EUR (+0,78 % ce jour, chg63d +24,83 %, chg126d +30,35 %) en tendance HAUSSE_CONFIRMEE (pente +2,38 %, RSI14 à 61,5). La thèse haussière est confortée ce matin par Barclays qui maintient sa recommandation de surpondérer tout en relevant son objectif de 250 à 270 EUR, après l'avis à l'achat de JP Morgan la veille.",
+   "justification": "Cours a 230,60 EUR (-1,03 %, +2,6 % sur le PMC de 224,70 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,38 %, chg63d +23,65 %, chg126d +29,12 %, ecart_sma200_pct +23,18 %) avec un RSI14 a 58,4. Les actualites du jour renforcent la these avec Barclays qui maintient surponderer et releve son objectif de 250 EUR a 270 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 204 EUR ou perte de la tendance haussière sous la SMA50 à 219,67 EUR."
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 83,
-   "justification": "Amundi touche également son plus haut sur 52 semaines à 99,05 EUR (+0,61 %, chg5d +7,78 %, chg126d +22,51 %) en tendance HAUSSE_CONFIRMEE (pente +2,08 %, écart SMA200 +14,23 %, RSI14 à 56,4). Le titre se rapproche progressivement de l'objectif de 102,58 EUR (+10,6 % de gain latent) sans signe d'essoufflement.",
+   "justification": "Cours a 99,60 EUR (+0,50 %, +11,2 % sur le PMC de 89,56 EUR) au plus haut sur 52 semaines, en tendance HAUSSE_CONFIRMEE (pente +2,09 %, chg126d +25,05 %, ecart_sma200_pct +14,73 %) et RSI14 a 60,2. Aucune actualite negative ne remet en cause la trajectoire vers l'objectif de 102,58 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 83,50 EUR ou passage durable sous la SMA50 à 91,80 EUR."
+   "invalidation": null
+  },
+  {
+   "symbole": "SCR.PA",
+   "action": "CONSERVER",
+   "confiance": 82,
+   "justification": "Cours a 35,32 EUR (-0,84 %, +2,1 % sur le PMC de 34,60 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,16 %, chg126d +14,16 %, ecart_sma200_pct +8,58 %), RSI14 neutre a 47,4 et volatilite maitrisee a 16 %. Les actualites du jour soutiennent le dossier : Scor vise une hausse du dividende de 8 % par an d'ici 2029 et Berenberg salue son plan strategique.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "TTE.PA",
    "action": "CONSERVER",
    "confiance": 81,
-   "justification": "TotalEnergies consolide de -1,50 % à 81,02 EUR mais conserve une tendance HAUSSE_CONFIRMEE (pente +2,22 %, écart SMA200 +6,31 %, RSI14 détendu à 45) au-dessus de sa SMA20 (79,61 EUR) et de sa SMA50 (79,84 EUR). Les actualités du jour sont constructives avec le feu vert en Malaisie pour Teja et Pepulut et un partenariat avec les Aéroports de Lyon.",
+   "justification": "Cours a 81,18 EUR (+0,32 %, +5,8 % sur le PMC de 76,72 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,18 %, ecart_sma200_pct +6,42 %) avec un RSI14 detendu a 46,7. Malgre les discussions sur la restitution de sites eoliens en Allemagne et les critiques de Leclerc sur les carburants, les actualites mentionnent une acceleration de 7 GW solaires et 5 GW eoliens en Allemagne.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 70,50 EUR ou enfoncement de la SMA200 à 76,21 EUR."
+   "invalidation": null
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Publicis Groupe progresse de +0,38 % à 104,70 EUR, à seulement -0,95 % de son plus haut 52 semaines, en tendance HAUSSE_CONFIRMEE (pente +2,82 %, chg126d +17,85 %, écart SMA200 +16,77 %). Avec un RSI14 neutre à 46,4 et une volatilité modérée à 19,1 %, le dossier conserve son potentiel vers l'objectif de 117,24 EUR.",
+   "justification": "Cours a 105,00 EUR (+1,40 %, +2,6 % sur le PMC de 102,36 EUR), a -0,66 % de son plus haut 52 semaines (105,70 EUR). Tendance HAUSSE_CONFIRMEE (pente +2,91 %, chg126d +19,26 %, ecart_sma200_pct +16,90 %), RSI14 a 51,7 et volatilite moderee a 18,6 %.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 94,50 EUR ou perte du support de la SMA50 à 100,47 EUR."
+   "invalidation": null
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Euronext cède -1,35 % à 175,20 EUR après une forte progression (chg126d +24,17 %) mais reste solidement ancré en tendance HAUSSE_CONFIRMEE (pente +3,26 %, écart SMA200 +14,76 %, RSI14 à 64,8) au-dessus de sa SMA20 à 168,82 EUR. La position affiche +8,4 % de plus-value latente en direction de l'objectif de 185,15 EUR.",
+   "justification": "Cours a 175,15 EUR (+1,30 %, +8,4 % sur le PMC de 161,64 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,23 %, chg126d +21,63 %, ecart_sma200_pct +14,56 %), avec un RSI14 a 63,9 et a -1,66 % du plus haut 52 semaines (178,10 EUR).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 149 EUR ou décrochage sous la SMA50 à 168,39 EUR."
-  },
-  {
-   "symbole": "SCR.PA",
-   "action": "CONSERVER",
-   "confiance": 77,
-   "justification": "Scor recule de -4,54 % à 34,90 EUR dans la foulée de sa journée stratégique, tout en préservant sa tendance HAUSSE_CONFIRMEE (pente +2,19 %, écart SMA200 +7,39 %, RSI14 à 40,8) au-dessus de la SMA50 (34,05 EUR). Le nouveau plan stratégique mettant l'IA au cœur du modèle et visant +8 % de croissance annuelle du dividende sur 2027-2029 soutient la thèse fondamentale.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 31,70 EUR ou passage sous la SMA200 à 32,50 EUR."
+   "invalidation": null
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 75,
-   "justification": "Getlink inscrit un plus haut sur 52 semaines à 20,92 EUR (+0,58 %, volatilité très faible à 11,4 %) en tendance HAUSSE_CONFIRMEE (pente +1,84 %, écart SMA200 +11,11 %, RSI14 à 57,5). Bien que le cours approche de l'objectif relevé ce matin par UBS à 21 EUR (objectif portefeuille à 21,47 EUR), la dynamique haussière demeure intacte.",
+   "justification": "Cours a 20,94 EUR (+0,87 %, +11,7 % sur le PMC de 18,74 EUR) sur son plus haut 52 semaines, en tendance HAUSSE_CONFIRMEE (pente +1,81 %, chg126d +14,80 %, ecart_sma200_pct +11,13 %), RSI14 a 59,8 et volatilite a 11 %. L'actualite du jour indique qu'UBS maintient performance de marche tout en relevant son objectif de 19,60 EUR a 21 EUR, proche de notre cible a 21,47 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure clôturée sous le stop de 17,50 EUR ou perte de la SMA50 à 19,61 EUR."
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
@@ -102,14 +102,14 @@
  "fluxEnEchec": [],
  "meriques": {
   "ageJours": 81,
-  "nbPassages": 209,
-  "equity": 10183.62,
-  "perfPct": 1.84,
-  "cacPerfPct": 2.98,
+  "nbPassages": 210,
+  "equity": 10193.84,
+  "perfPct": 1.94,
+  "cacPerfPct": 3.09,
   "alphaPct": -1.15,
   "maxDrawdownPct": -4.2,
-  "sharpe": 1.17,
-  "expositionPct": 54.3,
+  "sharpe": 1.23,
+  "expositionPct": 54.4,
   "trades": {
    "nbAchats": 19,
    "nbSolde": 11,
@@ -173,7 +173,7 @@
   }
  },
  "stats": {
-  "equity": 10183.62,
+  "equity": 10193.84,
   "cash": 4653.4,
   "nbPositions": 8
  }
