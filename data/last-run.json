@@ -1,121 +1,118 @@
 {
- "date": "2026-12-15T14:20:47.472Z",
- "dureeS": 39,
+ "date": "2026-12-15T16:20:43.732Z",
+ "dureeS": 47,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "PRUDENT",
  "regimeApplique": "PRUDENT",
- "resume_marche": "Le CAC 40 recule de -0,86 % a 8145,53 points dans un climat de prudence lie a des chiffres d'inflation americaine (prix producteurs) et un indice ZEW en zone euro inferieurs aux attentes, avant les reunions de banques centrales et la rencontre Trump-Xi. La largeur de marche reste PARTAGEE avec seulement 45,9 % des 122 valeurs au-dessus de leur SMA200. Avec 8 positions deja ouvertes sur un maximum de 8 et 53,8 % du portefeuille investi (4653,40 EUR de cash), la gestion reste selective et axee sur le suivi des theses en cours.",
+ "resume_marche": "Seance de repli pour le CAC 40 qui cede 1,32 % a 8107,88 points dans un contexte de prudence alimente par les chiffres d'inflation americains et le resserrement de la Fed cites dans les actualites. La largeur de marche demeure FAIBLE avec seulement 44,3 % des 122 valeurs au-dessus de leur moyenne mobile 200 jours, ce qui impose un regime PRUDENT et l'absence de nouvel achat. Le portefeuille est investi a 53,7 % sur 8 lignes (plafond atteint), toutes en tendance HAUSSE_CONFIRMEE, avec 4653,40 EUR de cash disponible.",
  "signaux": [
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 83,
-   "justification": "Cours a 37,40 EUR (+1,30 % ce jour, +6,13 % sur 20j, +17,54 % sur 126j) avec un gain latent de +8,1 % sur un PMC a 34,60 EUR. Tendance HAUSSE_CONFIRMEE (pente +2,15 %, ecart SMA200 +14,06 %), RSI14 a 66,1 non surachete et flux d'actualites favorable soulignant sa surperformance a contre-courant du SBF 120.",
+   "justification": "Cours a 37,20 EUR (+0,76 % ce jour, +5,56 % sur 20 jours, +16,91 % sur 126 jours) en tendance HAUSSE_CONFIRMEE (pente +2,15 %, ecart SMA50 +6,75 %, ecart SMA200 +13,46 %) avec un RSI14 a 64,9. La position affiche +7,5 % pour un objectif a 39,63 EUR et beneficie d'un flux d'actualites positif (Ideal Investisseur et WanSquare soulignant la surperformance et l'interet des analystes).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure cloturee sous le stop a 31,70 EUR ou perte de la tendance haussiere de fond."
+   "invalidation": "Cloture sous le stop a 31,70 EUR ou cassure de la SMA200 a 32,79 EUR."
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Cours a 176,40 EUR (-0,17 % en seance, +6,46 % sur 20j, +20,16 % sur 126j) pour un PNL de +9,1 % face a un objectif a 185,15 EUR. La tendance reste HAUSSE_CONFIRMEE (pente +2,99 %, ecart SMA200 +14,32 %) avec un RSI14 a 64,9.",
+   "justification": "Cours a 175,60 EUR (-0,62 % ce jour, +5,97 % sur 20 jours, +19,62 % sur 126 jours) en tendance HAUSSE_CONFIRMEE (pente +2,99 %, ecart SMA20 +1,64 %, ecart SMA200 +13,81 %) avec un RSI14 a 63,2. Le titre conserve un gain de +8,6 % par rapport au PMC de 161,64 EUR et reste bien oriente vers l'objectif de 185,15 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 149,00 EUR ou cassure nette de la SMA50 a 170,91 EUR."
+   "invalidation": "Cassure en cloture de la SMA50 a 170,90 EUR puis du stop a 149,00 EUR."
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
-   "confiance": 81,
-   "justification": "Cours a 104,55 EUR (-0,71 % ce jour, +2,95 % sur 20j, +19,19 % sur 126j), soit +2,1 % sur le PMC a 102,36 EUR. Le titre reste soutenu par une tendance HAUSSE_CONFIRMEE (pente +3,29 %, ecart SMA200 +14,98 %) au-dessus de sa SMA20 (103,45 EUR) avec un RSI14 detendu a 59,3.",
+   "confiance": 80,
+   "justification": "Cours a 103,60 EUR (-1,61 % ce jour, +2,02 % sur 20 jours, +18,10 % sur 126 jours) au-dessus de ses SMA20 (103,41 EUR), SMA50 (102,15 EUR) et SMA200 (90,93 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,28 %, RSI14 a 56,0). La position est a +1,2 % et reste dans sa dynamique haussiere relevee par Boursorama.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure sous le stop de protection a 94,50 EUR."
+   "invalidation": "Rupture de la SMA50 a 102,15 EUR et du stop a 94,50 EUR."
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
-   "confiance": 79,
-   "justification": "Cours a 94,30 EUR (-1,15 % ce jour, -0,84 % sur 20j, +11,66 % sur 126j) pour un gain de +5,3 % sur un PMC a 89,56 EUR. La configuration demeure en HAUSSE_CONFIRMEE (pente +2,02 %, ecart SMA50 +1,42 %, ecart SMA200 +7,83 %) avec un RSI14 a 61,7.",
+   "confiance": 78,
+   "justification": "Cours a 94,25 EUR (-1,21 % ce jour, +11,60 % sur 126 jours) soutenu par la SMA50 a 92,98 EUR (+1,36 %) et la SMA200 a 87,45 EUR (+7,78 %) en tendance HAUSSE_CONFIRMEE (pente +2,02 %, RSI14 a 61,6). Avec +5,2 % de plus-value latente, la these reste valide vers l'objectif de 102,58 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Rupture en cloture sous le stop a 83,50 EUR."
+   "invalidation": "Cassure nette sous la SMA50 a 92,98 EUR puis sous le stop a 83,50 EUR."
   },
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 185,22 EUR (+0,22 % ce jour malgre un repli de -4,46 % sur 5j, +11,78 % sur 126j) et PNL de +5,0 %. Le titre s'appuie sur sa SMA50 (ecart +0,83 %) en tendance HAUSSE_CONFIRMEE (pente +2,01 %, ecart SMA200 +8,18 %) avec un RSI14 sain a 41,2, les actualites sociales a Sassenage (51 postes) restant d'impact limite.",
+   "justification": "Cours a 185,06 EUR (+0,13 % ce jour contre -1,32 % pour le CAC 40) prenant appui sur la SMA50 a 183,70 EUR (+0,74 %) et restant en tendance HAUSSE_CONFIRMEE (pente +2,01 %, ecart SMA200 +8,09 %, chg126d +11,68 %). Avec un RSI14 detendu a 40,7 et une volatilite faible de 14,7 %, le titre (+4,9 %) reste bien positionne.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Enfoncement du stop a 161,50 EUR sous la SMA200 (171,21 EUR)."
+   "invalidation": "Cassure en cloture sous la SMA200 a 171,21 EUR et le stop a 161,50 EUR."
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 77,
-   "justification": "Cours stable a 20,70 EUR (0 % ce jour, +1,87 % sur 20j, +10,81 % sur 126j) affichant +10,5 % de gain latent pres de l'objectif a 21,47 EUR. Tendance HAUSSE_CONFIRMEE (pente +1,56 %, ecart SMA200 +9,29 %), RSI14 a 64,9 et volatilite tres basse a 10,3 %.",
+   "justification": "Cours a 20,76 EUR (+0,29 % ce jour, +2,17 % sur 20 jours, +11,13 % sur 126 jours) en tendance HAUSSE_CONFIRMEE (pente +1,56 %, ecart SMA200 +9,61 %) avec une tres faible volatilite de 10,3 % et un RSI14 a 66,2. La ligne (+10,8 %) approche de l'objectif de 21,47 EUR sans signe d'invalidation.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure sous le stop a 17,50 EUR."
+   "invalidation": "Retour sous la SMA50 a 19,97 EUR puis cassure du stop a 17,50 EUR."
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 75,
-   "justification": "Cours a 224,00 EUR (+0,72 % ce jour, -5,88 % sur 5j, +37,17 % sur 126j), proche du PMC a 224,70 EUR (-0,3 %). La consolidation relevee par Boursorama maintient le titre sur sa SMA50 (ecart +0,78 %, SMA200 a +18,50 %) en tendance HAUSSE_CONFIRMEE (pente +2,73 %) avec un RSI14 neutre a 51,1.",
+   "justification": "Cours a 223,60 EUR (+0,54 % ce jour malgre la baisse du marche, +15,32 % sur 63 jours, +36,93 % sur 126 jours) au contact de sa SMA50 a 222,26 EUR (+0,60 %) et en tendance HAUSSE_CONFIRMEE (pente +2,73 %, ecart SMA200 +18,29 %, RSI14 a 50,6). Malgre la consolidation signalee par Boursorama et un PnL a -0,5 %, le support tient largement au-dessus du stop a 204,00 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure cloturee sous le stop a 204,00 EUR."
+   "invalidation": "Rupture confirmee de la SMA50 a 222,26 EUR ouvrant la voie vers le stop a 204,00 EUR."
   },
   {
    "symbole": "TTE.PA",
    "action": "CONSERVER",
-   "confiance": 70,
-   "justification": "Cours a 73,77 EUR en repli de -2,93 % ce jour et -10,01 % sur 20j (PNL -3,8 % sur PMC 76,72 EUR), passant sous sa SMA200 a 76,66 EUR (-3,76 %). Toutefois, la tendance de fond reste classee HAUSSE_CONFIRMEE (pente +1,76 %, chg126d +4,02 %), le RSI14 a 38,5 approche une zone de soutien et le cours demeure au-dessus du stop a 70,50 EUR sans nouvelle specifique negative.",
+   "confiance": 67,
+   "justification": "Cours a 73,91 EUR (-2,75 % ce jour, -9,84 % sur 20 jours, PnL -3,7 %) passe sous la SMA200 a 76,66 EUR (-3,58 %), ce qui fragilise la dynamique de court terme. Toutefois, la tendance de fond demeure HAUSSE_CONFIRMEE (pente +1,76 %, chg126d +4,22 %), le RSI14 a 38,9 approche d'une zone de soutien et le stop a 70,50 EUR n'est pas enfonce.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 70,50 EUR qui acterait l'invalidation definitive de la tendance."
+   "invalidation": "Cassure en cloture du stop de protection a 70,50 EUR."
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
  "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Aboursorama.com%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Getlink%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22TotalEnergies%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Publicis%20Groupe%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Nexity%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
   "HTTP 429 sur https://news.google.com/rss/search?q=%22Vicat%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
  ],
  "meriques": {
   "ageJours": 92,
-  "nbPassages": 224,
-  "equity": 10066.01,
-  "perfPct": 0.66,
-  "cacPerfPct": 0.34,
-  "alphaPct": 0.32,
+  "nbPassages": 225,
+  "equity": 10054.63,
+  "perfPct": 0.55,
+  "cacPerfPct": -0.12,
+  "alphaPct": 0.67,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.44,
-  "expositionPct": 53.8,
+  "sharpe": 0.38,
+  "expositionPct": 53.7,
   "trades": {
    "nbAchats": 19,
    "nbSolde": 11,
@@ -178,7 +175,7 @@
   }
  },
  "stats": {
-  "equity": 10066.01,
+  "equity": 10054.63,
   "cash": 4653.4,
   "nbPositions": 8
  }
