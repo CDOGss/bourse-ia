@@ -1,17 +1,17 @@
 {
- "date": "2026-12-16T14:20:45.128Z",
- "dureeS": 38,
+ "date": "2026-12-16T16:20:42.084Z",
+ "dureeS": 34,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "PRUDENT",
  "regimeApplique": "PRUDENT",
- "resume_marche": "Le CAC 40 recule de -1 % a 8042,73 points et enchaine une cinquieme baisse consecutive dans un climat d'attentisme avant la decision de la BCE et apres la stagnation des ventes au detail americaines en novembre. La largeur de marche reste fragile a 45,9 % des 122 valeurs au-dessus de leur SMA200 (etat PARTAGEE), avec une pression marquee sur le luxe et l'equipement automobile. Dans ce contexte de regime PRUDENT et avec 7 lignes en tendance haussiere deja en portefeuille (47 % investi, 5312,35 EUR de cash), la priorite est de conserver les positions intactes sans forcer de nouvel achat.",
+ "resume_marche": "Le CAC 40 recule de -1,37 % a 8012,62 points dans un marche fragilise par des indicateurs americains inferieurs aux attentes (PMI Composite, production industrielle, NAHB) et les previsions moroses de l'Insee pour l'economie francaise en 2027. La largeur de marche reste partagee avec seulement 46,7 % des 122 valeurs au-dessus de leur SMA200 (etat PARTAGEE), tandis que le luxe, l'automobile et la publicite subissent de forts degagements. Dans ce contexte prudent et avec 47 % du portefeuille deja investi sur 7 lignes (maximum 8), la priorite reste la gestion des positions existantes sans nouvel engagement.",
  "signaux": [
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 84,
-   "justification": "Scor reste solide a 37,52 EUR (+0,16 % ce jour, +7,14 % sur 20j, +19,34 % sur 126j) avec un gain latent de +8,4 % par rapport au PMC de 34,60 EUR. La tendance est HAUSSE_CONFIRMEE (pente +2,18 %, ecart SMA200 +14,29 %) avec un RSI14 sain a 63,2 et un cours a 1 % de son plus haut 52 semaines, bien au-dessus du stop a 31,70 EUR.",
+   "justification": "Scor reste stable en seance (cours 37,46 EUR, chg1d 0 %, P&L +8,3 %) et confirme sa solidite sur 20 jours (+6,97 %) et 6 mois (+19,15 %). La tendance demeure HAUSSE_CONFIRMEE (pente +2,18 %, ecart SMA200 +14,11 %) avec un RSI14 a 62,8 non surachete, bien au-dessus du stop a 31,7 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -21,8 +21,8 @@
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
-   "confiance": 82,
-   "justification": "Euronext surperforme la seance a 177,90 EUR (+1,19 % ce jour, +7,43 % sur 20j, +22,10 % sur 126j), soit +10,1 % sur la ligne. La dynamique technique reste HAUSSE_CONFIRMEE (pente +2,95 %, ecart SMA200 +15,16 %, RSI14 a 61,2) et le titre reste porte par ses projets d'extension d'horaires jusqu'a 22h mentionnes dans l'actualite, loin du stop a 149 EUR.",
+   "confiance": 83,
+   "justification": "Euronext surperforme nettement le marche (cours 177,70 EUR, chg1d +1,08 %, P&L +9,9 %) en tendance HAUSSE_CONFIRMEE (pente +2,94 %, ecart SMA200 +15,03 %, chg126d +21,96 %) avec un RSI14 a 60,9. Les actualites du jour confirment une dynamique favorable avec des levees de fonds au plus haut depuis 2021 et le projet d'extension des horaires jusqu'a 22h.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -33,7 +33,7 @@
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Getlink tient a 20,64 EUR (-0,86 % ce jour, +1,18 % sur 20j, +11,45 % sur 126j) pour un gain latent de +10,1 % sur le PMC de 18,74 EUR. Le titre evolue en tendance HAUSSE_CONFIRMEE (pente +1,53 %, ecart SMA200 +8,91 %) avec une tres faible volatilite (11 %) et un RSI14 a 58,8, validant la poursuite vers l'objectif de 21,47 EUR.",
+   "justification": "Getlink reste bien oriente a 20,58 EUR (chg1d -1,15 %, P&L +9,8 %) dans une tendance HAUSSE_CONFIRMEE (pente +1,52 %, ecart SMA200 +8,59 %, chg126d +11,12 %). Sa tres faible volatilite (11,3 %) et son RSI14 neutre a 56,8 justifient de viser l'objectif a 21,47 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -44,7 +44,7 @@
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Amundi resiste a la baisse du marche a 94,60 EUR (+0,26 % ce jour, +11,29 % sur 126j, +5,6 % sur la ligne) au-dessus de sa SMA50 (+1,59 %) et de sa SMA200 (+8,05 %). La tendance demeure HAUSSE_CONFIRMEE (pente +2,03 %, RSI14 a 58,1) sans element negatif dans les actualites du jour, maintenant la these intacte au-dessus du stop a 83,50 EUR.",
+   "justification": "Amundi resiste remarquablement a la baisse du marche (cours 94,30 EUR, chg1d -0,05 %, P&L +5,3 %) apres sa consolidation hebdomadaire (chg5d -5,79 %). Le titre reste en tendance HAUSSE_CONFIRMEE (pente +2,03 %, ecart SMA50 +1,28 %, ecart SMA200 +7,71 %) avec un RSI14 neutre a 57,3.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -54,8 +54,8 @@
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
-   "confiance": 77,
-   "justification": "Sartorius Stedim Biotech consolide marginalement a 222,80 EUR (-0,27 % ce jour, -0,62 % sur 20j, -0,8 % vs PMC 224,70 EUR) directement sur le support de sa SMA50 (+0,18 %). La tendance de fond reste HAUSSE_CONFIRMEE (pente +2,75 %, chg126d +37,62 %, ecart SMA200 +17,71 %, RSI14 a 56,6), sans menace sur le stop a 204 EUR.",
+   "confiance": 78,
+   "justification": "Sartorius Stedim Biotech progresse en seance (+0,81 % a 225,20 EUR, P&L +0,2 %) et se maintient au-dessus de sa SMA50 (+1,24 %) et de sa SMA200 (+18,97 %). La tendance reste HAUSSE_CONFIRMEE (pente +2,76 %, chg126d +39,1 %) avec un RSI14 sain a 59,2.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -65,8 +65,8 @@
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
-   "confiance": 75,
-   "justification": "Air Liquide subit un repli technique a 180,90 EUR (-1,99 % ce jour, -6,25 % sur 5j) qui ramene le RSI14 en SURVENTE a 26,5 tout en preservant un gain de +2,5 % sur la ligne. La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,98 %, ecart SMA200 +5,57 %, chg126d +8,69 %) avec une faible volatilite (16 %) et aucun catalyseur negatif dans les actualites, bien au-dessus du stop a 161,50 EUR.",
+   "confiance": 74,
+   "justification": "Air Liquide consolide a 181,76 EUR (chg1d -1,53 %, chg5d -5,8 %, P&L +3 %) et entre en zone de SURVENTE (RSI14 a 27,7). La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,98 %, ecart SMA200 +6,07 %, chg126d +9,2 %) avec une faible volatilite (15,4 %) et un cours largement au-dessus du stop a 161,5 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -76,8 +76,8 @@
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
-   "confiance": 70,
-   "justification": "Publicis recule a 101,45 EUR (-2,87 % ce jour, -6,84 % sur 5j, -0,9 % vs PMC 102,36 EUR) au contact de sa SMA50 (-0,82 %), mais conserve une configuration HAUSSE_CONFIRMEE (pente +3,30 %, ecart SMA200 +11,41 %, chg126d +15,05 %) avec un RSI14 neutre a 47,7. Aucune actualite negative ne vient invalider la these tant que le cours reste au-dessus du stop a 94,50 EUR.",
+   "confiance": 68,
+   "justification": "Publicis recule de -3,49 % a 100,80 EUR (P&L -1,5 %), affecte par les craintes sectorielles liees a l'IA citees dans les actualites et passant legerement sous sa SMA50 (102,28 EUR). Toutefois, la tendance de fond demeure HAUSSE_CONFIRMEE (pente +3,3 %, ecart SMA200 +10,7 %, chg126d +14,31 %, RSI14 46,1) et le stop d'invalidation a 94,5 EUR n'est pas menace.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -88,19 +88,16 @@
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Publicis%20Groupe%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22EssilorLuxottica%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
- ],
+ "fluxEnEchec": [],
  "meriques": {
   "ageJours": 93,
-  "nbPassages": 229,
-  "equity": 10031.45,
-  "perfPct": 0.31,
-  "cacPerfPct": -0.92,
-  "alphaPct": 1.24,
+  "nbPassages": 230,
+  "equity": 10029.29,
+  "perfPct": 0.29,
+  "cacPerfPct": -1.3,
+  "alphaPct": 1.59,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.26,
+  "sharpe": 0.25,
   "expositionPct": 47,
   "trades": {
    "nbAchats": 19,
@@ -164,7 +161,7 @@
   }
  },
  "stats": {
-  "equity": 10031.45,
+  "equity": 10029.29,
   "cash": 5312.35,
   "nbPositions": 7
  }
