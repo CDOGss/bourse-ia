@@ -1,134 +1,153 @@
 {
- "date": "2026-12-15T16:20:43.732Z",
+ "date": "2026-12-16T08:20:51.552Z",
  "dureeS": 47,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "PRUDENT",
  "regimeApplique": "PRUDENT",
- "resume_marche": "Seance de repli pour le CAC 40 qui cede 1,32 % a 8107,88 points dans un contexte de prudence alimente par les chiffres d'inflation americains et le resserrement de la Fed cites dans les actualites. La largeur de marche demeure FAIBLE avec seulement 44,3 % des 122 valeurs au-dessus de leur moyenne mobile 200 jours, ce qui impose un regime PRUDENT et l'absence de nouvel achat. Le portefeuille est investi a 53,7 % sur 8 lignes (plafond atteint), toutes en tendance HAUSSE_CONFIRMEE, avec 4653,40 EUR de cash disponible.",
+ "resume_marche": "Le CAC 40 recule de -1,95 % à 8055,55 points dans un contexte fragilisé par le repli de Wall Street, le resserrement de la Fed et la baisse des valeurs liées à l'IA comme Nvidia cités dans les actualités. La largeur de marché est FAIBLE avec seulement 42,6 % des 122 valeurs au-dessus de leur SMA200, imposant un régime PRUDENT. Aucun nouvel achat n'est engagé malgré 4653,40 EUR de cash disponible, et la gestion privilégie la sélectivité sur les 8 lignes en portefeuille.",
  "signaux": [
   {
-   "symbole": "SCR.PA",
-   "action": "CONSERVER",
-   "confiance": 83,
-   "justification": "Cours a 37,20 EUR (+0,76 % ce jour, +5,56 % sur 20 jours, +16,91 % sur 126 jours) en tendance HAUSSE_CONFIRMEE (pente +2,15 %, ecart SMA50 +6,75 %, ecart SMA200 +13,46 %) avec un RSI14 a 64,9. La position affiche +7,5 % pour un objectif a 39,63 EUR et beneficie d'un flux d'actualites positif (Ideal Investisseur et WanSquare soulignant la surperformance et l'interet des analystes).",
-   "prix_entree": null,
+   "symbole": "TTE.PA",
+   "action": "VENTE",
+   "confiance": 75,
+   "justification": "TotalEnergies recule de -3,57 % à 73,29 EUR (-8,91 % sur 5 jours, -10,6 % sur 20 jours) malgré l'annonce dans les actualités d'une coentreprise GNL avec Sembcorp à Singapour. Le cours passe sous sa SMA200 à 76,65 EUR (ecart_sma200_pct -4,39 %) et sa SMA50 à 80,11 EUR (ecart_sma50_pct -8,52 %), invalidant la thèse d'entrée fondée sur le maintien au-dessus de la SMA200 et la surperformance.",
+   "prix_entree": 73.29,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 31,70 EUR ou cassure de la SMA200 a 32,79 EUR."
+   "invalidation": null
+  },
+  {
+   "symbole": "SCR.PA",
+   "action": "CONSERVER",
+   "confiance": 84,
+   "justification": "Scor progresse à contre-courant de +2,11 % à 37,70 EUR (+6,98 % sur 20 jours, +18,48 % sur 126 jours), confirmé par les actualités soulignant sa résilience face au repli du SBF 120. En tendance HAUSSE_CONFIRMEE (pente +2,16 %, ecart_sma200_pct +14,97 %) avec un RSI14 à 67,8 non suracheté, la position (+9 % sur le PMC de 34,60 EUR) reste solide.",
+   "prix_entree": 37.7,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Cours a 175,60 EUR (-0,62 % ce jour, +5,97 % sur 20 jours, +19,62 % sur 126 jours) en tendance HAUSSE_CONFIRMEE (pente +2,99 %, ecart SMA20 +1,64 %, ecart SMA200 +13,81 %) avec un RSI14 a 63,2. Le titre conserve un gain de +8,6 % par rapport au PMC de 161,64 EUR et reste bien oriente vers l'objectif de 185,15 EUR.",
-   "prix_entree": null,
+   "justification": "Euronext fait preuve d'une nette résilience à 176,20 EUR (-0,28 % contre -1,95 % pour le CAC 40) en tendance HAUSSE_CONFIRMEE (pente +2,99 %, ecart_sma200_pct +14,19 %, chg126d +20,03 %). Le RSI14 à 64,5 reste neutre et la ligne affiche un gain de +9 % par rapport au PMC de 161,64 EUR.",
+   "prix_entree": 176.2,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture de la SMA50 a 170,90 EUR puis du stop a 149,00 EUR."
+   "invalidation": null
   },
   {
-   "symbole": "PUB.PA",
+   "symbole": "GET.PA",
    "action": "CONSERVER",
-   "confiance": 80,
-   "justification": "Cours a 103,60 EUR (-1,61 % ce jour, +2,02 % sur 20 jours, +18,10 % sur 126 jours) au-dessus de ses SMA20 (103,41 EUR), SMA50 (102,15 EUR) et SMA200 (90,93 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,28 %, RSI14 a 56,0). La position est a +1,2 % et reste dans sa dynamique haussiere relevee par Boursorama.",
-   "prix_entree": null,
+   "confiance": 78,
+   "justification": "Getlink reste positif en séance (+0,1 % à 20,72 EUR, +10,6 % vs PMC de 18,74 EUR) avec une volatilité très basse (10,3 %) et une tendance HAUSSE_CONFIRMEE (pente +1,56 %, ecart_sma200_pct +9,4 %). La reprise progressive du trafic Eurostar dans le tunnel sous la Manche citée dans les actualités maintient la thèse intacte.",
+   "prix_entree": 20.72,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Rupture de la SMA50 a 102,15 EUR et du stop a 94,50 EUR."
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 94,25 EUR (-1,21 % ce jour, +11,60 % sur 126 jours) soutenu par la SMA50 a 92,98 EUR (+1,36 %) et la SMA200 a 87,45 EUR (+7,78 %) en tendance HAUSSE_CONFIRMEE (pente +2,02 %, RSI14 a 61,6). Avec +5,2 % de plus-value latente, la these reste valide vers l'objectif de 102,58 EUR.",
-   "prix_entree": null,
+   "justification": "Amundi recule de -1,21 % à 94,25 EUR, surperformant le CAC 40 (-1,95 %), tout en se maintenant au-dessus de sa SMA50 (ecart_sma50_pct +1,36 %) et de sa SMA200 (ecart_sma200_pct +7,78 %). La tendance HAUSSE_CONFIRMEE (pente +2,02 %) et le RSI14 neutre à 61,6 soutiennent le maintien de la position (+5,2 % vs PMC).",
+   "prix_entree": 94.25,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure nette sous la SMA50 a 92,98 EUR puis sous le stop a 83,50 EUR."
-  },
-  {
-   "symbole": "AI.PA",
-   "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Cours a 185,06 EUR (+0,13 % ce jour contre -1,32 % pour le CAC 40) prenant appui sur la SMA50 a 183,70 EUR (+0,74 %) et restant en tendance HAUSSE_CONFIRMEE (pente +2,01 %, ecart SMA200 +8,09 %, chg126d +11,68 %). Avec un RSI14 detendu a 40,7 et une volatilite faible de 14,7 %, le titre (+4,9 %) reste bien positionne.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure en cloture sous la SMA200 a 171,21 EUR et le stop a 161,50 EUR."
-  },
-  {
-   "symbole": "GET.PA",
-   "action": "CONSERVER",
-   "confiance": 77,
-   "justification": "Cours a 20,76 EUR (+0,29 % ce jour, +2,17 % sur 20 jours, +11,13 % sur 126 jours) en tendance HAUSSE_CONFIRMEE (pente +1,56 %, ecart SMA200 +9,61 %) avec une tres faible volatilite de 10,3 % et un RSI14 a 66,2. La ligne (+10,8 %) approche de l'objectif de 21,47 EUR sans signe d'invalidation.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Retour sous la SMA50 a 19,97 EUR puis cassure du stop a 17,50 EUR."
+   "invalidation": null
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
-   "confiance": 75,
-   "justification": "Cours a 223,60 EUR (+0,54 % ce jour malgre la baisse du marche, +15,32 % sur 63 jours, +36,93 % sur 126 jours) au contact de sa SMA50 a 222,26 EUR (+0,60 %) et en tendance HAUSSE_CONFIRMEE (pente +2,73 %, ecart SMA200 +18,29 %, RSI14 a 50,6). Malgre la consolidation signalee par Boursorama et un PnL a -0,5 %, le support tient largement au-dessus du stop a 204,00 EUR.",
-   "prix_entree": null,
+   "confiance": 77,
+   "justification": "Sartorius Stedim Biotech résiste en hausse (+0,18 % à 222,80 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,73 %, chg126d +36,44 %, ecart_sma200_pct +17,87 %). Le cours s'appuie sur sa SMA50 (ecart_sma50_pct +0,25 %) avec un RSI14 équilibré à 49,8.",
+   "prix_entree": 222.8,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Rupture confirmee de la SMA50 a 222,26 EUR ouvrant la voie vers le stop a 204,00 EUR."
+   "invalidation": null
   },
   {
-   "symbole": "TTE.PA",
+   "symbole": "AI.PA",
    "action": "CONSERVER",
-   "confiance": 67,
-   "justification": "Cours a 73,91 EUR (-2,75 % ce jour, -9,84 % sur 20 jours, PnL -3,7 %) passe sous la SMA200 a 76,66 EUR (-3,58 %), ce qui fragilise la dynamique de court terme. Toutefois, la tendance de fond demeure HAUSSE_CONFIRMEE (pente +1,76 %, chg126d +4,22 %), le RSI14 a 38,9 approche d'une zone de soutien et le stop a 70,50 EUR n'est pas enfonce.",
-   "prix_entree": null,
+   "confiance": 76,
+   "justification": "Air Liquide cède -1,56 % à 181,94 EUR (-6,15 % sur 5 jours) dans un marché baissier, avec un RSI14 détendu à 34,4 et une volatilité modérée (15,5 %). La tendance demeure HAUSSE_CONFIRMEE (pente +2 %, ecart_sma200_pct +6,28 %) et les actualités sociales locales à Sassenage n'invalident pas la thèse de fond.",
+   "prix_entree": 181.94,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture du stop de protection a 70,50 EUR."
+   "invalidation": null
+  },
+  {
+   "symbole": "PUB.PA",
+   "action": "CONSERVER",
+   "confiance": 74,
+   "justification": "Publicis Groupe corrige de -3,89 % à 101,20 EUR (-1,1 % vs PMC de 102,36 EUR) sans nouvelle fondamentale négative dans les actualités. Le titre reste en tendance HAUSSE_CONFIRMEE (pente +3,27 %, ecart_sma200_pct +11,31 %, chg126d +15,37 %) avec un RSI14 neutre à 49,1 et demeure nettement au-dessus de son stop à 94,50 EUR.",
+   "prix_entree": 101.2,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
- "appliques": [],
+ "appliques": [
+  {
+   "symbole": "TTE.PA",
+   "nom": "TotalEnergies",
+   "action": "VENTE",
+   "shares": 9,
+   "prix": 73.29,
+   "montant": 658.95,
+   "pnlPct": -4.47,
+   "pnlEur": -31.53,
+   "motif": "TotalEnergies recule de -3,57 % à 73,29 EUR (-8,91 % sur 5 jours, -10,6 % sur 20 jours) malgré l'annonce dans les actualités d'une coentreprise GNL avec Sembcorp à Singapour. Le cours passe sous sa SMA200 à 76,65 EUR (ecart_sma200_pct -4,39 %) et sa SMA50 à 80,11 EUR (ecart_sma50_pct -8,52 %), invalidant la thèse d'entrée fondée sur le maintien au-dessus de la SMA200 et la surperformance."
+  }
+ ],
  "rejetes": [],
  "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Nexity%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Vicat%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+  "HTTP 429 sur https://news.google.com/rss/search?q=CAC%2040%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=marches%20actions%20zone%20euro%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Abfmtv.com%20OR%20site%3Acapital.fr%20bourse%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Aboursorama.com%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Azonebourse.com%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22TotalEnergies%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Amundi%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Voltalia%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Virbac%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
  ],
  "meriques": {
-  "ageJours": 92,
-  "nbPassages": 225,
-  "equity": 10054.63,
-  "perfPct": 0.55,
-  "cacPerfPct": -0.12,
-  "alphaPct": 0.67,
+  "ageJours": 93,
+  "nbPassages": 226,
+  "equity": 10030.91,
+  "perfPct": 0.31,
+  "cacPerfPct": -0.77,
+  "alphaPct": 1.08,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.38,
-  "expositionPct": 53.7,
+  "sharpe": 0.26,
+  "expositionPct": 47,
   "trades": {
    "nbAchats": 19,
-   "nbSolde": 11,
-   "tauxReussitePct": 27.3,
+   "nbSolde": 12,
+   "tauxReussitePct": 25,
    "gainMoyenPct": 15.41,
-   "perteMoyennePct": -10.03,
-   "profitFactor": 0.68,
+   "perteMoyennePct": -9.41,
+   "profitFactor": 0.64,
    "montantGagne": 351.53,
-   "montantPerdu": 519.99
+   "montantPerdu": 550.83
   },
   "couts": {
-   "fraisCumules": 20.57,
+   "fraisCumules": 21.23,
    "ttfCumule": 38.84,
-   "totalEur": 59.41,
+   "totalEur": 60.07,
    "montantAchete": 12991.54,
-   "coutEnPctDuCapital": 0.59
+   "coutEnPctDuCapital": 0.6
   },
   "signaux": {
    "achats": {
@@ -139,7 +158,7 @@
     "alphaMoyen1sPct": -0.54
    },
    "ventes": {
-    "nb": 7,
+    "nb": 8,
     "nbEvalues": 7,
     "tauxReussitePct": 57.1,
     "alphaMoyen1mPct": -1.42,
@@ -163,7 +182,7 @@
   "verdict": {
    "etat": "PAS_ENCORE_CONCLUANT",
    "raisons": [
-    "il faut 20 positions soldees (actuellement 11)"
+    "il faut 20 positions soldees (actuellement 12)"
    ],
    "criteres": {
     "ageMinJours": 90,
@@ -175,8 +194,8 @@
   }
  },
  "stats": {
-  "equity": 10054.63,
-  "cash": 4653.4,
-  "nbPositions": 8
+  "equity": 10030.91,
+  "cash": 5312.35,
+  "nbPositions": 7
  }
 }
