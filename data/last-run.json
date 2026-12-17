@@ -1,28 +1,28 @@
 {
- "date": "2026-12-17T10:20:41.965Z",
- "dureeS": 38,
+ "date": "2026-12-17T12:20:40.383Z",
+ "dureeS": 41,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "PRUDENT",
  "regimeApplique": "PRUDENT",
- "resume_marche": "Le CAC 40 progresse de +0,36 % a 8041,9 points, soutenu par la technologie avec STMicroelectronics (+6,9 %), tandis que la baisse de l'inflation en zone euro pour novembre est confirmee. Toutefois, la largeur de marche reste partagee avec seulement 46,7 % des 122 valeurs au-dessus de leur SMA200 (etat PARTAGEE) dans l'attente des decisions de taux de la BCE et de la BoE ce jour. Ce contexte incite a la prudence, a conserver nos 7 positions haussieres (47 % investis) et a ne pas initier de nouvel achat avant la reunion de la BCE.",
+ "resume_marche": "Le CAC 40 progresse modestement de 0,48 % a 8051,74 points dans le sillage de Wall Street et du rebond technologique, tandis que la largeur de marche reste partagee avec seulement 48,4 % des 122 valeurs au-dessus de leur SMA200. La Banque d'Angleterre a maintenu son taux directeur inchange et le marche attend une troisieme hausse de taux de la BCE cette annee, ce qui incite a la prudence malgre des mouvements sectoriels marques comme le rebond des semi-conducteurs et la chute de Stellantis.",
  "signaux": [
+  {
+   "symbole": "SAN.PA",
+   "action": "ACHAT",
+   "confiance": 78,
+   "justification": "Sanofi consolide a 96,61 EUR (-0,99 %) exactement sur sa SMA20 (ecart_sma20_pct -0,46 %) apres un solide parcours (chg63d +29,52 %, chg126d +31,35 %) en tendance HAUSSE_CONFIRMEE (pente +2,29 %) avec un RSI14 detendu a 45,0. Le dossier beneficie ce jour d'un catalyseur dans les actualites avec le maintien de Deutsche Bank a l'achat ; la taille est reduite a 6 % compte tenu du regime PRUDENT et de ",
+   "prix_entree": 96.61,
+   "stop_perte": 86.5,
+   "prise_profit": null,
+   "taille_pct": 6,
+   "invalidation": "Cassure en cloture sous la SMA50 a 86,24 EUR (stop a 86,50 EUR), qui invaliderait la dynamique haussiere de moyen terme."
+  },
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 84,
-   "justification": "Cours a 37,72 EUR (+0,11 % ce jour, +8,52 % sur 20j) en tendance HAUSSE_CONFIRMEE (pente +2,22 %, chg126d +20,51 %, ecart_sma200_pct +14,75 %) avec un RSI14 a 64,7 non sature et un gain de +9 % vs PMC 34,60 EUR. L'actualite Boursorama confirme la poursuite de la progression vers l'objectif de 39,63 EUR.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": null
-  },
-  {
-   "symbole": "ENX.PA",
-   "action": "CONSERVER",
-   "confiance": 80,
-   "justification": "Cours a 173,90 EUR (-1,64 % ce jour suite a l'abaissement d'UBS qui n'est plus a l'achat selon Zonebourse), mais le titre reste sur sa SMA20 (173,76 EUR) et en hausse de +5,01 % sur 20j. La tendance HAUSSE_CONFIRMEE reste intacte (pente +2,88 %, ecart_sma200_pct +12,46 %, RSI14 a 53,3) avec un PnL de +7,6 % et un stop eloigne a 149 EUR.",
+   "justification": "Scor cote 37,72 EUR (+9,0 % sur le PRU de 34,60 EUR), a seulement 0,47 % de son plus haut 52 semaines, en tendance HAUSSE_CONFIRMEE (pente +2,22 %, chg20d +8,52 %, ecart_sma200_pct +14,75 %, RSI14 a 64,7). Les actualites du jour confirment la poursuite de la progression vers l'objectif de 39,63 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -32,8 +32,19 @@
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
-   "confiance": 80,
-   "justification": "Rebond du jour de +2,13 % a 230,20 EUR (+2,4 % vs PMC 224,70 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,80 %, ecart_sma200_pct +21,40 %, chg126d +41,05 %) et RSI14 sain a 60,6. La these est confortee par l'actualite Zonebourse indiquant que Bernstein reste positif sur le dossier.",
+   "confiance": 81,
+   "justification": "Sartorius Stedim Biotech rebondit de 2,48 % a 231,00 EUR (+2,8 % sur le PRU) en tendance HAUSSE_CONFIRMEE (pente +2,80 %, ecart_sma200_pct +21,82 %, chg126d +41,54 %, RSI14 a 61,3). Les actualites du jour signalent le maintien d'un avis positif de Bernstein et une cible technique immediate vers la resistance des 238 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
+  },
+  {
+   "symbole": "ENX.PA",
+   "action": "CONSERVER",
+   "confiance": 79,
+   "justification": "Malgre un repli de 3,00 % en seance a 171,50 EUR (+6,1 % sur le PRU), Euronext reste solidement ancre en tendance HAUSSE_CONFIRMEE (pente +2,87 %, ecart_sma200_pct +10,92 %, chg126d +18,03 %) et s'appuie sur sa SMA50 a 171,38 EUR avec un RSI14 neutre a 49,4.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -44,7 +55,7 @@
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 20,54 EUR (-0,58 % ce jour, +1,08 % sur 20j) affichant une volatilite annuelle tres faible (11 %) en tendance HAUSSE_CONFIRMEE (pente +1,50 %, ecart_sma200_pct +8,31 %, RSI14 a 56,2). Le gain latent atteint +9,6 % vs PMC 18,74 EUR en direction de l'objectif a 21,47 EUR.",
+   "justification": "Getlink se maintient a 20,56 EUR (+9,7 % sur le PRU) en tendance HAUSSE_CONFIRMEE (pente +1,50 %, ecart_sma200_pct +8,41 %, RSI14 a 56,8) avec une volatilite tres faible de 10,9 %. La these defensives reste valide a l'approche de l'objectif de 21,47 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -55,7 +66,7 @@
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 94,90 EUR (+0,85 % ce jour, +0,42 % sur 20j) au-dessus de sa SMA50 (93,27 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,06 %, ecart_sma200_pct +8,27 %, chg126d +14,41 %) avec un RSI14 a 53,2. La position reste en gain de +6 % vs PMC 89,56 EUR bien au-dessus du stop a 83,50 EUR.",
+   "justification": "Amundi gagne 1,01 % a 95,05 EUR (+6,1 % sur le PRU) en tendance HAUSSE_CONFIRMEE (pente +2,06 %, ecart_sma50_pct +1,91 %, ecart_sma200_pct +8,44 %, RSI14 a 53,7), maintenant intacte la trajectoire vers l'objectif de 102,58 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -65,8 +76,8 @@
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
-   "confiance": 73,
-   "justification": "Repli a 180,44 EUR (-0,66 % ce jour, -4,60 % sur 20j) sous la SMA20 (189,27 EUR) et la SMA50 (184,20 EUR) avec un RSI14 tres bas a 19,5 en SURVENTE, dans un contexte de prises de gains evoquees par Le Revenu et d'une opinion neutre maintenue par RBC. La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,96 %, ecart_sma200_pct +5,21 %, chg126d +6,29 %) et le cours demeure au-dessus du PMC (176,44 EU",
+   "confiance": 72,
+   "justification": "Air Liquide recule a 180,72 EUR (-0,51 % en seance, +2,4 % sur le PRU) apres la cassure de son plancher de 30 seances et des prises de benefices signalees dans la presse, avec RBC neutre ce matin. Toutefois, la tendance de fond reste HAUSSE_CONFIRMEE (pente +1,96 %, ecart_sma200_pct +5,37 %, stop a 161,50 EUR) et le RSI14 atteint une zone de survente marquee a 19,8.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -76,8 +87,8 @@
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
-   "confiance": 70,
-   "justification": "Consolidation a 100,25 EUR (-0,50 % ce jour, -4,89 % sur 5j) juste sous la SMA50 (102,38 EUR) avec un RSI14 detendu a 43,8 et un PnL de -2,1 % vs PMC 102,36 EUR. La tendance HAUSSE_CONFIRMEE reste vigoureuse (pente +3,31 %, ecart_sma200_pct +9,95 %, chg126d +13,82 %) et le stop a 94,50 EUR n'est pas menace.",
+   "confiance": 71,
+   "justification": "Publicis se stabilise a 100,95 EUR (+0,20 % en seance, -1,4 % sur le PRU) juste sous sa SMA50 (ecart_sma50_pct -1,41 %) tout en conservant une tendance HAUSSE_CONFIRMEE (pente +3,31 %, ecart_sma200_pct +10,71 %, chg126d +14,61 %, RSI14 a 45,5) bien au-dessus du stop a 94,50 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -86,21 +97,32 @@
   }
  ],
  "signaux_ecartes": [],
- "appliques": [],
+ "appliques": [
+  {
+   "symbole": "SAN.PA",
+   "nom": "Sanofi",
+   "action": "ACHAT",
+   "shares": 6,
+   "prix": 96.61,
+   "montant": 581.98,
+   "motif": "Sanofi consolide a 96,61 EUR (-0,99 %) exactement sur sa SMA20 (ecart_sma20_pct -0,46 %) apres un solide parcours (chg63d +29,52 %, chg126d +31,35 %) en tendance HAUSSE_CONFIRMEE (pente +2,29 %) avec un RSI14 detendu a 45,0. Le dossier beneficie ce jour d'un catalyseur dans les actualites avec le maintien de Deutsche Bank a l'achat ; la taille est reduite a 6 % compte tenu du regime PRUDENT et de ",
+   "confiance": 78
+  }
+ ],
  "rejetes": [],
  "fluxEnEchec": [],
  "meriques": {
   "ageJours": 94,
-  "nbPassages": 232,
-  "equity": 10024.11,
-  "perfPct": 0.24,
-  "cacPerfPct": -0.93,
-  "alphaPct": 1.18,
+  "nbPassages": 233,
+  "equity": 10021.01,
+  "perfPct": 0.21,
+  "cacPerfPct": -0.81,
+  "alphaPct": 1.02,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.22,
-  "expositionPct": 47,
+  "sharpe": 0.2,
+  "expositionPct": 52.8,
   "trades": {
-   "nbAchats": 19,
+   "nbAchats": 20,
    "nbSolde": 12,
    "tauxReussitePct": 25,
    "gainMoyenPct": 15.41,
@@ -110,15 +132,15 @@
    "montantPerdu": 550.83
   },
   "couts": {
-   "fraisCumules": 21.23,
-   "ttfCumule": 38.84,
-   "totalEur": 60.07,
-   "montantAchete": 12991.54,
-   "coutEnPctDuCapital": 0.6
+   "fraisCumules": 21.81,
+   "ttfCumule": 40.58,
+   "totalEur": 62.39,
+   "montantAchete": 13573.52,
+   "coutEnPctDuCapital": 0.62
   },
   "signaux": {
    "achats": {
-    "nb": 19,
+    "nb": 20,
     "nbEvalues": 19,
     "tauxReussitePct": 68.4,
     "alphaMoyen1mPct": 0.45,
@@ -161,8 +183,8 @@
   }
  },
  "stats": {
-  "equity": 10024.11,
-  "cash": 5312.35,
-  "nbPositions": 7
+  "equity": 10021.01,
+  "cash": 4730.37,
+  "nbPositions": 8
  }
 }
