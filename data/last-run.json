@@ -1,88 +1,88 @@
 {
- "date": "2026-12-17T08:20:43.339Z",
- "dureeS": 42,
+ "date": "2026-12-17T10:20:41.965Z",
+ "dureeS": 38,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "PRUDENT",
  "regimeApplique": "PRUDENT",
- "resume_marche": "Le CAC 40 progresse moderement a 8040,16 points (+0,34 %) mais la largeur de marche reste PARTAGEE avec seulement 46,7 % des 122 valeurs au-dessus de leur SMA200. La seance est tres polarisee entre le rebond technologique (STMicroelectronics +11,57 %, Soitec +6,70 %) et les degagements sur le luxe (Kering -6,51 %, LVMH -2,92 %, EssilorLuxottica -4,08 %) ainsi que l'automobile (Forvia -10,57 %, Stellantis -8,14 %), sur fond d'attente d'une troisieme hausse de taux de la BCE cette annee selon Les Echos. Avec un portefeuille investi a 47 % sur sept lignes toutes en HAUSSE_CONFIRMEE et 5312,35 EUR de cash disponible, l'environnement commande la prudence et la conservation des positions sans nouvel achat.",
+ "resume_marche": "Le CAC 40 progresse de +0,36 % a 8041,9 points, soutenu par la technologie avec STMicroelectronics (+6,9 %), tandis que la baisse de l'inflation en zone euro pour novembre est confirmee. Toutefois, la largeur de marche reste partagee avec seulement 46,7 % des 122 valeurs au-dessus de leur SMA200 (etat PARTAGEE) dans l'attente des decisions de taux de la BCE et de la BoE ce jour. Ce contexte incite a la prudence, a conserver nos 7 positions haussieres (47 % investis) et a ne pas initier de nouvel achat avant la reunion de la BCE.",
  "signaux": [
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 84,
-   "justification": "Cours a 37,58 EUR (+0,32 % ce jour, +7,31 % sur 20j, +19,53 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,18 % de pente), ecart_sma200_pct +14,47 % et RSI14 a 63,6 (NEUTRE). En plus-value de +8,6 % (PMC 34,60 EUR, stop 31,70 EUR, objectif 39,63 EUR) avec une actualite Boursorama confirmant la progression du titre.",
-   "prix_entree": 37.58,
-   "stop_perte": 1e-9,
+   "justification": "Cours a 37,72 EUR (+0,11 % ce jour, +8,52 % sur 20j) en tendance HAUSSE_CONFIRMEE (pente +2,22 %, chg126d +20,51 %, ecart_sma200_pct +14,75 %) avec un RSI14 a 64,7 non sature et un gain de +9 % vs PMC 34,60 EUR. L'actualite Boursorama confirme la poursuite de la progression vers l'objectif de 39,63 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 1e-9,
-   "invalidation": "Cloture sous le stop a 31,70 EUR ou cassure de la SMA200 (32,83 EUR)."
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
-   "confiance": 82,
-   "justification": "Cours a 173,90 EUR (-1,08 % ce jour, +5,01 % sur 20j, +19,35 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,93 % de pente), au-dessus de la SMA20 (173,20 EUR) et a +12,58 % de la SMA200 avec un RSI14 a 54,2. Position a +7,6 % (PMC 161,64 EUR, stop 149 EUR, objectif 185,15 EUR) et sans element d'invalidation malgre la mention par Les Echos d'une revision d'opinion d'UBS.",
-   "prix_entree": 173.9,
+   "confiance": 80,
+   "justification": "Cours a 173,90 EUR (-1,64 % ce jour suite a l'abaissement d'UBS qui n'est plus a l'achat selon Zonebourse), mais le titre reste sur sa SMA20 (173,76 EUR) et en hausse de +5,01 % sur 20j. La tendance HAUSSE_CONFIRMEE reste intacte (pente +2,88 %, ecart_sma200_pct +12,46 %, RSI14 a 53,3) avec un PnL de +7,6 % et un stop eloigne a 149 EUR.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 149 EUR ou perte de la tendance haussiere."
+   "invalidation": null
+  },
+  {
+   "symbole": "DIM.PA",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "justification": "Rebond du jour de +2,13 % a 230,20 EUR (+2,4 % vs PMC 224,70 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,80 %, ecart_sma200_pct +21,40 %, chg126d +41,05 %) et RSI14 sain a 60,6. La these est confortee par l'actualite Zonebourse indiquant que Bernstein reste positif sur le dossier.",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 20,64 EUR (-0,86 % ce jour, +1,18 % sur 20j, +11,45 % sur 126j) en tendance HAUSSE_CONFIRMEE (+1,53 % de pente) avec une volatilite annuelle tres faible de 11 % et un RSI14 a 58,8. La position gagne +10,1 % (PMC 18,74 EUR, stop 17,50 EUR) et reste bien orientee vers son objectif de 21,47 EUR.",
-   "prix_entree": 20.64,
+   "justification": "Cours a 20,54 EUR (-0,58 % ce jour, +1,08 % sur 20j) affichant une volatilite annuelle tres faible (11 %) en tendance HAUSSE_CONFIRMEE (pente +1,50 %, ecart_sma200_pct +8,31 %, RSI14 a 56,2). Le gain latent atteint +9,6 % vs PMC 18,74 EUR en direction de l'objectif a 21,47 EUR.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 17,50 EUR ou sous la SMA200 a 18,95 EUR."
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 94,80 EUR (+0,48 % ce jour, -5,29 % sur 5j, +11,53 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,04 % de pente), soutenu au-dessus de la SMA50 (ecart +1,81 %) et de la SMA200 (+8,28 %) avec un RSI14 a 58,6. La position reste a +5,9 % (PMC 89,56 EUR, stop 83,50 EUR, objectif 102,58 EUR).",
-   "prix_entree": 94.8,
+   "justification": "Cours a 94,90 EUR (+0,85 % ce jour, +0,42 % sur 20j) au-dessus de sa SMA50 (93,27 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,06 %, ecart_sma200_pct +8,27 %, chg126d +14,41 %) avec un RSI14 a 53,2. La position reste en gain de +6 % vs PMC 89,56 EUR bien au-dessus du stop a 83,50 EUR.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture de la SMA200 (87,55 EUR) et du stop a 83,50 EUR."
-  },
-  {
-   "symbole": "DIM.PA",
-   "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Cours a 228,40 EUR (+2,24 % ce jour, +16,47 % sur 63j, +41,07 % sur 126j) en tendance HAUSSE_CONFIRMEE (+2,77 % de pente), repassant au-dessus de sa SMA20 (227,09 EUR) avec un ecart_sma200_pct de +20,65 % et un RSI14 a 62,1. La position affiche +1,6 % (PMC 224,70 EUR, stop 204 EUR, objectif 257,37 EUR).",
-   "prix_entree": 228.4,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 204 EUR ou rupture de la SMA50 (222,51 EUR) avec retournement de pente."
+   "invalidation": null
   },
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
-   "confiance": 74,
-   "justification": "Cours a 180,92 EUR (-1,98 % ce jour, -6,24 % sur 5j, +8,70 % sur 126j) avec un RSI14 a 26,5 (SURVENTE), mais une tendance de fond qui demeure HAUSSE_CONFIRMEE (+1,98 % de pente, ecart_sma200_pct +5,58 %). Position a +2,5 % (PMC 176,44 EUR, stop 161,50 EUR), soutenue par l'annonce de Bourse Direct d'un investissement de plus de 100 M$ dans le Midwest americain malgre le maintien d'une opinion neutr",
-   "prix_entree": 180.92,
+   "confiance": 73,
+   "justification": "Repli a 180,44 EUR (-0,66 % ce jour, -4,60 % sur 20j) sous la SMA20 (189,27 EUR) et la SMA50 (184,20 EUR) avec un RSI14 tres bas a 19,5 en SURVENTE, dans un contexte de prises de gains evoquees par Le Revenu et d'une opinion neutre maintenue par RBC. La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,96 %, ecart_sma200_pct +5,21 %, chg126d +6,29 %) et le cours demeure au-dessus du PMC (176,44 EU",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture de la SMA200 (171,35 EUR) puis du stop a 161,50 EUR."
+   "invalidation": null
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 70,
-   "justification": "Cours a 100,45 EUR (-3,83 % ce jour, -7,76 % sur 5j, +13,91 % sur 126j), revenant sous sa SMA50 (-1,78 %) mais restant en tendance HAUSSE_CONFIRMEE (+3,29 % de pente) a +10,32 % au-dessus de sa SMA200 (91,05 EUR) avec un RSI14 detendu a 45,3. La position est legerement negative a -1,9 % (PMC 102,36 EUR) mais reste nettement au-dessus du stop a 94,50 EUR.",
-   "prix_entree": 100.45,
+   "justification": "Consolidation a 100,25 EUR (-0,50 % ce jour, -4,89 % sur 5j) juste sous la SMA50 (102,38 EUR) avec un RSI14 detendu a 43,8 et un PnL de -2,1 % vs PMC 102,36 EUR. La tendance HAUSSE_CONFIRMEE reste vigoureuse (pente +3,31 %, ecart_sma200_pct +9,95 %, chg126d +13,82 %) et le stop a 94,50 EUR n'est pas menace.",
+   "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 94,50 EUR, ce qui invaliderait le maintien au-dessus de la SMA200."
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
@@ -91,13 +91,13 @@
  "fluxEnEchec": [],
  "meriques": {
   "ageJours": 94,
-  "nbPassages": 231,
-  "equity": 10023.53,
+  "nbPassages": 232,
+  "equity": 10024.11,
   "perfPct": 0.24,
-  "cacPerfPct": -0.96,
-  "alphaPct": 1.19,
+  "cacPerfPct": -0.93,
+  "alphaPct": 1.18,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.21,
+  "sharpe": 0.22,
   "expositionPct": 47,
   "trades": {
    "nbAchats": 19,
@@ -161,7 +161,7 @@
   }
  },
  "stats": {
-  "equity": 10023.53,
+  "equity": 10024.11,
   "cash": 5312.35,
   "nbPositions": 7
  }
