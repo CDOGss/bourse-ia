@@ -1,118 +1,120 @@
 {
- "date": "2026-12-18T14:21:10.974Z",
- "dureeS": 41,
+ "date": "2026-12-18T16:20:55.922Z",
+ "dureeS": 37,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
- "regime": "PRUDENT",
- "regimeApplique": "PRUDENT",
- "resume_marche": "Le CAC 40 progresse moderement de +0,34 % a 8101,66 points dans une seance marquee par un rebond technologique mais qui reste fragile sur la semaine selon Les Echos. La largeur de marche demeure partagee (etat PARTAGEE) avec seulement 47,5 % des 122 valeurs au-dessus de leur SMA200 et des divergences sectorielles nettes (pression sur Stellantis et le luxe comme Kering, rebond sur Capgemini et Vusion). Le portefeuille etant deja au plafond de 8 positions ouvertes pour 52,9 % investis, le suivi des theses en cours prime sans nouvel achat.",
+ "regime": "NORMAL",
+ "regimeApplique": "NORMAL",
+ "resume_marche": "Le CAC 40 progresse de +1,02 % a 8157,18 points dans un marche a la largeur PARTAGEE, avec exactement 50 % des 122 valeurs de l'univers au-dessus de leur SMA200. La seance reste constructive malgre des contrastes sectoriels marques dans l'actualite, notamment les pauses de production chez Stellantis, la baisse de Kering sous 152,50 EUR et un rebond de Capgemini. Le portefeuille est investi a 53 % (valorisation 10069,27 EUR pour 4730,37 EUR de cash) sur 8 lignes, soit le maximum autorise, toutes en tendance HAUSSE_CONFIRMEE.",
  "signaux": [
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 84,
-   "justification": "Scor progresse de +1,18 % a 37,86 EUR (+8,05 % sur 20 jours, +18,98 % sur 126 jours, gain latent +9,4 %) en tendance HAUSSE_CONFIRMEE (pente +2,22 %, ecart_sma200_pct +15,05 %) avec un RSI14 sain a 62,8. La finalisation des accords de reassurance vie avec Japan Post Insurance rapportee ce jour par Zonebourse et Ideal Investisseur conforte la these.",
+   "justification": "Position en gain de +10,1 % au cours de 38,08 EUR (+1,76 % ce jour, +8,68 % sur 20j, +19,67 % sur 126j), sur son plus haut 52 semaines en tendance HAUSSE_CONFIRMEE (+2,23 % de pente) avec un RSI14 de 64,1 non sature. L'actualite confirme le catalyseur operationnel avec la finalisation d'accords de reassurance vie avec Japan Post Insurance, laissant viser l'objectif de 39,63 EUR au-dessus du stop a",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture du stop a 31,70 EUR ou degradation de la tendance sous la SMA200 a 32,91 EUR."
+   "invalidation": null
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Sartorius Stedim Biotech se maintient a 230,40 EUR (chg1d 0 %, chg63d +14,29 %, chg126d +36,17 %, gain latent +2,5 %) en tendance HAUSSE_CONFIRMEE (pente +2,84 %, ecart_sma200_pct +21,28 %) avec un RSI14 equilibre a 59,4. Aucune actualite negative ne remet en cause la dynamique de fond.",
+   "justification": "Le titre s'apprecie de +0,69 % a 232 EUR (+3,2 % de PNL) et reste porte par une tendance HAUSSE_CONFIRMEE (+2,85 % de pente, chg126d +37,12 %, ecart_sma200_pct +22,12 %) avec un RSI14 a 60,9. L'avis positif d'AlphaValue rapporte par Bourse Direct soutient la these vers l'objectif de 257,37 EUR avec un stop a 204 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 204,00 EUR ou perte de la tendance HAUSSE_CONFIRMEE."
+   "invalidation": null
   },
   {
    "symbole": "SAN.PA",
    "action": "CONSERVER",
-   "confiance": 79,
-   "justification": "Sanofi consolide a 96,72 EUR (+0,29 %, pnl_pct -0,3 %) juste sur sa SMA20 (ecart_sma20_pct -0,30 %) apres +15,43 % sur 20 jours et +31,50 % sur 126 jours, en tendance HAUSSE_CONFIRMEE (pente +2,28 %, RSI14 detendu a 45,7). L autorisation au Japon du Dupixent chez les enfants contre l urticaire chronique spontanee (Le Revenu) apporte un catalyseur positif.",
+   "confiance": 80,
+   "justification": "Au cours de 97,35 EUR (+0,94 % ce jour, +0,4 % de PNL), Sanofi consolide sainement sur sa SMA20 (ecart_sma20_pct +0,32 %, RSI14 a 48,7) apres +16,18 % sur 20j et +32,36 % sur 126j en tendance HAUSSE_CONFIRMEE (+2,28 %). L'actualite du jour mentionne la securisation de six ans de commandes d'Euroapi avec Sanofi, confirmant la dynamique vers l'objectif de 111,1 EUR (stop 86,5 EUR).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture du stop a 86,50 EUR, proche de la SMA50 a 86,22 EUR."
+   "invalidation": null
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 79,
-   "justification": "Getlink affiche une grande stabilite a 20,54 EUR (chg1d 0 %, volatilite tres faible a 10,3 %, gain latent +9,6 %) en tendance HAUSSE_CONFIRMEE (pente +1,49 %, ecart_sma200_pct +8,23 %, chg126d +11,03 %) avec un RSI14 a 54,1. Le titre reste proche de son plus haut sur 52 semaines (21,00 EUR).",
+   "justification": "Getlink affiche un gain de +10,4 % a 20,68 EUR (+0,68 % ce jour, +2,78 % sur 20j, +11,78 % sur 126j) en tendance HAUSSE_CONFIRMEE (+1,5 % de pente, ecart_sma200_pct +8,97 %) avec une volatilite tres faible de 10,5 % et un RSI14 a 57,6. Le titre evolue a -1,52 % de son plus haut 52s et reste bien oriente vers l'objectif de 21,47 EUR (stop 17,5 EUR).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 17,50 EUR ou passage sous la SMA200 a 18,98 EUR."
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
-   "confiance": 77,
-   "justification": "Amundi gagne +0,52 % a 96,10 EUR (+4,63 % sur 20 jours, +15,57 % sur 126 jours, gain latent +7,3 %) en tendance HAUSSE_CONFIRMEE (pente +2,10 %, ecart_sma200_pct +9,51 %, RSI14 a 52,5). L article de Social Mag sur les conflits d interets LCL/Amundi epingle par l AMF est a surveiller mais n affecte pas la tendance technique.",
+   "confiance": 78,
+   "justification": "Amundi progresse de +1,15 % a 96,7 EUR (+8 % de PNL, chg20d +5,28 %, chg126d +16,3 %) en tendance HAUSSE_CONFIRMEE (+2,11 % de pente, ecart_sma200_pct +10,19 %) avec un RSI14 neutre a 54,3. La cession immobiliere de la Schillerhaus pour 60 millions d'euros annoncee ce jour n'altere pas la these vers l'objectif de 102,58 EUR (stop 83,5 EUR).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure du stop a 83,50 EUR ou degradation marquee suite aux suites reglementaires AMF."
+   "invalidation": null
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 76,
-   "justification": "Euronext reprend +0,82 % a 171,90 EUR (+3,87 % sur 20 jours, +20,55 % sur 126 jours, gain latent +6,3 %) en prenant appui sur sa SMA50 (ecart_sma50_pct +0,22 %) dans une tendance HAUSSE_CONFIRMEE (pente +2,82 %, ecart_sma200_pct +11,07 %) avec un RSI14 a 45,5.",
+   "justification": "Euronext rebondit de +1,58 % a 173,2 EUR (+7,2 % de PNL, chg20d +4,65 %, chg126d +21,46 %) en tendance HAUSSE_CONFIRMEE (+2,82 % de pente, ecart_sma200_pct +11,9 %) avec un RSI14 detendu a 47,6. Le cours reste juste sous sa SMA20 (ecart -0,45 %) et conserve un potentiel intact vers l'objectif de 185,15 EUR (stop 149 EUR).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Rupture en cloture du stop a 149,00 EUR ou cassure de la SMA200 a 154,77 EUR."
+   "invalidation": null
   },
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 74,
-   "justification": "Air Liquide se stabilise a 181,74 EUR (+0,17 %, gain latent +3,0 %) apres un repli court terme (-3,11 % sur 20 jours) qui amene son RSI14 en zone de SURVENTE a 20,5 alors que la tendance de fond reste HAUSSE_CONFIRMEE (pente +1,95 %, ecart_sma200_pct +5,87 %, chg126d +6,03 %) avec une faible volatilite de 15,3 %.",
+   "justification": "Air Liquide gagne +0,58 % a 182,5 EUR (+3,4 % de PNL) malgre un repli recent (-2,71 % sur 20j) qui ramene le RSI14 en zone de SURVENTE a 23,7 tandis que le fond reste en HAUSSE_CONFIRMEE (+1,95 % de pente, chg63d +9,07 %, ecart_sma200_pct +6,31 %). Le cours reste nettement au-dessus du stop a 161,5 EUR et vise toujours 202,1 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous la SMA200 (171,66 EUR) ouvrant la voie au stop a 161,50 EUR."
+   "invalidation": null
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 72,
-   "justification": "Publicis Groupe se stabilise a 101,55 EUR (+0,20 %, pnl_pct -0,8 %) juste sous ses moyennes mobiles courtes (ecart_sma20_pct -1,91 %, ecart_sma50_pct -0,91 %) avec un RSI14 neutre a 50,5. La tendance de fond reste HAUSSE_CONFIRMEE (pente +3,35 %, ecart_sma200_pct +11,20 %, chg126d +17,29 %) bien au-dessus du stop a 94,50 EUR.",
+   "justification": "Publicis se stabilise a 101,5 EUR (+0,15 % ce jour, -0,8 % de PNL) juste sous sa SMA50 (ecart_sma50_pct -0,96 %) apres un repli de -3,88 % sur 5 jours, tout en maintenant une tendance HAUSSE_CONFIRMEE (+3,35 % de pente, chg126d +17,23 %, ecart_sma200_pct +11,15 %) et un RSI14 a 50,4. La these haussiere reste valide au-dessus du stop a 94,5 EUR vers l'objectif de 117,24 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure en cloture du stop a 94,50 EUR."
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
  "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=marches%20actions%20zone%20euro%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Getlink%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Air%20Liquide%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Vusion%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Teleperformance%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Coface%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
  ],
  "meriques": {
   "ageJours": 95,
-  "nbPassages": 239,
-  "equity": 10040.25,
-  "perfPct": 0.4,
-  "cacPerfPct": -0.2,
-  "alphaPct": 0.6,
+  "nbPassages": 240,
+  "equity": 10069.27,
+  "perfPct": 0.69,
+  "cacPerfPct": 0.49,
+  "alphaPct": 0.21,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.3,
-  "expositionPct": 52.9,
+  "sharpe": 0.44,
+  "expositionPct": 53,
   "trades": {
    "nbAchats": 20,
    "nbSolde": 12,
@@ -175,7 +177,7 @@
   }
  },
  "stats": {
-  "equity": 10040.25,
+  "equity": 10069.27,
   "cash": 4730.37,
   "nbPositions": 8
  }
