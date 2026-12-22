@@ -14,7 +14,7 @@
    "nom": "Euronext",
    "shares": 4,
    "pmc": 161.64,
-   "price": 177.1,
+   "price": 177.3,
    "stop": 149,
    "target": 185.15,
    "dateAchat": "2026-09-14T12:48:39.173Z",
@@ -26,7 +26,7 @@
    "nom": "Air Liquide",
    "shares": 4,
    "pmc": 176.44,
-   "price": 184.3,
+   "price": 184.66,
    "stop": 161.5,
    "target": 202.1,
    "dateAchat": "2026-10-05T07:20:38.130Z",
@@ -38,7 +38,7 @@
    "nom": "Getlink",
    "shares": 35,
    "pmc": 18.74,
-   "price": 20.68,
+   "price": 20.72,
    "stop": 17.5,
    "target": 21.47,
    "dateAchat": "2026-10-08T07:20:41.027Z",
@@ -50,7 +50,7 @@
    "nom": "Amundi",
    "shares": 8,
    "pmc": 89.56,
-   "price": 99,
+   "price": 99.15,
    "stop": 83.5,
    "target": 102.58,
    "dateAchat": "2026-10-29T08:20:41.948Z",
@@ -62,7 +62,7 @@
    "nom": "Scor",
    "shares": 20,
    "pmc": 34.6,
-   "price": 38.9,
+   "price": 38.74,
    "stop": 31.7,
    "target": 39.63,
    "dateAchat": "2026-10-30T10:20:41.725Z",
@@ -74,7 +74,7 @@
    "nom": "Publicis Groupe",
    "shares": 6,
    "pmc": 102.36,
-   "price": 105.1,
+   "price": 104.85,
    "stop": 94.5,
    "target": 117.24,
    "dateAchat": "2026-11-06T10:20:39.692Z",
@@ -86,7 +86,7 @@
    "nom": "Sartorius Stedim Biotech",
    "shares": 2,
    "pmc": 224.7,
-   "price": 234.6,
+   "price": 234.8,
    "stop": 204,
    "target": 257.37,
    "dateAchat": "2026-11-16T08:27:11.144Z",
@@ -98,7 +98,7 @@
    "nom": "Sanofi",
    "shares": 6,
    "pmc": 97,
-   "price": 99.06,
+   "price": 98.35,
    "stop": 86.5,
    "target": 111.1,
    "dateAchat": "2026-12-17T12:20:40.383Z",
@@ -1818,6 +1818,11 @@
    "date": "2026-12-22T08:20:45.108Z",
    "equity": 10163.93,
    "cac": 8298.21
+  },
+  {
+   "date": "2026-12-22T10:21:00.251Z",
+   "equity": 10160.21,
+   "cac": 8289.58
   }
  ],
  "signaux": [
@@ -48981,7 +48986,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 105,35 EUR (-0,24 % sur 1 jour, +0,81 % sur 20 jours) pour un gain latent de +2,9 % (PMC 102,36 EUR). La tendance reste HAUSSE_CONFIRMEE (pente +3,27 %, écart SMA200 +16,04 %, chg126d +17,21 %, RSI14 à 62,8) et l'actualité Boursorama du 15/12/2026 confirme que le mouvement reste haussier.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 104.85,
+    "chgPct": -0.47,
+    "cacChgPct": 1.14,
+    "alphaPct": -1.62
+   },
    "h1m": null,
    "solde": null
   },
@@ -48997,7 +49009,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours en hausse de +1,44 % à 175,90 EUR (+4,70 % sur 20 jours) pour un gain latent de +8,8 % (PMC 161,64 EUR). La tendance est solidement HAUSSE_CONFIRMEE (pente +3,04 %, écart SMA200 +14,14 %, chg126d +20,23 %) avec un RSI14 non saturé à 61,6.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 177.3,
+    "chgPct": 0.8,
+    "cacChgPct": 1.14,
+    "alphaPct": -0.35
+   },
    "h1m": null,
    "solde": null
   },
@@ -49013,7 +49032,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 37,04 EUR (+0,22 % sur 1 jour, +4,22 % sur 20 jours) affichant un gain latent de +7,1 % (PMC 34,60 EUR). Le titre évolue en HAUSSE_CONFIRMEE (pente +2,14 %, écart SMA200 +13,09 %, chg126d +17,81 %, RSI14 à 62,5) avec un flux d'actualités favorable ce matin sur Boursorama et Boursier.com.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 38.74,
+    "chgPct": 4.59,
+    "cacChgPct": 1.14,
+    "alphaPct": 3.45
+   },
    "h1m": null,
    "solde": null
   },
@@ -49029,7 +49055,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 95,35 EUR (+0,42 % sur 1 jour, -3,93 % sur 5 jours) pour un gain latent de +6,5 % (PMC 89,56 EUR). La structure reste HAUSSE_CONFIRMEE (pente +2,01 %, écart SMA200 +9,15 %, chg126d +14,26 %, RSI14 à 60,2) et le titre se maintient à proximité de sa SMA20 (95,59 EUR).",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 99.15,
+    "chgPct": 3.99,
+    "cacChgPct": 1.14,
+    "alphaPct": 2.84
+   },
    "h1m": null,
    "solde": null
   },
@@ -49045,7 +49078,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 184,48 EUR (-0,19 % sur 1 jour, -5,39 % sur 5 jours) pour un gain latent de +4,6 % (PMC 176,44 EUR). Le repli ramène le titre au contact de sa SMA50 à 183,37 EUR (écart +0,61 %) avec un RSI14 détendu à 40,3 dans une tendance de fond HAUSSE_CONFIRMEE (pente +2,04 %, écart SMA200 +7,85 %, chg1",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 184.66,
+    "chgPct": 0.1,
+    "cacChgPct": 1.14,
+    "alphaPct": -1.05
+   },
    "h1m": null,
    "solde": null
   },
@@ -49061,7 +49101,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 221,20 EUR (-2,47 % sur 1 jour, -5,39 % sur 5 jours) pour une légère perte latente de -1,6 % (PMC 224,70 EUR), bien au-dessus du stop à 204,00 EUR. Le titre consolide sur sa SMA50 à 221,96 EUR (écart -0,34 %) avec un RSI14 à 46,6 tout en conservant une tendance HAUSSE_CONFIRMEE (pente +2,72 ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 234.8,
+    "chgPct": 6.15,
+    "cacChgPct": 1.14,
+    "alphaPct": 5
+   },
    "h1m": null,
    "solde": null
   },
@@ -49077,7 +49124,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 20,76 EUR (+0,97 % sur 1 jour, +0,68 % sur 20 jours) pour un gain latent de +10,8 % (PMC 18,74 EUR), proche de l'objectif à 21,47 EUR. La tendance demeure HAUSSE_CONFIRMEE (pente +1,60 %, écart SMA200 +9,67 %, chg126d +11,79 %) avec une volatilité très basse de 12,0 % et un RSI14 à 65,4.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 20.72,
+    "chgPct": -0.19,
+    "cacChgPct": 1.14,
+    "alphaPct": -1.34
+   },
    "h1m": null,
    "solde": null
   },
@@ -49093,7 +49147,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 76,25 EUR (+0,16 % sur 1 jour, -5,92 % sur 5 jours) pour un PnL quasi nul de -0,6 % (PMC 76,72 EUR) et un stop éloigné à 70,50 EUR. Le titre teste sa SMA200 à 76,62 EUR (écart -0,49 %) avec un RSI14 détendu à 44,7 en tendance HAUSSE_CONFIRMEE (pente +1,85 %, chg126d +7,29 %), soutenu par des",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 79.18,
+    "chgPct": 3.84,
+    "cacChgPct": 1.14,
+    "alphaPct": 2.7
+   },
    "h1m": null,
    "solde": null
   },
@@ -49109,7 +49170,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 104,35 EUR (chg1d -0,9 %, pnl +1,9 % sur pmc 102,36 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,29 %, chg126d +18,96 %, ecart_sma200_pct +14,76 %). Le titre s'appuie sur sa SMA20 (ecart +0,88 %) et SMA50 (ecart +2,14 %) avec un RSI14 sain à 58,5, bien au-dessus du stop à 94,5 EUR.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 104.85,
+    "chgPct": 0.48,
+    "cacChgPct": 1.17,
+    "alphaPct": -0.69
+   },
    "h1m": null,
    "solde": null
   },
@@ -49125,7 +49193,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 176,40 EUR (chg1d -0,17 %, chg20d +6,46 %, pnl +9,1 % sur pmc 161,64 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,99 %, chg126d +20,16 %, ecart_sma200_pct +14,32 %). Le RSI14 à 64,9 reste non saturé à 1,4 % du plus haut 52 semaines (178,90 EUR) en direction de l'objectif de 185,15 EUR.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 177.3,
+    "chgPct": 0.51,
+    "cacChgPct": 1.17,
+    "alphaPct": -0.66
+   },
    "h1m": null,
    "solde": null
   },
@@ -49141,7 +49216,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours en hausse de 2,17 % à 37,72 EUR (chg20d +7,04 %, pnl +9,0 % sur pmc 34,60 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,16 %, chg126d +18,54 %, ecart_sma200_pct +15,03 %). La valeur se rapproche de son plus haut 52 semaines (37,90 EUR) avec un RSI14 à 67,9 et poursuit vers l'objectif à 39,63 EUR",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 38.74,
+    "chgPct": 2.7,
+    "cacChgPct": 1.17,
+    "alphaPct": 1.54
+   },
    "h1m": null,
    "solde": null
   },
@@ -49157,7 +49239,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 95,10 EUR (chg1d -0,31 %, pnl +6,2 % sur pmc 89,56 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,03 %, chg126d +12,61 %, ecart_sma200_pct +8,74 %). Le repli hebdomadaire (-4,04 %) maintient le titre au-dessus de sa SMA50 (ecart +2,26 %) avec un RSI14 à 64,6 et une actualité neutre (séance en l",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 99.15,
+    "chgPct": 4.26,
+    "cacChgPct": 1.17,
+    "alphaPct": 3.09
+   },
    "h1m": null,
    "solde": null
   },
@@ -49173,7 +49262,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 184,44 EUR (chg1d -0,21 %, chg5d -4,86 %, pnl +4,5 % sur pmc 176,44 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,01 %, chg126d +11,31 %, ecart_sma200_pct +7,73 %). Le repli ramène le titre sur sa SMA50 à 183,68 EUR (ecart +0,41 %) avec un RSI14 détendu à 39,1 et une volatilité basse (14,7 %),",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 184.66,
+    "chgPct": 0.12,
+    "cacChgPct": 1.17,
+    "alphaPct": -1.05
+   },
    "h1m": null,
    "solde": null
   },
@@ -49189,7 +49285,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 221,80 EUR (chg1d -0,27 %, chg5d -6,81 %, pnl -1,3 % sur pmc 224,70 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,72 %, chg126d +35,82 %, ecart_sma200_pct +17,35 %). Le titre consolide au contact de sa SMA50 à 222,22 EUR (RSI14 à 48,7) tandis que JP Morgan maintient son avis à l'achat dans les",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 234.8,
+    "chgPct": 5.86,
+    "cacChgPct": 1.17,
+    "alphaPct": 4.69
+   },
    "h1m": null,
    "solde": null
   },
@@ -49205,7 +49308,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 20,84 EUR (chg1d +0,68 %, pnl +11,2 % sur pmc 18,74 EUR) en tendance HAUSSE_CONFIRMEE (pente +1,57 %, chg126d +11,56 %, ecart_sma200_pct +10,03 %). Avec une volatilité très faible de 10,5 % et un RSI14 à 67,9, le titre évolue à 0,76 % de son plus haut 52 semaines (21,00 EUR) vers l'objectif ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 20.72,
+    "chgPct": -0.58,
+    "cacChgPct": 1.17,
+    "alphaPct": -1.74
+   },
    "h1m": null,
    "solde": null
   },
@@ -49221,7 +49331,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 75,49 EUR (chg1d -0,67 %, chg20d -7,92 %, pnl -1,6 % sur pmc 76,72 EUR) restant en tendance HAUSSE_CONFIRMEE (pente +1,77 %, chg126d +6,44 %) avec un RSI14 à 43,4, malgré un léger passage sous la SMA200 à 76,66 EUR (ecart -1,53 %). La cession d'actifs vieillissants au Congo à Perenco (La Tri",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-22T10:21:00.251Z",
+    "jours": 7,
+    "prix": 79.18,
+    "chgPct": 4.89,
+    "cacChgPct": 1.17,
+    "alphaPct": 3.72
+   },
    "h1m": null,
    "solde": null
   },
@@ -52197,6 +52314,134 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 184,30 EUR (+1,16 % ce jour, -1,79 % sur 20j, +6,62 % sur 126j), en gain de +4,5 % sur le PMC de 176,44 EUR et au-dessus de la résistance des 183,01 EUR citée dans l'actualité. Tendance HAUSSE_CONFIRMEE (pente +1,94 %, écart SMA200 +7,26 %, écart SMA50 -0,26 %), RSI14 à 30,8 (NEUTRE) et sout",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-SCR.PA-0",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "SCR.PA",
+   "nom": "Scor",
+   "action": "CONSERVER",
+   "confiance": 85,
+   "prixSignal": 38.74,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 38,74 EUR (+12,0 % vs PMC 34,60 EUR, objectif 39,63 EUR) sur son plus haut 52s (dist_plus_haut_52s_pct 0 %) en tendance HAUSSE_CONFIRMEE (pente +2,28 %, ecart_sma200_pct +17,41 %) avec un RSI14 a 66,7. La finalisation de l'accord de reassurance avec Japan Post Insurance relevee dans les actu",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-AMUN.PA-1",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "AMUN.PA",
+   "nom": "Amundi",
+   "action": "CONSERVER",
+   "confiance": 82,
+   "prixSignal": 99.15,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 99,15 EUR (+10,7 % vs PMC 89,56 EUR, objectif 102,58 EUR), en hausse de +1,48 % ce jour a 0,95 % de son plus haut 52s. La tendance reste HAUSSE_CONFIRMEE (pente +2,17 %, chg126d +18,88 %, ecart_sma200_pct +12,81 %) avec un RSI14 non sature a 58,1.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-DIM.PA-2",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "DIM.PA",
+   "nom": "Sartorius Stedim Biotech",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "prixSignal": 234.8,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 234,80 EUR (+4,5 % vs PMC 224,70 EUR, objectif 257,37 EUR), en progression de +5,10 % sur 5 jours a 1,34 % de son plus haut 52s. La tendance HAUSSE_CONFIRMEE (pente +2,96 %, chg126d +34,02 %, ecart_sma200_pct +23,15 %) s'accompagne d'un RSI14 modere a 57,2.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-ENX.PA-3",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "ENX.PA",
+   "nom": "Euronext",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 177.3,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 177,30 EUR (+9,7 % vs PMC 161,64 EUR, objectif 185,15 EUR), en hausse de +1,20 % en seance et +4,97 % sur 20 jours. Le titre reste en tendance HAUSSE_CONFIRMEE (pente +2,77 %, ecart_sma200_pct +14,27 %) avec un RSI14 neutre a 49,6 a 0,89 % du plus haut 52s.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-GET.PA-4",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "GET.PA",
+   "nom": "Getlink",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 20.72,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 20,72 EUR (+10,6 % vs PMC 18,74 EUR, objectif 21,47 EUR) avec une volatilite tres faible (10,9 %). Le dossier evolue en tendance HAUSSE_CONFIRMEE (pente +1,49 %, chg63d +11,88 %, ecart_sma200_pct +9,01 %) avec un RSI14 a 47,7.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-PUB.PA-5",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "PUB.PA",
+   "nom": "Publicis Groupe",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 104.85,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 104,85 EUR (+2,4 % vs PMC 102,36 EUR, objectif 117,24 EUR), en hausse de +0,91 % ce jour apres avoir repasse les 103 EUR la veille selon les actualites. La tendance reste HAUSSE_CONFIRMEE (pente +3,40 %, chg126d +18,99 %, ecart_sma200_pct +14,45 %) avec un RSI14 equilibre a 51,5.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-SAN.PA-6",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "SAN.PA",
+   "nom": "Sanofi",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 98.35,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 98,35 EUR (+1,4 % vs PMC 97,00 EUR, objectif 111,10 EUR), consolidant exactement sur sa SMA20 (ecart_sma20_pct +0,04 %, chg1d +0,75 %) avec un RSI14 detendu a 39,3. La tendance demeure HAUSSE_CONFIRMEE (pente +2,53 %, chg63d +34,52 %, ecart_sma200_pct +24,52 %) et les actualites du jour soul",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-221021-AI.PA-7",
+   "date": "2026-12-22T10:21:00.251Z",
+   "symbole": "AI.PA",
+   "nom": "Air Liquide",
+   "action": "CONSERVER",
+   "confiance": 76,
+   "prixSignal": 184.66,
+   "cacAuSignal": 8289.58,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 184,66 EUR (+4,7 % vs PMC 176,44 EUR, objectif 202,10 EUR), rebondissant de +1,32 % ce jour au contact de la SMA50 (ecart_sma50_pct -0,21 %) loin au-dessus du stop a 161,50 EUR. La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,92 %, ecart_sma200_pct +7,38 %) avec un RSI14 en survente a 2",
    "h1s": null,
    "h1m": null,
    "solde": null
