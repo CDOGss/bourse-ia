@@ -1,116 +1,114 @@
 {
- "date": "2026-12-22T12:20:42.196Z",
- "dureeS": 32,
+ "date": "2026-12-22T14:20:41.526Z",
+ "dureeS": 33,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 progresse de 0,64 % a 8274,07 points dans un climat porteur avant les fetes, soutenu par une largeur de marche PARTAGEE avec 54,9 % des 122 valeurs au-dessus de leur SMA200. Les valeurs cycliques et defensives tirent la cote malgre le repli marque des semi-conducteurs comme Soitec (-7,17 %) et STMicroelectronics (-2,55 %) apres l'adoption par le Congres americain du MATCH Act visant a restreindre les exportations de puces. Le portefeuille etant deja investi sur 8 lignes soit le maximum autorise par les limites et toutes en tendance HAUSSE_CONFIRMEE, la priorite est la conservation des positions.",
+ "resume_marche": "Le CAC 40 progresse de +0,58 % a 8269,45 points pour une quatrieme seance consecutive de hausse avant Noel, dans un marche a largeur PARTAGEE avec 53,3 % des 122 valeurs au-dessus de leur SMA200. Les valeurs des semi-conducteurs comme Soitec (-7,82 %) et STMicroelectronics (-2,61 %) sont penalisees par l'adoption du MATCH Act americain restreignant les exportations de puces, tandis que les taux obligataires europeens progressent. Le portefeuille etant deja au plafond de 8 positions investies a 53,4 % et toutes en plus-value dans des tendances haussieres confirmees, le maintien des lignes s'impose.",
  "signaux": [
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 84,
-   "justification": "Scor inscrit un nouveau plus haut a 52 semaines a 38,80 EUR (+1,31 % ce jour, +12,1 % depuis l'entree) en tendance HAUSSE_CONFIRMEE (pente +2,28 %, chg126d +22,94 %, ecart SMA200 +17,59 %). Le RSI14 a 67 reste sous le seuil de surachat et la dynamique haussiere demeure intacte vers l'objectif de 39,63 EUR.",
-   "prix_entree": 38.8,
-   "stop_perte": 0,
+   "justification": "Scor atteint un nouveau plus haut sur 52 semaines a 38,90 EUR (+1,57 % ce jour, +9,09 % sur 20 jours, +23,26 % sur 126 jours, pnl +12,4 % sur un pmc de 34,60 EUR). Le titre evolue en tendance HAUSSE_CONFIRMEE (pente +2,28 %, ecart SMA200 +17,89 %, RSI14 a 67,5) et se rapproche de l'objectif a 39,63 EUR sans signe d'invalidation.",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Cassure en cloture du stop a 31,70 EUR ou retournement sous la SMA50 a 35,43 EUR."
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Amundi progresse de 1,07 % a 98,75 EUR (+10,3 % de gain latent) dans une tendance HAUSSE_CONFIRMEE (pente +2,17 %, ecart SMA200 +12,36 %, chg126d +18,41 %). Avec un RSI14 sain a 57,1 et sans nouvelle negative, la position poursuit sa progression vers son objectif de 102,58 EUR.",
-   "prix_entree": 98.75,
-   "stop_perte": 0,
+   "justification": "Amundi cote 98,65 EUR (+0,97 % ce jour, +6,48 % sur 20 jours, +18,29 % sur 126 jours) pour un gain latent de +10,1 % sur un pmc de 89,56 EUR. La tendance reste HAUSSE_CONFIRMEE (pente +2,17 %, ecart SMA200 +12,25 %, RSI14 neutre a 56,9) en direction de l'objectif de 102,58 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Cloture sous le stop a 83,50 EUR ou perte durable de la SMA50 a 93,71 EUR."
+   "taille_pct": null,
+   "invalidation": null
+  },
+  {
+   "symbole": "SAN.PA",
+   "action": "CONSERVER",
+   "confiance": 82,
+   "justification": "Sanofi progresse de +1,14 % a 98,73 EUR (pnl +1,8 % sur un pmc de 97,00 EUR) sur sa SMA20 (ecart +0,41 %) avec un RSI14 detendu a 41,6 et une tendance HAUSSE_CONFIRMEE (pente +2,53 %, ecart SMA200 +25,00 %, chg126d +31,52 %). La these est renforcee ce jour par l'approbation par la FDA d'une extension d'indication pour le Cablivi chez l'adulte aux Etats-Unis (ABC Bourse, TradingView).",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Sartorius Stedim Biotech cote 234,80 EUR (+0,26 % ce jour, +5,10 % sur 5 jours, +4,5 % sur la ligne) en tendance HAUSSE_CONFIRMEE (pente +2,96 %, chg126d +34,02 %, ecart SMA200 +23,15 %). Le RSI14 a 57,2 offre encore du potentiel avant l'objectif de 257,37 EUR.",
-   "prix_entree": 234.8,
-   "stop_perte": 0,
+   "justification": "Sartorius Stedim Biotech cote 235,20 EUR (+0,43 % ce jour, +5,28 % sur 5 jours, +34,25 % sur 126 jours, pnl +4,7 % sur un pmc de 224,70 EUR). La configuration demeure solide en tendance HAUSSE_CONFIRMEE (pente +2,96 %, ecart SMA200 +23,36 %, RSI14 a 57,6) vers l'objectif de 257,37 EUR.",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Rupture du stop a 204,00 EUR ou cassure de la SMA50 a 224,00 EUR."
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 79,
-   "justification": "Euronext avance de 1,08 % a 177,10 EUR (+9,6 % de plus-value latente), a 1,01 % de son plus haut a 52 semaines (178,90 EUR), en tendance HAUSSE_CONFIRMEE (pente +2,77 %, chg126d +26,14 %). Le RSI14 equilibre a 49,3 soutient la poursuite du mouvement vers 185,15 EUR.",
-   "prix_entree": 177.1,
-   "stop_perte": 0,
+   "justification": "Euronext avance de +1,31 % a 177,50 EUR (pnl +9,8 % sur un pmc de 161,64 EUR), a seulement -0,78 % de son plus haut sur 52 semaines de 178,90 EUR. La tendance HAUSSE_CONFIRMEE reste intacte (pente +2,77 %, ecart SMA200 +14,40 %, chg126d +26,42 %, RSI14 equilibre a 49,9).",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Cassure en cloture du stop a 149,00 EUR ou passage sous la SMA200 a 155,16 EUR."
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Getlink s'apprecie de 0,39 % a 20,64 EUR (+10,1 % de gain) exactement sur sa SMA20 (ecart 0 %) et en tendance HAUSSE_CONFIRMEE (pente +1,49 %, ecart SMA200 +8,59 %). Sa tres faible volatilite de 10,7 % et son RSI14 a 45,2 confortent la detention jusqu'a l'objectif de 21,47 EUR.",
-   "prix_entree": 20.64,
-   "stop_perte": 0,
+   "justification": "Getlink progresse de +0,39 % a 20,64 EUR exactement sur sa SMA20 (ecart 0,00 %) avec un gain de +10,1 % sur un pmc de 18,74 EUR. Le titre affiche une volatilite tres faible de 10,7 % en tendance HAUSSE_CONFIRMEE (pente +1,49 %, ecart SMA200 +8,59 %, RSI14 a 45,2).",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Enfoncement du stop a 17,50 EUR ou perte de la SMA200 a 19,01 EUR."
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Publicis Groupe gagne 1,01 % a 104,95 EUR (+2,5 % sur la ligne), confirmant le franchissement des 103 EUR mentionne dans les actualites d'Ideal Investisseur, en tendance HAUSSE_CONFIRMEE (pente +3,40 %, chg126d +19,10 %). Le RSI14 a 51,7 reste tres sain au-dessus de la SMA20 a 103,93 EUR.",
-   "prix_entree": 104.95,
-   "stop_perte": 0,
+   "justification": "Publicis Groupe monte de +0,67 % a 104,60 EUR (pnl +2,2 % sur un pmc de 102,36 EUR), juste au-dessus de sa SMA20 (ecart +0,66 %) et de sa SMA50 (+1,89 %). La tendance HAUSSE_CONFIRMEE reste bien orientee (pente +3,40 %, ecart SMA200 +14,18 %, chg126d +18,70 %, RSI14 a 50,8).",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Cloture sous le stop a 94,50 EUR ou degradation de la tendance sous la SMA50 a 102,67 EUR."
-  },
-  {
-   "symbole": "SAN.PA",
-   "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Sanofi reprend 0,85 % a 98,45 EUR (+1,5 % latent) en appui sur sa SMA20 (ecart +0,14 %) et en tendance HAUSSE_CONFIRMEE (pente +2,53 %, chg126d +31,14 %). Les actualites de Bourse Direct et Traders Union soulignent une consolidation saine portee par les acheteurs avec un RSI14 detendu a 39,9.",
-   "prix_entree": 98.45,
-   "stop_perte": 0,
-   "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Cassure du stop a 86,50 EUR ou perte de la SMA50 a 87,28 EUR."
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 77,
-   "justification": "Air Liquide rebondit de 0,99 % a 184,06 EUR (+4,3 % de plus-value) au contact de sa SMA50 (ecart -0,53 %) tout en restant en tendance HAUSSE_CONFIRMEE (pente +1,92 %, ecart SMA200 +7,04 %). L'achevement d'une premiere tranche de rachat d'actions de 1 milliard d'euros rapporte par Bourse Direct et un RSI14 en survente a 25,2 soutiennent la these haussiere.",
-   "prix_entree": 184.06,
-   "stop_perte": 0,
+   "justification": "Air Liquide rebondit de +0,87 % a 183,84 EUR (pnl +4,2 % sur un pmc de 176,44 EUR) au contact de sa SMA50 (ecart -0,65 %) avec un RSI14 en survente a 24,3 en tendance HAUSSE_CONFIRMEE (pente +1,91 %, ecart SMA200 +6,91 %). Bourse Direct rapporte l'achevement d'une premiere tranche de rachat d'actions d'un milliard d'euros, compensant l'abandon par Vivisol de l'accord avec Air Liquide Healthcare si",
+   "prix_entree": null,
+   "stop_perte": null,
    "prise_profit": null,
-   "taille_pct": 0,
-   "invalidation": "Rupture du stop a 161,50 EUR ou cassure de la SMA200 a 171,96 EUR."
+   "taille_pct": null,
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Stellantis%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
- ],
+ "fluxEnEchec": [],
  "meriques": {
   "ageJours": 99,
-  "nbPassages": 248,
-  "equity": 10153.41,
-  "perfPct": 1.53,
-  "cacPerfPct": 1.93,
-  "alphaPct": -0.39,
+  "nbPassages": 249,
+  "equity": 10155.71,
+  "perfPct": 1.56,
+  "cacPerfPct": 1.87,
+  "alphaPct": -0.31,
   "maxDrawdownPct": -4.2,
-  "sharpe": 0.84,
+  "sharpe": 0.85,
   "expositionPct": 53.4,
   "trades": {
    "nbAchats": 20,
@@ -174,7 +172,7 @@
   }
  },
  "stats": {
-  "equity": 10153.41,
+  "equity": 10155.71,
   "cash": 4730.37,
   "nbPositions": 8
  }
