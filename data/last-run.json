@@ -1,17 +1,17 @@
 {
- "date": "2026-12-24T10:20:45.599Z",
- "dureeS": 32,
+ "date": "2026-12-24T12:20:43.793Z",
+ "dureeS": 34,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 progresse de +0,35 % à 8384,85 points lors de cette séance écourtée du 24 décembre, soutenu par la prolongation de six mois de la trêve commerciale sino-américaine et la bonne tenue de Wall Street. La largeur de marché demeure PARTAGEE avec 57,4 % des 122 valeurs au-dessus de leur SMA200, confirmant un environnement exploitable sans choc systémique. Le portefeuille étant déjà au complet avec 8 positions sur 8 autorisées (53,7 % investis et 4730,37 EUR de cash), toutes en tendance HAUSSE_CONFIRMEE et positives, la discipline impose de conserver les lignes existantes sans initier de nouvel ordre.",
+ "resume_marche": "Lors de cette seance ecourtee du 24 decembre 2026, le CAC 40 progresse de +0,37 % a 8386,45 points, soutenu par la prolongation de six mois de la treve commerciale entre les Etats-Unis et la Chine citee dans les actualites. La largeur de marche demeure PARTAGEE avec 56,6 % des 122 valeurs au-dessus de leur SMA200, caracterisant un regime NORMAL. Le portefeuille etant deja au plafond de 8 lignes toutes en plus-value et en tendance HAUSSE_CONFIRMEE, aucun arbitrage ni nouvel achat ne s'impose.",
  "signaux": [
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "SCOR cote à son plus haut sur 52 semaines à 39,28 EUR (+13,5 % sur PMC, chg20d +8,81 %, chg126d +24,30 %) en tendance HAUSSE_CONFIRMEE (pente +2,33 %, ecart_sma200_pct +18,72 %), porté par l'annonce du 23/12 confirmant la finalisation de la réassurance des rentes de Japan Post Insurance. Malgré un RSI14 en surachat à 78,5 proche de l'objectif (39,63 EUR), la thèse fondamentale et technique reste p",
+   "justification": "La tendance reste HAUSSE_CONFIRMEE (pente +2,33 %, ecart_sma200_pct +18,72 %, chg126d +24,3 %) avec un cours a 39,28 EUR (+13,5 % sur le PMC de 34,60 EUR) proche de l'objectif a 39,63 EUR. La finalisation de la reassurance des rentes de Japan Post Insurance citee dans les actualites soutient le dossier malgre un RSI14 en SURACHAT a 78,5.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -22,7 +22,7 @@
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Amundi atteint son plus haut annuel à 100,10 EUR (+11,8 % sur PMC, chg5d +6,38 %, chg20d +11,22 %, chg126d +19,24 %) dans une tendance HAUSSE_CONFIRMEE solide (pente +2,29 %, ecart_sma200_pct +13,56 %). Avec un RSI14 maîtrisé à 53,2, la dynamique reste saine vers l'objectif de 102,58 EUR.",
+   "justification": "Le titre evolue a son plus haut 52 semaines a 100,10 EUR (+11,8 % sur le PMC de 89,56 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,29 %, chg20d +11,22 %, chg126d +19,24 %). Son RSI14 reste equilibre a 53,2 en zone NEUTRE, sans signal d'essoufflement ni nouvelle defavorable.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -33,7 +33,7 @@
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 81,
-   "justification": "Euronext évolue à son plus haut sur 52 semaines à 180,20 EUR (+11,5 % sur PMC, chg5d +5,69 %, chg126d +28,71 %) en tendance HAUSSE_CONFIRMEE (pente +2,74 %, ecart_sma200_pct +15,82 %). Le RSI14 à 56,9 reste loin du surachat et laisse de la marge jusqu'à l'objectif de 185,15 EUR.",
+   "justification": "Euronext cote a son plus haut 52 semaines a 180,30 EUR (+11,5 % sur le PMC de 161,64 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,74 %, ecart_sma200_pct +15,89 %, chg126d +28,79 %). Le RSI14 a 57,1 reste en zone NEUTRE et la these demeure valide.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -44,7 +44,7 @@
    "symbole": "SAN.PA",
    "action": "CONSERVER",
    "confiance": 81,
-   "justification": "Sanofi consolide à 100,66 EUR (chg1d 0 %, chg5d +4,38 %, chg63d +40,21 %, chg126d +34,07 %), juste sous son plus haut 52s (100,80 EUR), comme le relève Bourse Direct ce 24/12. En tendance HAUSSE_CONFIRMEE (pente +2,61 %, ecart_sma200_pct +27,05 %) avec un RSI14 neutre à 51,0, la position (+3,8 % sur PMC) conserve son potentiel vers 111,10 EUR.",
+   "justification": "Sanofi reste proche de son plus haut 52 semaines (100,60 EUR, dist_plus_haut_52s_pct -0,2 %, +3,7 % sur le PMC de 97,00 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,61 %, chg63d +40,13 %, chg126d +33,99 %). Le RSI14 est sain a 50,7 et les actualites confirment le maintien de l'elan haussier.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -55,7 +55,7 @@
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Sartorius Stedim Biotech progresse régulièrement à 236,20 EUR (+5,1 % sur PMC, chg20d +8,65 %, chg126d +30,07 %) en tendance HAUSSE_CONFIRMEE (pente +3,10 %, ecart_sma200_pct +23,40 %). Le RSI14 à 56,3 confirme une progression ordonnée vers l'objectif de 257,37 EUR.",
+   "justification": "Sartorius Stedim Biotech cote 236,00 EUR (+5,0 % sur le PMC de 224,70 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,1 %, ecart_sma200_pct +23,29 %, chg20d +8,56 %, chg126d +29,96 %). Le RSI14 a 56,1 en zone NEUTRE laisse de la marge vers l'objectif de 257,37 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -66,7 +66,7 @@
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Getlink reste très régulier à 20,88 EUR (+11,4 % sur PMC, chg20d +2,65 %, chg126d +11,12 %) avec la volatilité la plus faible des lignes ouvertes (11,4 %) en tendance HAUSSE_CONFIRMEE (pente +1,51 %, ecart_sma200_pct +9,66 %). Le RSI14 à 48,8 ne montre aucun essoufflement avant l'objectif de 21,47 EUR.",
+   "justification": "Getlink affiche une tendance HAUSSE_CONFIRMEE (pente +1,51 %, ecart_sma200_pct +9,87 %, chg126d +11,34 %) avec un cours a 20,92 EUR (+11,6 % sur le PMC de 18,74 EUR) et une faible volatilite de 11,4 %. Le RSI14 a 50,0 indique une absence de tension.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -77,7 +77,7 @@
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Publicis Groupe se maintient à 105,25 EUR (+2,8 % sur PMC, chg5d +3,85 %, chg126d +24,62 %) au-dessus de ses moyennes mobiles (ecart_sma20_pct +1,00 %, ecart_sma200_pct +14,52 %) en tendance HAUSSE_CONFIRMEE (pente +3,39 %). Avec un RSI14 détendu à 48,8, la thèse vers 117,24 EUR reste intacte.",
+   "justification": "Publicis Groupe se maintient a 105,25 EUR (+2,8 % sur le PMC de 102,36 EUR) au-dessus de ses moyennes mobiles (ecart_sma20_pct +1,0 %, ecart_sma50_pct +2,4 %, ecart_sma200_pct +14,52 %) en tendance HAUSSE_CONFIRMEE (pente +3,39 %, chg126d +24,62 %). Le RSI14 detendu a 48,8 reste favorable a la poursuite vers l'objectif de 117,24 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -88,7 +88,7 @@
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 77,
-   "justification": "Air Liquide rebondit sur sa SMA50 (ecart_sma50_pct +0,06 % à 185,70 EUR, +5,2 % sur PMC, chg5d +2,35 %, chg126d +5,33 %) en tendance HAUSSE_CONFIRMEE (pente +1,87 %, ecart_sma200_pct +7,81 %), soutenu par l'annonce du 23/12 d'un investissement de plus de 100 M$ dans le Midwest américain. Le RSI14 à 26,9 (SURVENTE) traduit une respiration court terme sans remise en cause de la tendance de fond.",
+   "justification": "Air Liquide progresse a 185,86 EUR (+0,53 % ce jour, +2,44 % sur 5 jours, +5,3 % sur le PMC de 176,44 EUR) sur sa SMA50 (185,59 EUR) en tendance HAUSSE_CONFIRMEE (pente +1,88 %, ecart_sma200_pct +7,9 %). Le RSI14 a 27,6 (SURVENTE) reflete une consolidation apres -2,34 % sur 20 jours, tandis que les actualites mentionnent un investissement de plus de 100 millions de dollars dans le Midwest americai",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -99,16 +99,18 @@
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [],
+ "fluxEnEchec": [
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Sartorius%20Stedim%20Biotech%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+ ],
  "meriques": {
   "ageJours": 101,
-  "nbPassages": 257,
-  "equity": 10219.03,
-  "perfPct": 2.19,
-  "cacPerfPct": 3.29,
+  "nbPassages": 258,
+  "equity": 10220.71,
+  "perfPct": 2.21,
+  "cacPerfPct": 3.31,
   "alphaPct": -1.1,
   "maxDrawdownPct": -4.2,
-  "sharpe": 1.13,
+  "sharpe": 1.14,
   "expositionPct": 53.7,
   "trades": {
    "nbAchats": 20,
@@ -133,7 +135,7 @@
     "nbEvalues": 19,
     "tauxReussitePct": 68.4,
     "alphaMoyen1mPct": 0.45,
-    "alphaMoyen1sPct": -0.54
+    "alphaMoyen1sPct": -0.51
    },
    "ventes": {
     "nb": 8,
@@ -172,7 +174,7 @@
   }
  },
  "stats": {
-  "equity": 10219.03,
+  "equity": 10220.71,
   "cash": 4730.37,
   "nbPositions": 8
  }
