@@ -1,115 +1,120 @@
 {
- "date": "2026-12-28T14:20:52.054Z",
- "dureeS": 32,
+ "date": "2026-12-28T16:20:49.075Z",
+ "dureeS": 44,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
- "regime": "PRUDENT",
- "regimeApplique": "PRUDENT",
- "resume_marche": "Le CAC 40 est quasi stable a 8390,83 points (+0,1 %) dans une seance marquee par l'attentisme apres les frappes americaines contre Cuba, des tensions sur la technologie liees aux restrictions sur les puces et une vague de cyberattaques signalee dans les actualites. La largeur de marche reste PARTAGEE avec 55,7 % des 122 valeurs au-dessus de leur SMA200, justifiant une posture prudente. Le portefeuille etant deja au plafond de 8 positions (part investie 53,7 %, valorisation 10226,93 EUR, cash 4730,37 EUR), aucun nouvel achat n'est envisage et la priorite va au suivi des theses en cours.",
+ "regime": "NORMAL",
+ "regimeApplique": "NORMAL",
+ "resume_marche": "Le CAC 40 progresse de 0,21 % à 8399,86 points malgré un contexte géopolitique tendu (frappes américaines à Cuba, tensions sur les puces entre les États-Unis et la Chine) et une ouverture en baisse de Wall Street. La largeur de marché reste PARTAGEE avec 56,6 % des 122 valeurs au-dessus de leur SMA200. Le portefeuille est déjà au plafond de 8 positions ouvertes sur 8 autorisées (53,8 % investi, toutes en plus-value et en tendance HAUSSE_CONFIRMEE), ce qui ne justifie ni nouvel achat ni vente.",
  "signaux": [
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Cours a 179,70 EUR (+11,2 % vs pmc 161,64 EUR) proche du plus haut 52s (180 EUR), en tendance HAUSSE_CONFIRMEE (pente +2,71 %, ecart_sma200_pct +15,35 %, chg126d +27,54 %). Avec un RSI14 sain a 53,2 et aucun catalyseur negatif dans les actualites, la these reste intacte sous l'objectif de 185,15 EUR.",
+   "justification": "Cours à 180,70 EUR (+0,56 % sur 1j, +5,12 % sur 20j, +28,25 % sur 126j) sur un plus haut à 52 semaines (dist_plus_haut_52s_pct 0 %), en tendance HAUSSE_CONFIRMEE (pente +2,71 %, ecart_sma200_pct +15,99 %) avec un RSI14 sain à 54,9 sous l'objectif de 185,15 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure en clôture sous la SMA50 à 172,80 EUR ou sous le stop à 149 EUR."
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Cours au plus haut 52s a 100,20 EUR (+11,9 % vs pmc 89,56 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,35 %, ecart_sma200_pct +13,51 %, chg20d +9,03 %), appuye par un RSI14 non sature a 55,7. L'actualite Boursorama du jour confirme que le mouvement reste haussier vers l'objectif de 102,58 EUR.",
+   "justification": "Cours à 100,60 EUR (+0,60 % sur 1j, +9,47 % sur 20j, +19,98 % sur 126j) au plus haut à 52 semaines en tendance HAUSSE_CONFIRMEE (pente +2,35 %, ecart_sma200_pct +13,96 %), avec un RSI14 modéré à 56,9 et un biais haussier confirmé par Boursorama dans les actualités.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure sous la SMA50 à 94,40 EUR ou sous le stop à 83,50 EUR."
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Cours a 236,80 EUR (+5,4 % vs pmc 224,70 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,16 %, ecart_sma200_pct +23,46 %, chg126d +32,88 %) avec un RSI14 equilibre a 54,1. Boursorama confirme que le mouvement reste haussier, validant le maintien vers l'objectif de 257,37 EUR.",
+   "justification": "Cours à 236,60 EUR (+0,25 % sur 1j, +7,06 % sur 20j, +32,77 % sur 126j) proche de son plus haut à 52 semaines (-0,59 %), en tendance HAUSSE_CONFIRMEE (pente +3,16 %, ecart_sma200_pct +23,36 %) avec un RSI14 à 53,9 et un mouvement haussier confirmé par Boursorama.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Rupture de la SMA50 à 225,16 EUR ou du stop à 204 EUR."
   },
   {
    "symbole": "SAN.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Cours au plus haut 52s a 101,18 EUR (+4,3 % vs pmc 97,00 EUR), en tendance HAUSSE_CONFIRMEE (pente +2,63 %, ecart_sma200_pct +27,50 %, chg63d +40,53 %) avec un RSI14 a 57,0. Malgre la mention d'indecision sur Boursorama, le titre progresse de +0,38 % apres l'annonce de la cession de trois sites et 20 medicaments a Cheplapharm.",
+   "justification": "Cours à 101,06 EUR (+0,26 % sur 1j, +40,36 % sur 63j, +38,34 % sur 126j) sur son plus haut à 52 semaines en tendance HAUSSE_CONFIRMEE (pente +2,63 %, RSI14 à 56,5), la cession de trois sites et 20 médicaments à Cheplapharm citée dans les actualités ne remettant pas en cause la thèse.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Retour sous la SMA50 à 89,06 EUR ou cassure du stop à 86,50 EUR."
   },
   {
    "symbole": "GET.PA",
    "action": "CONSERVER",
-   "confiance": 80,
-   "justification": "Cours a 20,94 EUR (+11,7 % vs pmc 18,74 EUR) en tendance HAUSSE_CONFIRMEE (pente +1,52 %, ecart_sma200_pct +9,87 %) avec une volatilite faible de 11,6 % et un RSI14 neutre a 48,4. Malgre une note prudente de Boursorama, la dynamique de fond vers l'objectif de 21,47 EUR demeure intacte.",
+   "confiance": 79,
+   "justification": "Cours à 20,92 EUR (-0,38 % sur 1j, +2,95 % sur 20j, +12,47 % sur 126j) en tendance HAUSSE_CONFIRMEE (pente +1,52 %, ecart_sma200_pct +9,77 %) avec une volatilité très faible de 11,6 % et un RSI14 à 47,8, malgré une note technique incertaine de Boursorama.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure sous la SMA200 à 19,06 EUR ou du stop à 17,50 EUR."
   },
   {
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Cours a 105,35 EUR (+2,9 % vs pmc 102,36 EUR) juste au-dessus de sa SMA20 (ecart_sma20_pct +0,94 %) en tendance HAUSSE_CONFIRMEE (pente +3,38 %, ecart_sma200_pct +14,44 %) avec un RSI14 detendu a 47,9. La consolidation a court terme citee par Boursorama ne remet pas en cause l'objectif a 117,24 EUR.",
+   "justification": "Cours à 105,55 EUR (-0,19 % sur 1j, +3,79 % sur 5j, +24,59 % sur 126j) en tendance HAUSSE_CONFIRMEE (pente +3,38 %, ecart_sma20_pct +1,12 %, ecart_sma200_pct +14,65 %) avec un RSI14 équilibré à 48,5 loin de l'objectif à 117,24 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure de la SMA50 à 102,85 EUR et du stop à 94,50 EUR."
   },
   {
    "symbole": "AI.PA",
    "action": "CONSERVER",
-   "confiance": 77,
-   "justification": "Cours a 186,02 EUR (+5,4 % vs pmc 176,44 EUR) soutenu par la SMA50 (ecart_sma50_pct +0,09 %) et en tendance HAUSSE_CONFIRMEE (pente +1,85 %, ecart_sma200_pct +7,90 %, chg5d +2,11 %). Bien que le RSI14 soit en SURVENTE a 25,2 avec un avis prudent de Boursorama, l'annonce du bouclage d'un milliard d'euros de rachat d'actions et d'une seconde tranche des janvier conforte la these.",
+   "confiance": 76,
+   "justification": "Cours à 186,34 EUR (+0,18 % sur 1j, -2,93 % sur 20j, +10,34 % sur 63j) en tendance HAUSSE_CONFIRMEE (pente +1,85 %) au-dessus de la SMA50 (+0,26 %) et de la SMA200 (+8,08 %). Malgré un RSI14 en survente à 26,5 et une note prudente de Boursorama, le titre reste soutenu par l'annonce d'une seconde tranche de rachat d'actions dès janvier.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Cassure franche sous la SMA200 à 172,40 EUR ou sous le stop à 161,50 EUR."
   },
   {
    "symbole": "SCR.PA",
    "action": "CONSERVER",
-   "confiance": 75,
-   "justification": "Cours au plus haut 52s a 39,32 EUR (+13,6 % vs pmc 34,60 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,35 %, ecart_sma200_pct +18,70 %, chg126d +25,94 %), juste sous l'objectif de 39,63 EUR. Le RSI14 a 72,8 (SURACHAT) et l'article de Boursorama sur un risque de correction appellent a la vigilance, mais aucune invalidation n'est constatee.",
+   "confiance": 74,
+   "justification": "Cours à 39,44 EUR (+0,41 % sur 1j, +9,31 % sur 20j, +26,33 % sur 126j) sur un plus haut de 7 ans cité par Idéal Investisseur, en tendance HAUSSE_CONFIRMEE (pente +2,35 %). Le RSI14 en surachat à 73,5 et la proximité de l'objectif à 39,63 EUR incitent à la vigilance sans invalider la tendance.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": null
+   "invalidation": "Retournement sous la SMA20 à 37,55 EUR ou cassure du stop à 31,70 EUR."
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
- "fluxEnEchec": [],
+ "fluxEnEchec": [
+  "HTTP 429 sur https://news.google.com/rss/search?q=bourse%20Paris%20actions%20France%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=site%3Abfmtv.com%20OR%20site%3Acapital.fr%20bourse%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Euronext%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Publicis%20Groupe%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+ ],
  "meriques": {
   "ageJours": 105,
-  "nbPassages": 264,
-  "equity": 10226.93,
-  "perfPct": 2.27,
-  "cacPerfPct": 3.36,
-  "alphaPct": -1.09,
+  "nbPassages": 265,
+  "equity": 10237.19,
+  "perfPct": 2.37,
+  "cacPerfPct": 3.47,
+  "alphaPct": -1.1,
   "maxDrawdownPct": -4.2,
-  "sharpe": 1.16,
-  "expositionPct": 53.7,
+  "sharpe": 1.2,
+  "expositionPct": 53.8,
   "trades": {
    "nbAchats": 20,
    "nbSolde": 12,
@@ -172,7 +177,7 @@
   }
  },
  "stats": {
-  "equity": 10226.93,
+  "equity": 10237.19,
   "cash": 4730.37,
   "nbPositions": 8
  }
