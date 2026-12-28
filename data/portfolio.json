@@ -14,7 +14,7 @@
    "nom": "Euronext",
    "shares": 4,
    "pmc": 161.64,
-   "price": 179.7,
+   "price": 180,
    "stop": 149,
    "target": 185.15,
    "dateAchat": "2026-09-14T12:48:39.173Z",
@@ -26,7 +26,7 @@
    "nom": "Air Liquide",
    "shares": 4,
    "pmc": 176.44,
-   "price": 186,
+   "price": 185.96,
    "stop": 161.5,
    "target": 202.1,
    "dateAchat": "2026-10-05T07:20:38.130Z",
@@ -38,7 +38,7 @@
    "nom": "Getlink",
    "shares": 35,
    "pmc": 18.74,
-   "price": 21,
+   "price": 20.94,
    "stop": 17.5,
    "target": 21.47,
    "dateAchat": "2026-10-08T07:20:41.027Z",
@@ -50,7 +50,7 @@
    "nom": "Amundi",
    "shares": 8,
    "pmc": 89.56,
-   "price": 100,
+   "price": 100.2,
    "stop": 83.5,
    "target": 102.58,
    "dateAchat": "2026-10-29T08:20:41.948Z",
@@ -62,7 +62,7 @@
    "nom": "Scor",
    "shares": 20,
    "pmc": 34.6,
-   "price": 39.28,
+   "price": 39.3,
    "stop": 31.7,
    "target": 39.63,
    "dateAchat": "2026-10-30T10:20:41.725Z",
@@ -74,7 +74,7 @@
    "nom": "Publicis Groupe",
    "shares": 6,
    "pmc": 102.36,
-   "price": 105.75,
+   "price": 105.25,
    "stop": 94.5,
    "target": 117.24,
    "dateAchat": "2026-11-06T10:20:39.692Z",
@@ -86,7 +86,7 @@
    "nom": "Sartorius Stedim Biotech",
    "shares": 2,
    "pmc": 224.7,
-   "price": 236,
+   "price": 237.4,
    "stop": 204,
    "target": 257.37,
    "dateAchat": "2026-11-16T08:27:11.144Z",
@@ -98,7 +98,7 @@
    "nom": "Sanofi",
    "shares": 6,
    "pmc": 97,
-   "price": 100.8,
+   "price": 100.86,
    "stop": 86.5,
    "target": 111.1,
    "dateAchat": "2026-12-17T12:20:40.383Z",
@@ -1888,6 +1888,11 @@
    "date": "2026-12-24T16:20:45.685Z",
    "equity": 10225.07,
    "cac": 8382.2
+  },
+  {
+   "date": "2026-12-28T08:20:43.957Z",
+   "equity": 10226.17,
+   "cac": 8391.31
   }
  ],
  "signaux": [
@@ -40731,7 +40736,14 @@
     "cacChgPct": 2.82,
     "alphaPct": -1.74
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 20.94,
+    "chgPct": 3.05,
+    "cacChgPct": 4.48,
+    "alphaPct": -1.43
+   },
    "solde": null
   },
   {
@@ -40754,7 +40766,14 @@
     "cacChgPct": 2.82,
     "alphaPct": -0.46
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 39.3,
+    "chgPct": 10.46,
+    "cacChgPct": 4.48,
+    "alphaPct": 5.97
+   },
    "solde": null
   },
   {
@@ -40777,7 +40796,14 @@
     "cacChgPct": 2.82,
     "alphaPct": -0.03
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 237.4,
+    "chgPct": 6.94,
+    "cacChgPct": 4.48,
+    "alphaPct": 2.46
+   },
    "solde": null
   },
   {
@@ -40800,7 +40826,14 @@
     "cacChgPct": 2.82,
     "alphaPct": -0.28
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 185.96,
+    "chgPct": -1.05,
+    "cacChgPct": 4.48,
+    "alphaPct": -5.54
+   },
    "solde": null
   },
   {
@@ -40823,7 +40856,14 @@
     "cacChgPct": 2.82,
     "alphaPct": 1.51
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 180,
+    "chgPct": 6.76,
+    "cacChgPct": 4.48,
+    "alphaPct": 2.28
+   },
    "solde": null
   },
   {
@@ -40846,7 +40886,14 @@
     "cacChgPct": 2.82,
     "alphaPct": 2.21
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 100.2,
+    "chgPct": 9.51,
+    "cacChgPct": 4.48,
+    "alphaPct": 5.03
+   },
    "solde": null
   },
   {
@@ -40869,7 +40916,14 @@
     "cacChgPct": 2.82,
     "alphaPct": -2.23
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 105.25,
+    "chgPct": 4,
+    "cacChgPct": 4.48,
+    "alphaPct": -0.48
+   },
    "solde": null
   },
   {
@@ -40892,7 +40946,14 @@
     "cacChgPct": 2.82,
     "alphaPct": 1.58
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 34,
+    "prix": 79.38,
+    "chgPct": 2.31,
+    "cacChgPct": 4.48,
+    "alphaPct": -2.17
+   },
    "solde": null
   },
   {
@@ -40915,7 +40976,14 @@
     "cacChgPct": 2.03,
     "alphaPct": -1.34
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 20.94,
+    "chgPct": 2.65,
+    "cacChgPct": 3.67,
+    "alphaPct": -1.03
+   },
    "solde": null
   },
   {
@@ -40938,7 +41006,14 @@
     "cacChgPct": 2.03,
     "alphaPct": -0.35
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 39.3,
+    "chgPct": 9.72,
+    "cacChgPct": 3.67,
+    "alphaPct": 6.04
+   },
    "solde": null
   },
   {
@@ -40961,7 +41036,14 @@
     "cacChgPct": 2.03,
     "alphaPct": -0.47
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 185.96,
+    "chgPct": -2,
+    "cacChgPct": 3.67,
+    "alphaPct": -5.68
+   },
    "solde": null
   },
   {
@@ -40984,7 +41066,14 @@
     "cacChgPct": 2.03,
     "alphaPct": 1.23
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 237.4,
+    "chgPct": 7.42,
+    "cacChgPct": 3.67,
+    "alphaPct": 3.75
+   },
    "solde": null
   },
   {
@@ -41007,7 +41096,14 @@
     "cacChgPct": 2.03,
     "alphaPct": 2
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 180,
+    "chgPct": 6.45,
+    "cacChgPct": 3.67,
+    "alphaPct": 2.77
+   },
    "solde": null
   },
   {
@@ -41030,7 +41126,14 @@
     "cacChgPct": 2.03,
     "alphaPct": 2.89
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 100.2,
+    "chgPct": 9.39,
+    "cacChgPct": 3.67,
+    "alphaPct": 5.71
+   },
    "solde": null
   },
   {
@@ -41053,7 +41156,14 @@
     "cacChgPct": 2.03,
     "alphaPct": -2.22
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 105.25,
+    "chgPct": 3.19,
+    "cacChgPct": 3.67,
+    "alphaPct": -0.49
+   },
    "solde": null
   },
   {
@@ -41076,7 +41186,14 @@
     "cacChgPct": 2.03,
     "alphaPct": 2.68
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 79.38,
+    "chgPct": 2.61,
+    "cacChgPct": 3.67,
+    "alphaPct": -1.06
+   },
    "solde": null
   },
   {
@@ -41099,7 +41216,14 @@
     "cacChgPct": 1.96,
     "alphaPct": -1.27
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 20.94,
+    "chgPct": 2.65,
+    "cacChgPct": 3.36,
+    "alphaPct": -0.71
+   },
    "solde": null
   },
   {
@@ -41122,7 +41246,14 @@
     "cacChgPct": 1.96,
     "alphaPct": -0.62
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 39.3,
+    "chgPct": 9.9,
+    "cacChgPct": 3.36,
+    "alphaPct": 6.54
+   },
    "solde": null
   },
   {
@@ -41145,7 +41276,14 @@
     "cacChgPct": 1.96,
     "alphaPct": 0.08
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 185.96,
+    "chgPct": -1.61,
+    "cacChgPct": 3.36,
+    "alphaPct": -4.96
+   },
    "solde": null
   },
   {
@@ -41168,7 +41306,14 @@
     "cacChgPct": 1.96,
     "alphaPct": 1.4
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 237.4,
+    "chgPct": 7.62,
+    "cacChgPct": 3.36,
+    "alphaPct": 4.26
+   },
    "solde": null
   },
   {
@@ -41191,7 +41336,14 @@
     "cacChgPct": 1.96,
     "alphaPct": 1.53
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 180,
+    "chgPct": 6.32,
+    "cacChgPct": 3.36,
+    "alphaPct": 2.96
+   },
    "solde": null
   },
   {
@@ -41214,7 +41366,14 @@
     "cacChgPct": 1.96,
     "alphaPct": 3.61
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 100.2,
+    "chgPct": 9.39,
+    "cacChgPct": 3.36,
+    "alphaPct": 6.03
+   },
    "solde": null
   },
   {
@@ -41237,7 +41396,14 @@
     "cacChgPct": 1.96,
     "alphaPct": -0.33
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 105.25,
+    "chgPct": 3.8,
+    "cacChgPct": 3.36,
+    "alphaPct": 0.44
+   },
    "solde": null
   },
   {
@@ -41260,7 +41426,14 @@
     "cacChgPct": 1.96,
     "alphaPct": 3.64
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 79.38,
+    "chgPct": 2.4,
+    "cacChgPct": 3.36,
+    "alphaPct": -0.96
+   },
    "solde": null
   },
   {
@@ -41283,7 +41456,14 @@
     "cacChgPct": 3.19,
     "alphaPct": -1.51
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 20.94,
+    "chgPct": 3.25,
+    "cacChgPct": 3.9,
+    "alphaPct": -0.65
+   },
    "solde": null
   },
   {
@@ -41306,7 +41486,14 @@
     "cacChgPct": 3.19,
     "alphaPct": -0.89
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 39.3,
+    "chgPct": 10.21,
+    "cacChgPct": 3.9,
+    "alphaPct": 6.31
+   },
    "solde": null
   },
   {
@@ -41329,7 +41516,14 @@
     "cacChgPct": 3.19,
     "alphaPct": -0.94
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 185.96,
+    "chgPct": -1.45,
+    "cacChgPct": 3.9,
+    "alphaPct": -5.35
+   },
    "solde": null
   },
   {
@@ -41352,7 +41546,14 @@
     "cacChgPct": 3.19,
     "alphaPct": 1.19
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 180,
+    "chgPct": 6.38,
+    "cacChgPct": 3.9,
+    "alphaPct": 2.48
+   },
    "solde": null
   },
   {
@@ -41375,7 +41576,14 @@
     "cacChgPct": 3.19,
     "alphaPct": 0.55
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 237.4,
+    "chgPct": 8.2,
+    "cacChgPct": 3.9,
+    "alphaPct": 4.3
+   },
    "solde": null
   },
   {
@@ -41398,7 +41606,14 @@
     "cacChgPct": 3.19,
     "alphaPct": 4.67
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 100.2,
+    "chgPct": 10.11,
+    "cacChgPct": 3.9,
+    "alphaPct": 6.21
+   },
    "solde": null
   },
   {
@@ -41421,7 +41636,14 @@
     "cacChgPct": 3.19,
     "alphaPct": -1.37
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 105.25,
+    "chgPct": 3.64,
+    "cacChgPct": 3.9,
+    "alphaPct": -0.26
+   },
    "solde": null
   },
   {
@@ -41444,7 +41666,14 @@
     "cacChgPct": 3.19,
     "alphaPct": 3.02
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 79.38,
+    "chgPct": 2.65,
+    "cacChgPct": 3.9,
+    "alphaPct": -1.25
+   },
    "solde": null
   },
   {
@@ -41467,7 +41696,14 @@
     "cacChgPct": 3.26,
     "alphaPct": -1.58
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 20.94,
+    "chgPct": 3.25,
+    "cacChgPct": 3.98,
+    "alphaPct": -0.72
+   },
    "solde": null
   },
   {
@@ -41490,7 +41726,14 @@
     "cacChgPct": 3.26,
     "alphaPct": -1.13
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 39.3,
+    "chgPct": 10.02,
+    "cacChgPct": 3.98,
+    "alphaPct": 6.05
+   },
    "solde": null
   },
   {
@@ -41513,7 +41756,14 @@
     "cacChgPct": 3.26,
     "alphaPct": -1.08
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 185.96,
+    "chgPct": -1.51,
+    "cacChgPct": 3.98,
+    "alphaPct": -5.49
+   },
    "solde": null
   },
   {
@@ -41536,7 +41786,14 @@
     "cacChgPct": 3.26,
     "alphaPct": 2.36
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 180,
+    "chgPct": 7.66,
+    "cacChgPct": 3.98,
+    "alphaPct": 3.68
+   },
    "solde": null
   },
   {
@@ -41559,7 +41816,14 @@
     "cacChgPct": 3.26,
     "alphaPct": 0.38
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 237.4,
+    "chgPct": 8.11,
+    "cacChgPct": 3.98,
+    "alphaPct": 4.13
+   },
    "solde": null
   },
   {
@@ -41582,7 +41846,14 @@
     "cacChgPct": 3.26,
     "alphaPct": 5.01
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 100.2,
+    "chgPct": 10.54,
+    "cacChgPct": 3.98,
+    "alphaPct": 6.56
+   },
    "solde": null
   },
   {
@@ -41605,7 +41876,14 @@
     "cacChgPct": 3.26,
     "alphaPct": -1.84
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 105.25,
+    "chgPct": 3.24,
+    "cacChgPct": 3.98,
+    "alphaPct": -0.74
+   },
    "solde": null
   },
   {
@@ -41628,7 +41906,14 @@
     "cacChgPct": 3.26,
     "alphaPct": 2.2
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 79.38,
+    "chgPct": 1.93,
+    "cacChgPct": 3.98,
+    "alphaPct": -2.05
+   },
    "solde": null
   },
   {
@@ -41651,7 +41936,14 @@
     "cacChgPct": 4.57,
     "alphaPct": -2.71
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 20.94,
+    "chgPct": 2.65,
+    "cacChgPct": 4.78,
+    "alphaPct": -2.13
+   },
    "solde": null
   },
   {
@@ -41674,7 +41966,14 @@
     "cacChgPct": 4.57,
     "alphaPct": -1.82
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 39.3,
+    "chgPct": 10.27,
+    "cacChgPct": 4.78,
+    "alphaPct": 5.49
+   },
    "solde": null
   },
   {
@@ -41697,7 +41996,14 @@
     "cacChgPct": 4.57,
     "alphaPct": -1.83
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 185.96,
+    "chgPct": -1.39,
+    "cacChgPct": 4.78,
+    "alphaPct": -6.17
+   },
    "solde": null
   },
   {
@@ -41720,7 +42026,14 @@
     "cacChgPct": 4.57,
     "alphaPct": 1.19
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 180,
+    "chgPct": 6.82,
+    "cacChgPct": 4.78,
+    "alphaPct": 2.05
+   },
    "solde": null
   },
   {
@@ -41743,7 +42056,14 @@
     "cacChgPct": 4.57,
     "alphaPct": 4.78
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 100.2,
+    "chgPct": 10.9,
+    "cacChgPct": 4.78,
+    "alphaPct": 6.12
+   },
    "solde": null
   },
   {
@@ -41766,7 +42086,14 @@
     "cacChgPct": 4.57,
     "alphaPct": 0.57
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 237.4,
+    "chgPct": 8.9,
+    "cacChgPct": 4.78,
+    "alphaPct": 4.12
+   },
    "solde": null
   },
   {
@@ -41789,7 +42116,14 @@
     "cacChgPct": 4.57,
     "alphaPct": -1.57
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 105.25,
+    "chgPct": 3.59,
+    "cacChgPct": 4.78,
+    "alphaPct": -1.18
+   },
    "solde": null
   },
   {
@@ -41812,7 +42146,14 @@
     "cacChgPct": 4.57,
     "alphaPct": 1.04
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 33,
+    "prix": 79.38,
+    "chgPct": 1.74,
+    "cacChgPct": 4.78,
+    "alphaPct": -3.03
+   },
    "solde": null
   },
   {
@@ -41835,7 +42176,14 @@
     "cacChgPct": 3.23,
     "alphaPct": -2.73
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 39.3,
+    "chgPct": 9.96,
+    "cacChgPct": 3.43,
+    "alphaPct": 6.53
+   },
    "solde": null
   },
   {
@@ -41858,7 +42206,14 @@
     "cacChgPct": 3.23,
     "alphaPct": -1.46
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 20.94,
+    "chgPct": 3.15,
+    "cacChgPct": 3.43,
+    "alphaPct": -0.27
+   },
    "solde": null
   },
   {
@@ -41881,7 +42236,14 @@
     "cacChgPct": 3.23,
     "alphaPct": -0.4
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 185.96,
+    "chgPct": -1.93,
+    "cacChgPct": 3.43,
+    "alphaPct": -5.36
+   },
    "solde": null
   },
   {
@@ -41904,7 +42266,14 @@
     "cacChgPct": 3.23,
     "alphaPct": 0.11
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 237.4,
+    "chgPct": 7.03,
+    "cacChgPct": 3.43,
+    "alphaPct": 3.61
+   },
    "solde": null
   },
   {
@@ -41927,7 +42296,14 @@
     "cacChgPct": 3.23,
     "alphaPct": 0.97
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 180,
+    "chgPct": 6.57,
+    "cacChgPct": 3.43,
+    "alphaPct": 3.14
+   },
    "solde": null
   },
   {
@@ -41950,7 +42326,14 @@
     "cacChgPct": 3.23,
     "alphaPct": 3.74
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 100.2,
+    "chgPct": 9.15,
+    "cacChgPct": 3.43,
+    "alphaPct": 5.72
+   },
    "solde": null
   },
   {
@@ -41973,7 +42356,14 @@
     "cacChgPct": 3.23,
     "alphaPct": -2.5
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 105.25,
+    "chgPct": 2.33,
+    "cacChgPct": 3.43,
+    "alphaPct": -1.09
+   },
    "solde": null
   },
   {
@@ -41996,7 +42386,14 @@
     "cacChgPct": 3.23,
     "alphaPct": 1.78
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 79.38,
+    "chgPct": 1.72,
+    "cacChgPct": 3.43,
+    "alphaPct": -1.71
+   },
    "solde": null
   },
   {
@@ -42019,7 +42416,14 @@
     "cacChgPct": 2.85,
     "alphaPct": -2.52
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 39.3,
+    "chgPct": 9.78,
+    "cacChgPct": 3.05,
+    "alphaPct": 6.73
+   },
    "solde": null
   },
   {
@@ -42042,7 +42446,14 @@
     "cacChgPct": 2.85,
     "alphaPct": -1.48
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 20.94,
+    "chgPct": 2.75,
+    "cacChgPct": 3.05,
+    "alphaPct": -0.3
+   },
    "solde": null
   },
   {
@@ -42065,7 +42476,14 @@
     "cacChgPct": 2.85,
     "alphaPct": -0.62
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 185.96,
+    "chgPct": -2.5,
+    "cacChgPct": 3.05,
+    "alphaPct": -5.54
+   },
    "solde": null
   },
   {
@@ -42088,7 +42506,14 @@
     "cacChgPct": 2.85,
     "alphaPct": 1.61
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 237.4,
+    "chgPct": 8.2,
+    "cacChgPct": 3.05,
+    "alphaPct": 5.16
+   },
    "solde": null
   },
   {
@@ -42111,7 +42536,14 @@
     "cacChgPct": 2.85,
     "alphaPct": 0.25
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 180,
+    "chgPct": 5.45,
+    "cacChgPct": 3.05,
+    "alphaPct": 2.4
+   },
    "solde": null
   },
   {
@@ -42134,7 +42566,14 @@
     "cacChgPct": 2.85,
     "alphaPct": 3.71
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 100.2,
+    "chgPct": 8.74,
+    "cacChgPct": 3.05,
+    "alphaPct": 5.69
+   },
    "solde": null
   },
   {
@@ -42157,7 +42596,14 @@
     "cacChgPct": 2.85,
     "alphaPct": -2.08
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 105.25,
+    "chgPct": 2.38,
+    "cacChgPct": 3.05,
+    "alphaPct": -0.67
+   },
    "solde": null
   },
   {
@@ -42180,7 +42626,14 @@
     "cacChgPct": 2.85,
     "alphaPct": 1.96
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 79.38,
+    "chgPct": 1.52,
+    "cacChgPct": 3.05,
+    "alphaPct": -1.53
+   },
    "solde": null
   },
   {
@@ -42203,7 +42656,14 @@
     "cacChgPct": 3.28,
     "alphaPct": -3.73
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 39.3,
+    "chgPct": 9.72,
+    "cacChgPct": 3.42,
+    "alphaPct": 6.29
+   },
    "solde": null
   },
   {
@@ -42226,7 +42686,14 @@
     "cacChgPct": 3.28,
     "alphaPct": -1.52
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 20.94,
+    "chgPct": 2.75,
+    "cacChgPct": 3.42,
+    "alphaPct": -0.68
+   },
    "solde": null
   },
   {
@@ -42249,7 +42716,14 @@
     "cacChgPct": 3.28,
     "alphaPct": -0.76
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 185.96,
+    "chgPct": -2.04,
+    "cacChgPct": 3.42,
+    "alphaPct": -5.47
+   },
    "solde": null
   },
   {
@@ -42272,7 +42746,14 @@
     "cacChgPct": 3.28,
     "alphaPct": 0.99
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 237.4,
+    "chgPct": 7.81,
+    "cacChgPct": 3.42,
+    "alphaPct": 4.39
+   },
    "solde": null
   },
   {
@@ -42295,7 +42776,14 @@
     "cacChgPct": 3.28,
     "alphaPct": -1.51
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 180,
+    "chgPct": 6.07,
+    "cacChgPct": 3.42,
+    "alphaPct": 2.65
+   },
    "solde": null
   },
   {
@@ -42318,7 +42806,14 @@
     "cacChgPct": 3.28,
     "alphaPct": 3.51
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 100.2,
+    "chgPct": 8.91,
+    "cacChgPct": 3.42,
+    "alphaPct": 5.49
+   },
    "solde": null
   },
   {
@@ -42341,7 +42836,14 @@
     "cacChgPct": 3.28,
     "alphaPct": -2.5
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 105.25,
+    "chgPct": 2.68,
+    "cacChgPct": 3.42,
+    "alphaPct": -0.74
+   },
    "solde": null
   },
   {
@@ -42364,7 +42866,14 @@
     "cacChgPct": 3.28,
     "alphaPct": 0.82
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 79.38,
+    "chgPct": 1.41,
+    "cacChgPct": 3.42,
+    "alphaPct": -2.02
+   },
    "solde": null
   },
   {
@@ -42387,7 +42896,14 @@
     "cacChgPct": 3.17,
     "alphaPct": -3.94
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 39.3,
+    "chgPct": 9.35,
+    "cacChgPct": 3.31,
+    "alphaPct": 6.04
+   },
    "solde": null
   },
   {
@@ -42410,7 +42926,14 @@
     "cacChgPct": 3.17,
     "alphaPct": -1.6
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 20.94,
+    "chgPct": 2.55,
+    "cacChgPct": 3.31,
+    "alphaPct": -0.76
+   },
    "solde": null
   },
   {
@@ -42433,7 +42956,14 @@
     "cacChgPct": 3.17,
     "alphaPct": -0.74
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 185.96,
+    "chgPct": -2.14,
+    "cacChgPct": 3.31,
+    "alphaPct": -5.44
+   },
    "solde": null
   },
   {
@@ -42456,7 +42986,14 @@
     "cacChgPct": 3.17,
     "alphaPct": 0.91
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 237.4,
+    "chgPct": 7.62,
+    "cacChgPct": 3.31,
+    "alphaPct": 4.31
+   },
    "solde": null
   },
   {
@@ -42479,7 +43016,14 @@
     "cacChgPct": 3.17,
     "alphaPct": -1.7
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 180,
+    "chgPct": 5.76,
+    "cacChgPct": 3.31,
+    "alphaPct": 2.45
+   },
    "solde": null
   },
   {
@@ -42502,7 +43046,14 @@
     "cacChgPct": 3.17,
     "alphaPct": 3.63
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 100.2,
+    "chgPct": 8.91,
+    "cacChgPct": 3.31,
+    "alphaPct": 5.61
+   },
    "solde": null
   },
   {
@@ -42525,7 +43076,14 @@
     "cacChgPct": 3.17,
     "alphaPct": -2.53
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 105.25,
+    "chgPct": 2.53,
+    "cacChgPct": 3.31,
+    "alphaPct": -0.77
+   },
    "solde": null
   },
   {
@@ -42548,7 +43106,14 @@
     "cacChgPct": 3.17,
     "alphaPct": 0.67
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 79.38,
+    "chgPct": 1.15,
+    "cacChgPct": 3.31,
+    "alphaPct": -2.16
+   },
    "solde": null
   },
   {
@@ -42571,7 +43136,14 @@
     "cacChgPct": 3.11,
     "alphaPct": -4.77
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 39.3,
+    "chgPct": 8.8,
+    "cacChgPct": 3.26,
+    "alphaPct": 5.55
+   },
    "solde": null
   },
   {
@@ -42594,7 +43166,14 @@
     "cacChgPct": 3.11,
     "alphaPct": -1.05
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 20.94,
+    "chgPct": 2.65,
+    "cacChgPct": 3.26,
+    "alphaPct": -0.61
+   },
    "solde": null
   },
   {
@@ -42617,7 +43196,14 @@
     "cacChgPct": 3.11,
     "alphaPct": -0.67
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 185.96,
+    "chgPct": -2.15,
+    "cacChgPct": 3.26,
+    "alphaPct": -5.4
+   },
    "solde": null
   },
   {
@@ -42640,7 +43226,14 @@
     "cacChgPct": 3.11,
     "alphaPct": 1.6
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 237.4,
+    "chgPct": 7.32,
+    "cacChgPct": 3.26,
+    "alphaPct": 4.07
+   },
    "solde": null
   },
   {
@@ -42663,7 +43256,14 @@
     "cacChgPct": 3.11,
     "alphaPct": -2.11
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 180,
+    "chgPct": 5.32,
+    "cacChgPct": 3.26,
+    "alphaPct": 2.07
+   },
    "solde": null
   },
   {
@@ -42686,7 +43286,14 @@
     "cacChgPct": 3.11,
     "alphaPct": 4.1
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 100.2,
+    "chgPct": 8.62,
+    "cacChgPct": 3.26,
+    "alphaPct": 5.36
+   },
    "solde": null
   },
   {
@@ -42709,7 +43316,14 @@
     "cacChgPct": 3.11,
     "alphaPct": -2.62
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 105.25,
+    "chgPct": 2.43,
+    "cacChgPct": 3.26,
+    "alphaPct": -0.82
+   },
    "solde": null
   },
   {
@@ -42732,7 +43346,14 @@
     "cacChgPct": 3.11,
     "alphaPct": 0.14
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 32,
+    "prix": 79.38,
+    "chgPct": 1.11,
+    "cacChgPct": 3.26,
+    "alphaPct": -2.15
+   },
    "solde": null
   },
   {
@@ -42755,7 +43376,14 @@
     "cacChgPct": 2.9,
     "alphaPct": -6.17
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 39.3,
+    "chgPct": 8.92,
+    "cacChgPct": 3.28,
+    "alphaPct": 5.64
+   },
    "solde": null
   },
   {
@@ -42778,7 +43406,14 @@
     "cacChgPct": 2.9,
     "alphaPct": 0.26
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 20.94,
+    "chgPct": 3.25,
+    "cacChgPct": 3.28,
+    "alphaPct": -0.03
+   },
    "solde": null
   },
   {
@@ -42801,7 +43436,14 @@
     "cacChgPct": 2.9,
     "alphaPct": 0.38
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 185.96,
+    "chgPct": -1.99,
+    "cacChgPct": 3.28,
+    "alphaPct": -5.27
+   },
    "solde": null
   },
   {
@@ -42824,7 +43466,14 @@
     "cacChgPct": 2.9,
     "alphaPct": -0.92
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 180,
+    "chgPct": 4.77,
+    "cacChgPct": 3.28,
+    "alphaPct": 1.49
+   },
    "solde": null
   },
   {
@@ -42847,7 +43496,14 @@
     "cacChgPct": 2.9,
     "alphaPct": 2.63
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 237.4,
+    "chgPct": 7.62,
+    "cacChgPct": 3.28,
+    "alphaPct": 4.33
+   },
    "solde": null
   },
   {
@@ -42870,7 +43526,14 @@
     "cacChgPct": 2.9,
     "alphaPct": 3.84
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 100.2,
+    "chgPct": 7.97,
+    "cacChgPct": 3.28,
+    "alphaPct": 4.69
+   },
    "solde": null
   },
   {
@@ -42893,7 +43556,14 @@
     "cacChgPct": 2.9,
     "alphaPct": -0.35
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 105.25,
+    "chgPct": 3.09,
+    "cacChgPct": 3.28,
+    "alphaPct": -0.2
+   },
    "solde": null
   },
   {
@@ -42916,7 +43586,14 @@
     "cacChgPct": 2.9,
     "alphaPct": -0.2
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 79.38,
+    "chgPct": 0.62,
+    "cacChgPct": 3.28,
+    "alphaPct": -2.66
+   },
    "solde": null
   },
   {
@@ -42939,7 +43616,14 @@
     "cacChgPct": 3.14,
     "alphaPct": -4.64
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 39.3,
+    "chgPct": 8.99,
+    "cacChgPct": 3.19,
+    "alphaPct": 5.79
+   },
    "solde": null
   },
   {
@@ -42962,7 +43646,14 @@
     "cacChgPct": 3.14,
     "alphaPct": -0.01
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 20.94,
+    "chgPct": 2.65,
+    "cacChgPct": 3.19,
+    "alphaPct": -0.55
+   },
    "solde": null
   },
   {
@@ -42985,7 +43676,14 @@
     "cacChgPct": 3.14,
     "alphaPct": -0.54
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 185.96,
+    "chgPct": -2.53,
+    "cacChgPct": 3.19,
+    "alphaPct": -5.72
+   },
    "solde": null
   },
   {
@@ -43008,7 +43706,14 @@
     "cacChgPct": 3.14,
     "alphaPct": 1.28
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 237.4,
+    "chgPct": 7.13,
+    "cacChgPct": 3.19,
+    "alphaPct": 3.94
+   },
    "solde": null
   },
   {
@@ -43031,7 +43736,14 @@
     "cacChgPct": 3.14,
     "alphaPct": -1.52
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 180,
+    "chgPct": 4.23,
+    "cacChgPct": 3.19,
+    "alphaPct": 1.03
+   },
    "solde": null
   },
   {
@@ -43054,7 +43766,14 @@
     "cacChgPct": 3.14,
     "alphaPct": 4.05
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 100.2,
+    "chgPct": 7.57,
+    "cacChgPct": 3.19,
+    "alphaPct": 4.38
+   },
    "solde": null
   },
   {
@@ -43077,7 +43796,14 @@
     "cacChgPct": 3.14,
     "alphaPct": -0.55
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 105.25,
+    "chgPct": 3.19,
+    "cacChgPct": 3.19,
+    "alphaPct": -0.01
+   },
    "solde": null
   },
   {
@@ -43100,7 +43826,14 @@
     "cacChgPct": 3.14,
     "alphaPct": -0.07
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 79.38,
+    "chgPct": 0.75,
+    "cacChgPct": 3.19,
+    "alphaPct": -2.44
+   },
    "solde": null
   },
   {
@@ -43123,7 +43856,14 @@
     "cacChgPct": 3.41,
     "alphaPct": -4.47
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 39.3,
+    "chgPct": 9.35,
+    "cacChgPct": 3.34,
+    "alphaPct": 6.01
+   },
    "solde": null
   },
   {
@@ -43146,7 +43886,14 @@
     "cacChgPct": 3.41,
     "alphaPct": 0.02
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 20.94,
+    "chgPct": 2.75,
+    "cacChgPct": 3.34,
+    "alphaPct": -0.59
+   },
    "solde": null
   },
   {
@@ -43169,7 +43916,14 @@
     "cacChgPct": 3.41,
     "alphaPct": -0.77
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 185.96,
+    "chgPct": -2.45,
+    "cacChgPct": 3.34,
+    "alphaPct": -5.8
+   },
    "solde": null
   },
   {
@@ -43192,7 +43946,14 @@
     "cacChgPct": 3.41,
     "alphaPct": 0.93
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 237.4,
+    "chgPct": 7.42,
+    "cacChgPct": 3.34,
+    "alphaPct": 4.08
+   },
    "solde": null
   },
   {
@@ -43215,7 +43976,14 @@
     "cacChgPct": 3.41,
     "alphaPct": -1.44
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 180,
+    "chgPct": 4.23,
+    "cacChgPct": 3.34,
+    "alphaPct": 0.89
+   },
    "solde": null
   },
   {
@@ -43238,7 +44006,14 @@
     "cacChgPct": 3.41,
     "alphaPct": 3.85
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 100.2,
+    "chgPct": 7.74,
+    "cacChgPct": 3.34,
+    "alphaPct": 4.4
+   },
    "solde": null
   },
   {
@@ -43261,7 +44036,14 @@
     "cacChgPct": 3.41,
     "alphaPct": -0.72
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 105.25,
+    "chgPct": 3.09,
+    "cacChgPct": 3.34,
+    "alphaPct": -0.26
+   },
    "solde": null
   },
   {
@@ -43284,7 +44066,14 @@
     "cacChgPct": 3.41,
     "alphaPct": -0.4
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 79.38,
+    "chgPct": 0.89,
+    "cacChgPct": 3.34,
+    "alphaPct": -2.45
+   },
    "solde": null
   },
   {
@@ -43307,7 +44096,14 @@
     "cacChgPct": 2.93,
     "alphaPct": -3.43
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 39.3,
+    "chgPct": 9.23,
+    "cacChgPct": 3.32,
+    "alphaPct": 5.91
+   },
    "solde": null
   },
   {
@@ -43330,7 +44126,14 @@
     "cacChgPct": 2.93,
     "alphaPct": -0.97
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 185.96,
+    "chgPct": -2.78,
+    "cacChgPct": 3.32,
+    "alphaPct": -6.1
+   },
    "solde": null
   },
   {
@@ -43353,7 +44156,14 @@
     "cacChgPct": 2.93,
     "alphaPct": 0.31
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 20.94,
+    "chgPct": 2.95,
+    "cacChgPct": 3.32,
+    "alphaPct": -0.37
+   },
    "solde": null
   },
   {
@@ -43376,7 +44186,14 @@
     "cacChgPct": 2.93,
     "alphaPct": 1.69
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 237.4,
+    "chgPct": 7.62,
+    "cacChgPct": 3.32,
+    "alphaPct": 4.3
+   },
    "solde": null
   },
   {
@@ -43399,7 +44216,14 @@
     "cacChgPct": 2.93,
     "alphaPct": -1.07
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 180,
+    "chgPct": 4.35,
+    "cacChgPct": 3.32,
+    "alphaPct": 1.03
+   },
    "solde": null
   },
   {
@@ -43422,7 +44246,14 @@
     "cacChgPct": 2.93,
     "alphaPct": 3.64
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 100.2,
+    "chgPct": 7.86,
+    "cacChgPct": 3.32,
+    "alphaPct": 4.54
+   },
    "solde": null
   },
   {
@@ -43445,7 +44276,14 @@
     "cacChgPct": 2.93,
     "alphaPct": 0.15
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 105.25,
+    "chgPct": 3.03,
+    "cacChgPct": 3.32,
+    "alphaPct": -0.28
+   },
    "solde": null
   },
   {
@@ -43468,7 +44306,14 @@
     "cacChgPct": 2.93,
     "alphaPct": -0.12
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 79.38,
+    "chgPct": 1.03,
+    "cacChgPct": 3.32,
+    "alphaPct": -2.29
+   },
    "solde": null
   },
   {
@@ -43491,7 +44336,14 @@
     "cacChgPct": 2.1,
     "alphaPct": -1.66
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 39.3,
+    "chgPct": 8.8,
+    "cacChgPct": 2.7,
+    "alphaPct": 6.1
+   },
    "solde": null
   },
   {
@@ -43514,7 +44366,14 @@
     "cacChgPct": 2.1,
     "alphaPct": -1.39
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 185.96,
+    "chgPct": -3.23,
+    "cacChgPct": 2.7,
+    "alphaPct": -5.93
+   },
    "solde": null
   },
   {
@@ -43537,7 +44396,14 @@
     "cacChgPct": 2.1,
     "alphaPct": 1.24
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 20.94,
+    "chgPct": 3.05,
+    "cacChgPct": 2.7,
+    "alphaPct": 0.35
+   },
    "solde": null
   },
   {
@@ -43560,7 +44426,14 @@
     "cacChgPct": 2.1,
     "alphaPct": 1.76
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 237.4,
+    "chgPct": 6.65,
+    "cacChgPct": 2.7,
+    "alphaPct": 3.95
+   },
    "solde": null
   },
   {
@@ -43583,7 +44456,14 @@
     "cacChgPct": 2.1,
     "alphaPct": 2.92
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 100.2,
+    "chgPct": 7.11,
+    "cacChgPct": 2.7,
+    "alphaPct": 4.41
+   },
    "solde": null
   },
   {
@@ -43606,7 +44486,14 @@
     "cacChgPct": 2.1,
     "alphaPct": 0.15
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 180,
+    "chgPct": 4.17,
+    "cacChgPct": 2.7,
+    "alphaPct": 1.46
+   },
    "solde": null
   },
   {
@@ -43629,7 +44516,14 @@
     "cacChgPct": 2.1,
     "alphaPct": 1.2
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 105.25,
+    "chgPct": 2.13,
+    "cacChgPct": 2.7,
+    "alphaPct": -0.57
+   },
    "solde": null
   },
   {
@@ -43652,7 +44546,14 @@
     "cacChgPct": 2.1,
     "alphaPct": 1.49
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 31,
+    "prix": 79.38,
+    "chgPct": 0.99,
+    "cacChgPct": 2.7,
+    "alphaPct": -1.71
+   },
    "solde": null
   },
   {
@@ -52177,7 +53078,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 37,56 EUR (+8,6 % vs PMC 34,60 EUR, stop 31,70 EUR), en tendance HAUSSE_CONFIRMEE (pente +2,21 %, chg20d +8,06 %, chg126d +20,0 %, ecart_sma200_pct +14,27 %, rsi14 63,1). La these est renforcee ce matin par la finalisation des accords de reassurance vie avec Japan Post Insurance citee dans l",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 39.3,
+    "chgPct": 4.63,
+    "cacChgPct": 4.01,
+    "alphaPct": 0.62
+   },
    "h1m": null,
    "solde": null
   },
@@ -52193,7 +53101,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 231,20 EUR (+2,57 % ce jour, +2,9 % vs PMC 224,70 EUR), en tendance HAUSSE_CONFIRMEE (pente +2,80 %, chg63d +16,71 %, chg126d +41,67 %, ecart_sma200_pct +21,92 %, rsi14 61,4). Les commentaires positifs de Bernstein et AlphaValue releves le 17/12 soutiennent la dynamique vers l'objectif de 25",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 237.4,
+    "chgPct": 2.68,
+    "cacChgPct": 4.01,
+    "alphaPct": -1.33
+   },
    "h1m": null,
    "solde": null
   },
@@ -52209,7 +53124,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 20,52 EUR (+9,5 % vs PMC 18,74 EUR, stop 17,50 EUR), en tendance HAUSSE_CONFIRMEE (pente +1,50 %, ecart_sma50_pct +2,35 %, ecart_sma200_pct +8,20 %, rsi14 55,6) avec une volatilite tres faible de 11,1 %. Bourse Direct signale une reprise du trafic le 17/12, sans invalidation de la these.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 20.94,
+    "chgPct": 2.05,
+    "cacChgPct": 4.01,
+    "alphaPct": -1.96
+   },
    "h1m": null,
    "solde": null
   },
@@ -52225,7 +53147,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 95,60 EUR (+1,59 % ce jour, +6,7 % vs PMC 89,56 EUR, stop 83,50 EUR), au contact de sa SMA20 (+0,08 %) et en tendance HAUSSE_CONFIRMEE (pente +2,06 %, ecart_sma200_pct +9,07 %, chg126d +15,25 %, rsi14 55,3). L'actualite du 17/12 sur l'essor des ETF porte par la Gen Z conforte la tendance.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.2,
+    "chgPct": 4.81,
+    "cacChgPct": 4.01,
+    "alphaPct": 0.8
+   },
    "h1m": null,
    "solde": null
   },
@@ -52241,7 +53170,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 96,78 EUR (-0,82 %, -0,2 % vs PMC 97,00 EUR, stop 86,50 EUR), consolidant sur sa SMA20 (ecart_sma20_pct -0,30 %, rsi14 45,8) en tendance HAUSSE_CONFIRMEE (pente +2,29 %, chg126d +31,58 %, ecart_sma200_pct +22,86 %). Les actualites du jour mentionnent l'autorisation de Dupixent chez l'enfant ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.86,
+    "chgPct": 4.22,
+    "cacChgPct": 4.01,
+    "alphaPct": 0.21
+   },
    "h1m": null,
    "solde": null
   },
@@ -52257,7 +53193,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Malgre le repli du jour (-3,68 % a 170,30 EUR, +5,4 % vs PMC 161,64 EUR), le titre reste en tendance HAUSSE_CONFIRMEE (pente +2,87 %, chg126d +17,21 %, ecart_sma200_pct +10,14 %, rsi14 47,6) et tres au-dessus du stop a 149,00 EUR. Aucune actualite negative ne remet en cause la these de fond.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 180,
+    "chgPct": 5.7,
+    "cacChgPct": 4.01,
+    "alphaPct": 1.69
+   },
    "h1m": null,
    "solde": null
   },
@@ -52273,7 +53216,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 181,52 EUR (-0,07 %, +2,9 % vs PMC 176,44 EUR, stop 161,50 EUR), avec un rsi14 en SURVENTE a 20,7 apres un repli de -4,03 % sur 20 jours mais toujours en tendance HAUSSE_CONFIRMEE (pente +1,96 %, ecart_sma200_pct +5,83 %, chg126d +6,93 %) et une faible volatilite de 15,5 %. La respiration te",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 185.96,
+    "chgPct": 2.45,
+    "cacChgPct": 4.01,
+    "alphaPct": -1.56
+   },
    "h1m": null,
    "solde": null
   },
@@ -52289,7 +53239,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 100,95 EUR (+0,20 %, -1,4 % vs PMC 102,36 EUR, stop 94,50 EUR) ; malgre un passage sous la SMA50 (ecart_sma50_pct -1,41 %, chg5d -4,22 %), le titre reste en tendance HAUSSE_CONFIRMEE (pente +3,31 %, ecart_sma200_pct +10,71 %, chg126d +14,61 %, rsi14 45,5). Le repli demeure contenu au-dessus ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 105.25,
+    "chgPct": 4.26,
+    "cacChgPct": 4.01,
+    "alphaPct": 0.25
+   },
    "h1m": null,
    "solde": null
   },
@@ -52305,7 +53262,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 37,68 EUR (+8,9 % de gain latent), proche du plus haut 52s (-0,58 %), en tendance HAUSSE_CONFIRMEE (pente +2,22 %, chg20d +7,53 %, ecart_sma200_pct +14,5 %, rsi14 61,6). La finalisation des accords de reassurance vie avec Japan Post Insurance rapportee ce jour par Zonebourse soutient la thes",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 39.3,
+    "chgPct": 4.3,
+    "cacChgPct": 3.48,
+    "alphaPct": 0.82
+   },
    "h1m": null,
    "solde": null
   },
@@ -52321,7 +53285,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 229,4 EUR (+2,1 % sur PMC), solidement ancre en tendance HAUSSE_CONFIRMEE (pente +2,84 %, chg63d +13,79 %, chg126d +35,58 %, ecart_sma200_pct +20,76 %) avec un rsi14 sain a 58,1. Les actualites du 17/12 mentionnent un avis positif d'AlphaValue et une cible technique vers 238 EUR, bien au-des",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 237.4,
+    "chgPct": 3.49,
+    "cacChgPct": 3.48,
+    "alphaPct": 0.01
+   },
    "h1m": null,
    "solde": null
   },
@@ -52337,7 +53308,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 20,54 EUR (+9,6 % sur PMC) avec une volatilite tres faible (volatilita_ann_pct 10,3 %), en tendance HAUSSE_CONFIRMEE (pente +1,49 %, chg126d +11,03 %, ecart_sma200_pct +8,23 %, rsi14 54,1). Malgre des analystes prudents cites le 17/12, le trafic reprend et le titre reste bien oriente vers l'",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 20.94,
+    "chgPct": 1.95,
+    "cacChgPct": 3.48,
+    "alphaPct": -1.53
+   },
    "h1m": null,
    "solde": null
   },
@@ -52353,7 +53331,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 96 EUR (+0,42 % ce jour, +7,2 % sur PMC) en tendance HAUSSE_CONFIRMEE (pente +2,1 %, chg20d +4,52 %, chg126d +15,45 %, ecart_sma200_pct +9,4 %, rsi14 52,2). L'article de Social Mag de ce matin sur des conflits d'interets epingles par l'AMF n'entraine aucune reaction negative du marche et n'i",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.2,
+    "chgPct": 4.38,
+    "cacChgPct": 3.48,
+    "alphaPct": 0.9
+   },
    "h1m": null,
    "solde": null
   },
@@ -52369,7 +53354,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Position ouverte le 17/12 a 97 EUR, actuellement a 96,9 EUR (+0,48 % ce jour), consolidant sur sa SMA20 (ecart_sma20_pct -0,12 %) en tendance HAUSSE_CONFIRMEE (pente +2,28 %, chg63d +29,91 %, ecart_sma200_pct +23,02 %, rsi14 46,6). L'accord de fourniture avec Euroapi annonce ce matin conforte la the",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.86,
+    "chgPct": 4.09,
+    "cacChgPct": 3.48,
+    "alphaPct": 0.61
+   },
    "h1m": null,
    "solde": null
   },
@@ -52385,7 +53377,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 170,4 EUR (+5,4 % sur PMC) reprenant appui pres de sa SMA50 (ecart_sma50_pct -0,64 %) tout en restant en tendance HAUSSE_CONFIRMEE (pente +2,81 %, chg126d +19,5 %, ecart_sma200_pct +10,1 %, rsi14 42,8). Aucune actualite defavorable ne remet en cause la trajectoire au-dessus du stop a 149 EUR",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 180,
+    "chgPct": 5.63,
+    "cacChgPct": 3.48,
+    "alphaPct": 2.16
+   },
    "h1m": null,
    "solde": null
   },
@@ -52401,7 +53400,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 182,04 EUR (+0,33 % ce jour, +3,2 % sur PMC) en consolidation court terme (chg20d -2,95 %, ecart_sma50_pct -1,31 %) avec un rsi14 en survente a 21,8. La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,95 %, chg126d +6,21 %, ecart_sma200_pct +6,04 %) et le stop a 161,5 EUR reste lointain.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 185.96,
+    "chgPct": 2.15,
+    "cacChgPct": 3.48,
+    "alphaPct": -1.32
+   },
    "h1m": null,
    "solde": null
   },
@@ -52417,7 +53423,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 101,35 EUR (-1 % sur PMC) apres un repli hebdomadaire (chg5d -4,02 %) ramenant le titre pres de sa SMA50 (ecart_sma50_pct -1,1 %) avec un rsi14 detendu a 50. La tendance demeure HAUSSE_CONFIRMEE (pente +3,35 %, chg126d +17,06 %, ecart_sma200_pct +10,99 %), sans invalidation du stop a 94,5 EU",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 105.25,
+    "chgPct": 3.85,
+    "cacChgPct": 3.48,
+    "alphaPct": 0.37
+   },
    "h1m": null,
    "solde": null
   },
@@ -52433,7 +53446,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 37,86 EUR (+1,18 % ce jour, +8,05 % sur 20j, +18,98 % sur 126j) a -0,11 % du plus haut 52 semaines, en tendance HAUSSE_CONFIRMEE (pente +2,22 %, ecart_sma200_pct +15,05 %) avec un RSI14 a 62,8. La finalisation des accords de reassurance vie avec Japan Post Insurance (Zonebourse, Ideal Invest",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 39.3,
+    "chgPct": 3.8,
+    "cacChgPct": 3.26,
+    "alphaPct": 0.55
+   },
    "h1m": null,
    "solde": null
   },
@@ -52449,7 +53469,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 229,80 EUR (-0,26 % ce jour, +1,32 % sur 5j, +35,82 % sur 126j) en tendance HAUSSE_CONFIRMEE (pente +2,84 %, ecart_sma20_pct +1,15 %, ecart_sma200_pct +20,97 %) avec un RSI14 sain a 58,6. Aucune actualite defavorable ne remet en cause la position (PnL +2,3 %, stop 204 EUR, objectif 257,37 EU",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 237.4,
+    "chgPct": 3.31,
+    "cacChgPct": 3.26,
+    "alphaPct": 0.05
+   },
    "h1m": null,
    "solde": null
   },
@@ -52465,7 +53492,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 97,06 EUR (+0,64 % ce jour, +15,84 % sur 20j, +31,96 % sur 126j), appuye sur sa SMA20 (ecart_sma20_pct +0,04 %) en tendance HAUSSE_CONFIRMEE (pente +2,28 %, ecart_sma200_pct +23,22 %) avec un RSI14 a 47,4. La position beneficie de catalyseurs ce 18/12 avec l'autorisation du Dupixent au Japon",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.86,
+    "chgPct": 3.92,
+    "cacChgPct": 3.26,
+    "alphaPct": 0.66
+   },
    "h1m": null,
    "solde": null
   },
@@ -52481,7 +53515,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 20,56 EUR (+0,10 % ce jour, +2,19 % sur 20j, +11,14 % sur 126j) en tendance HAUSSE_CONFIRMEE (pente +1,49 %, ecart_sma50_pct +2,33 %, ecart_sma200_pct +8,34 %) avec une volatilite tres faible (10,3 %) et un RSI14 a 54,7. Bourse Direct relevait le 17/12 la reprise du trafic ; la position rest",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 20.94,
+    "chgPct": 1.85,
+    "cacChgPct": 3.26,
+    "alphaPct": -1.41
+   },
    "h1m": null,
    "solde": null
   },
@@ -52497,7 +53538,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 96,25 EUR (+0,68 % ce jour, +1,37 % sur 5j, +15,75 % sur 126j) au-dessus de toutes ses moyennes mobiles en tendance HAUSSE_CONFIRMEE (pente +2,10 %, ecart_sma20_pct +0,52 %, ecart_sma200_pct +9,68 %) avec un RSI14 a 52,9. Le titre absorbe sans faiblesse l'article de Social Mag sur les confli",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.2,
+    "chgPct": 4.1,
+    "cacChgPct": 3.26,
+    "alphaPct": 0.85
+   },
    "h1m": null,
    "solde": null
   },
@@ -52513,7 +53561,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 171,70 EUR (+0,70 % ce jour, +3,75 % sur 20j, +20,41 % sur 126j) au contact de la SMA50 (ecart_sma50_pct +0,10 %) en tendance HAUSSE_CONFIRMEE (pente +2,82 %, ecart_sma200_pct +10,94 %) avec un RSI14 a 45,1. La consolidation reste saine et la these tient (PnL +6,2 %, stop 149 EUR, objectif 1",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 180,
+    "chgPct": 4.83,
+    "cacChgPct": 3.26,
+    "alphaPct": 1.58
+   },
    "h1m": null,
    "solde": null
   },
@@ -52529,7 +53584,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 182,24 EUR (+0,44 % ce jour, -2,85 % sur 20j, +8,92 % sur 63j) en tendance HAUSSE_CONFIRMEE (pente +1,95 %, ecart_sma200_pct +6,16 %) avec une volatilite moderee de 15,4 %. Le RSI14 a 22,7 (SURVENTE) traduit un repli excessif dans une tendance de fond haussiere encore intacte et tres eloigne",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 185.96,
+    "chgPct": 2.04,
+    "cacChgPct": 3.26,
+    "alphaPct": -1.21
+   },
    "h1m": null,
    "solde": null
   },
@@ -52545,7 +53607,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 101,60 EUR (+0,25 % ce jour, -3,79 % sur 5j, +17,35 % sur 126j) a proximite de sa SMA50 (ecart_sma50_pct -0,86 %) en tendance HAUSSE_CONFIRMEE (pente +3,35 %, ecart_sma200_pct +11,26 %) avec un RSI14 neutre a 50,7. Aucune nouvelle negative ne vient invalider la these (PnL -0,7 %, stop 94,50 ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 105.25,
+    "chgPct": 3.59,
+    "cacChgPct": 3.26,
+    "alphaPct": 0.34
+   },
    "h1m": null,
    "solde": null
   },
@@ -52561,7 +53630,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Scor progresse de +1,18 % a 37,86 EUR (+8,05 % sur 20 jours, +18,98 % sur 126 jours, gain latent +9,4 %) en tendance HAUSSE_CONFIRMEE (pente +2,22 %, ecart_sma200_pct +15,05 %) avec un RSI14 sain a 62,8. La finalisation des accords de reassurance vie avec Japan Post Insurance rapportee ce jour par Z",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 39.3,
+    "chgPct": 3.8,
+    "cacChgPct": 3.58,
+    "alphaPct": 0.23
+   },
    "h1m": null,
    "solde": null
   },
@@ -52577,7 +53653,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Sartorius Stedim Biotech se maintient a 230,40 EUR (chg1d 0 %, chg63d +14,29 %, chg126d +36,17 %, gain latent +2,5 %) en tendance HAUSSE_CONFIRMEE (pente +2,84 %, ecart_sma200_pct +21,28 %) avec un RSI14 equilibre a 59,4. Aucune actualite negative ne remet en cause la dynamique de fond.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 237.4,
+    "chgPct": 3.04,
+    "cacChgPct": 3.58,
+    "alphaPct": -0.54
+   },
    "h1m": null,
    "solde": null
   },
@@ -52593,7 +53676,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Sanofi consolide a 96,72 EUR (+0,29 %, pnl_pct -0,3 %) juste sur sa SMA20 (ecart_sma20_pct -0,30 %) apres +15,43 % sur 20 jours et +31,50 % sur 126 jours, en tendance HAUSSE_CONFIRMEE (pente +2,28 %, RSI14 detendu a 45,7). L autorisation au Japon du Dupixent chez les enfants contre l urticaire chron",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.86,
+    "chgPct": 4.28,
+    "cacChgPct": 3.58,
+    "alphaPct": 0.71
+   },
    "h1m": null,
    "solde": null
   },
@@ -52609,7 +53699,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Getlink affiche une grande stabilite a 20,54 EUR (chg1d 0 %, volatilite tres faible a 10,3 %, gain latent +9,6 %) en tendance HAUSSE_CONFIRMEE (pente +1,49 %, ecart_sma200_pct +8,23 %, chg126d +11,03 %) avec un RSI14 a 54,1. Le titre reste proche de son plus haut sur 52 semaines (21,00 EUR).",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 20.94,
+    "chgPct": 1.95,
+    "cacChgPct": 3.58,
+    "alphaPct": -1.63
+   },
    "h1m": null,
    "solde": null
   },
@@ -52625,7 +53722,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Amundi gagne +0,52 % a 96,10 EUR (+4,63 % sur 20 jours, +15,57 % sur 126 jours, gain latent +7,3 %) en tendance HAUSSE_CONFIRMEE (pente +2,10 %, ecart_sma200_pct +9,51 %, RSI14 a 52,5). L article de Social Mag sur les conflits d interets LCL/Amundi epingle par l AMF est a surveiller mais n affecte p",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.2,
+    "chgPct": 4.27,
+    "cacChgPct": 3.58,
+    "alphaPct": 0.69
+   },
    "h1m": null,
    "solde": null
   },
@@ -52641,7 +53745,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Euronext reprend +0,82 % a 171,90 EUR (+3,87 % sur 20 jours, +20,55 % sur 126 jours, gain latent +6,3 %) en prenant appui sur sa SMA50 (ecart_sma50_pct +0,22 %) dans une tendance HAUSSE_CONFIRMEE (pente +2,82 %, ecart_sma200_pct +11,07 %) avec un RSI14 a 45,5.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 180,
+    "chgPct": 4.71,
+    "cacChgPct": 3.58,
+    "alphaPct": 1.14
+   },
    "h1m": null,
    "solde": null
   },
@@ -52657,7 +53768,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Air Liquide se stabilise a 181,74 EUR (+0,17 %, gain latent +3,0 %) apres un repli court terme (-3,11 % sur 20 jours) qui amene son RSI14 en zone de SURVENTE a 20,5 alors que la tendance de fond reste HAUSSE_CONFIRMEE (pente +1,95 %, ecart_sma200_pct +5,87 %, chg126d +6,03 %) avec une faible volatil",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 185.96,
+    "chgPct": 2.32,
+    "cacChgPct": 3.58,
+    "alphaPct": -1.25
+   },
    "h1m": null,
    "solde": null
   },
@@ -52673,7 +53791,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Publicis Groupe se stabilise a 101,55 EUR (+0,20 %, pnl_pct -0,8 %) juste sous ses moyennes mobiles courtes (ecart_sma20_pct -1,91 %, ecart_sma50_pct -0,91 %) avec un RSI14 neutre a 50,5. La tendance de fond reste HAUSSE_CONFIRMEE (pente +3,35 %, ecart_sma200_pct +11,20 %, chg126d +17,29 %) bien au-",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 105.25,
+    "chgPct": 3.64,
+    "cacChgPct": 3.58,
+    "alphaPct": 0.07
+   },
    "h1m": null,
    "solde": null
   },
@@ -52689,7 +53814,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Position en gain de +10,1 % au cours de 38,08 EUR (+1,76 % ce jour, +8,68 % sur 20j, +19,67 % sur 126j), sur son plus haut 52 semaines en tendance HAUSSE_CONFIRMEE (+2,23 % de pente) avec un RSI14 de 64,1 non sature. L'actualite confirme le catalyseur operationnel avec la finalisation d'accords de r",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 39.3,
+    "chgPct": 3.2,
+    "cacChgPct": 2.87,
+    "alphaPct": 0.33
+   },
    "h1m": null,
    "solde": null
   },
@@ -52705,7 +53837,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Le titre s'apprecie de +0,69 % a 232 EUR (+3,2 % de PNL) et reste porte par une tendance HAUSSE_CONFIRMEE (+2,85 % de pente, chg126d +37,12 %, ecart_sma200_pct +22,12 %) avec un RSI14 a 60,9. L'avis positif d'AlphaValue rapporte par Bourse Direct soutient la these vers l'objectif de 257,37 EUR avec ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 237.4,
+    "chgPct": 2.33,
+    "cacChgPct": 2.87,
+    "alphaPct": -0.54
+   },
    "h1m": null,
    "solde": null
   },
@@ -52721,7 +53860,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Au cours de 97,35 EUR (+0,94 % ce jour, +0,4 % de PNL), Sanofi consolide sainement sur sa SMA20 (ecart_sma20_pct +0,32 %, RSI14 a 48,7) apres +16,18 % sur 20j et +32,36 % sur 126j en tendance HAUSSE_CONFIRMEE (+2,28 %). L'actualite du jour mentionne la securisation de six ans de commandes d'Euroapi ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.86,
+    "chgPct": 3.61,
+    "cacChgPct": 2.87,
+    "alphaPct": 0.74
+   },
    "h1m": null,
    "solde": null
   },
@@ -52737,7 +53883,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Getlink affiche un gain de +10,4 % a 20,68 EUR (+0,68 % ce jour, +2,78 % sur 20j, +11,78 % sur 126j) en tendance HAUSSE_CONFIRMEE (+1,5 % de pente, ecart_sma200_pct +8,97 %) avec une volatilite tres faible de 10,5 % et un RSI14 a 57,6. Le titre evolue a -1,52 % de son plus haut 52s et reste bien ori",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 20.94,
+    "chgPct": 1.26,
+    "cacChgPct": 2.87,
+    "alphaPct": -1.61
+   },
    "h1m": null,
    "solde": null
   },
@@ -52753,7 +53906,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Amundi progresse de +1,15 % a 96,7 EUR (+8 % de PNL, chg20d +5,28 %, chg126d +16,3 %) en tendance HAUSSE_CONFIRMEE (+2,11 % de pente, ecart_sma200_pct +10,19 %) avec un RSI14 neutre a 54,3. La cession immobiliere de la Schillerhaus pour 60 millions d'euros annoncee ce jour n'altere pas la these vers",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 100.2,
+    "chgPct": 3.62,
+    "cacChgPct": 2.87,
+    "alphaPct": 0.75
+   },
    "h1m": null,
    "solde": null
   },
@@ -52769,7 +53929,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Euronext rebondit de +1,58 % a 173,2 EUR (+7,2 % de PNL, chg20d +4,65 %, chg126d +21,46 %) en tendance HAUSSE_CONFIRMEE (+2,82 % de pente, ecart_sma200_pct +11,9 %) avec un RSI14 detendu a 47,6. Le cours reste juste sous sa SMA20 (ecart -0,45 %) et conserve un potentiel intact vers l'objectif de 185",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 180,
+    "chgPct": 3.93,
+    "cacChgPct": 2.87,
+    "alphaPct": 1.06
+   },
    "h1m": null,
    "solde": null
   },
@@ -52785,7 +53952,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Air Liquide gagne +0,58 % a 182,5 EUR (+3,4 % de PNL) malgre un repli recent (-2,71 % sur 20j) qui ramene le RSI14 en zone de SURVENTE a 23,7 tandis que le fond reste en HAUSSE_CONFIRMEE (+1,95 % de pente, chg63d +9,07 %, ecart_sma200_pct +6,31 %). Le cours reste nettement au-dessus du stop a 161,5 ",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 185.96,
+    "chgPct": 1.9,
+    "cacChgPct": 2.87,
+    "alphaPct": -0.97
+   },
    "h1m": null,
    "solde": null
   },
@@ -52801,7 +53975,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Publicis se stabilise a 101,5 EUR (+0,15 % ce jour, -0,8 % de PNL) juste sous sa SMA50 (ecart_sma50_pct -0,96 %) apres un repli de -3,88 % sur 5 jours, tout en maintenant une tendance HAUSSE_CONFIRMEE (+3,35 % de pente, chg126d +17,23 %, ecart_sma200_pct +11,15 %) et un RSI14 a 50,4. La these haussi",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-28T08:20:43.957Z",
+    "jours": 10,
+    "prix": 105.25,
+    "chgPct": 3.69,
+    "cacChgPct": 2.87,
+    "alphaPct": 0.82
+   },
    "h1m": null,
    "solde": null
   },
@@ -55361,6 +56542,134 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours a 186,00 EUR (+5,4 % vs PMC 176,44 EUR) avec un rebond sur 5 jours (+2,51 %) au contact de la SMA50 (ecart_sma50_pct +0,22 %) en tendance HAUSSE_CONFIRMEE (pente +1,88 %, ecart_sma200_pct +7,98 %). Malgre un RSI14 a 28,1 en survente, le support de la SMA50 et la tendance de fond tiennent.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-ENX.PA-0",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "ENX.PA",
+   "nom": "Euronext",
+   "action": "CONSERVER",
+   "confiance": 81,
+   "prixSignal": 180,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position en gain de +11,4 % (cours actuel 180,00 EUR au plus haut sur 52 semaines contre un PMC de 161,64 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,71 %, ecart_sma200_pct +15,55 %, chg126d +27,75 %). Le RSI14 reste sain a 53,7 (NEUTRE) et Boursorama confirme ce matin que les signaux haussiers sont",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-AMUN.PA-1",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "AMUN.PA",
+   "nom": "Amundi",
+   "action": "CONSERVER",
+   "confiance": 81,
+   "prixSignal": 100.2,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position a +11,9 % (cours 100,20 EUR sur son plus haut 52 semaines, PMC 89,56 EUR, objectif 102,58 EUR) soutenue par une tendance HAUSSE_CONFIRMEE (pente +2,35 %, chg20d +9,03 %, chg126d +19,50 %, ecart_sma200_pct +13,51 %). Le RSI14 reste modere a 55,7 (NEUTRE) et Boursorama note ce matin que le mo",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-DIM.PA-2",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "DIM.PA",
+   "nom": "Sartorius Stedim Biotech",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "prixSignal": 237.4,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position en plus-value de +5,7 % (cours 237,40 EUR contre PMC 224,70 EUR, objectif 257,37 EUR) avec chg1d +0,59 % et chg126d +33,22 % en tendance HAUSSE_CONFIRMEE (pente +3,17 %, ecart_sma200_pct +23,78 %). Le RSI14 a 54,9 (NEUTRE) laisse de la marge et Boursorama indique ce jour que le mouvement re",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-SAN.PA-3",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "SAN.PA",
+   "nom": "Sanofi",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "prixSignal": 100.86,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position a +4,0 % (cours 100,86 EUR au plus haut 52 semaines, PMC 97,00 EUR, objectif 111,10 EUR) portee par une tendance HAUSSE_CONFIRMEE (pente +2,63 %, chg63d +40,08 %, chg126d +38,07 %, ecart_sma200_pct +27,10 %). Le RSI14 a 55,7 reste neutre malgre une actualite Boursorama mentionnant de l'inde",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-GET.PA-4",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "GET.PA",
+   "nom": "Getlink",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "prixSignal": 20.94,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position a +11,7 % (cours 20,94 EUR, PMC 18,74 EUR, objectif 21,47 EUR) proche du plus haut 52 semaines (21,00 EUR) en tendance HAUSSE_CONFIRMEE (pente +1,52 %, ecart_sma200_pct +9,87 %, chg126d +12,58 %). Le titre conserve une volatilite tres basse (volatilita_ann_pct 11,6 %) et un RSI14 neutre a 4",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-AI.PA-5",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "AI.PA",
+   "nom": "Air Liquide",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 185.96,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position a +5,4 % (cours 185,96 EUR, PMC 176,44 EUR, objectif 202,10 EUR) consolidant sur sa SMA50 (ecart_sma50_pct +0,06 %) en tendance HAUSSE_CONFIRMEE (pente +1,85 %, chg63d +10,11 %) avec un RSI14 en survente a 25,1 et chg5d +2,07 %. La Revue economique de France rapporte hier le bouclage d'un m",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-PUB.PA-6",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "PUB.PA",
+   "nom": "Publicis Groupe",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 105.25,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position a +2,8 % (cours 105,25 EUR, PMC 102,36 EUR, objectif 117,24 EUR) au-dessus de ses moyennes mobiles (ecart_sma20_pct +0,85 %, ecart_sma50_pct +2,34 %, ecart_sma200_pct +14,33 %) en tendance HAUSSE_CONFIRMEE (pente +3,38 %, chg126d +24,23 %). Malgre un titre Boursorama evoquant l'indecision, ",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-280820-SCR.PA-7",
+   "date": "2026-12-28T08:20:43.957Z",
+   "symbole": "SCR.PA",
+   "nom": "Scor",
+   "action": "CONSERVER",
+   "confiance": 76,
+   "prixSignal": 39.3,
+   "cacAuSignal": 8391.31,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Position a +13,6 % (cours 39,30 EUR au plus haut 52 semaines, PMC 34,60 EUR, proche de l'objectif 39,63 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,35 %, chg20d +8,92 %, chg126d +25,88 %). Bien que le RSI14 atteigne 72,7 (SURACHAT) et que Boursorama signale un risque de correction sous les resistanc",
    "h1s": null,
    "h1m": null,
    "solde": null
