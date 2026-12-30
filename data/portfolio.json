@@ -14,7 +14,7 @@
    "nom": "Euronext",
    "shares": 4,
    "pmc": 161.64,
-   "price": 182,
+   "price": 181.8,
    "stop": 149,
    "target": 185.15,
    "dateAchat": "2026-09-14T12:48:39.173Z",
@@ -26,7 +26,7 @@
    "nom": "Air Liquide",
    "shares": 4,
    "pmc": 176.44,
-   "price": 186.78,
+   "price": 186.3,
    "stop": 161.5,
    "target": 202.1,
    "dateAchat": "2026-10-05T07:20:38.130Z",
@@ -38,7 +38,7 @@
    "nom": "Getlink",
    "shares": 35,
    "pmc": 18.74,
-   "price": 20.88,
+   "price": 20.84,
    "stop": 17.5,
    "target": 21.47,
    "dateAchat": "2026-10-08T07:20:41.027Z",
@@ -50,7 +50,7 @@
    "nom": "Amundi",
    "shares": 8,
    "pmc": 89.56,
-   "price": 100.9,
+   "price": 101,
    "stop": 83.5,
    "target": 102.58,
    "dateAchat": "2026-10-29T08:20:41.948Z",
@@ -62,7 +62,7 @@
    "nom": "Publicis Groupe",
    "shares": 6,
    "pmc": 102.36,
-   "price": 105.8,
+   "price": 105.45,
    "stop": 94.5,
    "target": 117.24,
    "dateAchat": "2026-11-06T10:20:39.692Z",
@@ -74,7 +74,7 @@
    "nom": "Sartorius Stedim Biotech",
    "shares": 2,
    "pmc": 224.7,
-   "price": 237.4,
+   "price": 236.8,
    "stop": 204,
    "target": 257.37,
    "dateAchat": "2026-11-16T08:27:11.144Z",
@@ -98,7 +98,7 @@
    "nom": "Sodexo",
    "shares": 19,
    "pmc": 63,
-   "price": 62.75,
+   "price": 62.7,
    "stop": 57.7,
    "target": 72.16,
    "dateAchat": "2026-12-30T10:20:43.659Z",
@@ -1953,6 +1953,11 @@
    "date": "2026-12-30T10:20:43.659Z",
    "equity": 10246.45,
    "cac": 8404.09
+  },
+  {
+   "date": "2026-12-30T12:20:47.679Z",
+   "equity": 10238.88,
+   "cac": 8399.85
   }
  ],
  "signaux": [
@@ -44881,7 +44886,14 @@
     "cacChgPct": 1.26,
     "alphaPct": -5.15
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 186.3,
+    "chgPct": -3.12,
+    "cacChgPct": 2.95,
+    "alphaPct": -6.07
+   },
    "solde": null
   },
   {
@@ -44904,7 +44916,14 @@
     "cacChgPct": 1.26,
     "alphaPct": 1.12
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 39.58,
+    "chgPct": 9.52,
+    "cacChgPct": 2.95,
+    "alphaPct": 6.57
+   },
    "solde": null
   },
   {
@@ -44927,7 +44946,14 @@
     "cacChgPct": 1.26,
     "alphaPct": -0.09
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 20.84,
+    "chgPct": 2.26,
+    "cacChgPct": 2.95,
+    "alphaPct": -0.69
+   },
    "solde": null
   },
   {
@@ -44950,7 +44976,14 @@
     "cacChgPct": 1.26,
     "alphaPct": 0.91
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 236.8,
+    "chgPct": 7.25,
+    "cacChgPct": 2.95,
+    "alphaPct": 4.3
+   },
    "solde": null
   },
   {
@@ -44973,7 +45006,14 @@
     "cacChgPct": 1.26,
     "alphaPct": 0.23
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 101,
+    "chgPct": 7.56,
+    "cacChgPct": 2.95,
+    "alphaPct": 4.61
+   },
    "solde": null
   },
   {
@@ -44996,7 +45036,14 @@
     "cacChgPct": 1.26,
     "alphaPct": -0.57
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 181.8,
+    "chgPct": 5.33,
+    "cacChgPct": 2.95,
+    "alphaPct": 2.38
+   },
    "solde": null
   },
   {
@@ -45019,7 +45066,14 @@
     "cacChgPct": 1.26,
     "alphaPct": 3.41
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 105.45,
+    "chgPct": 3.69,
+    "cacChgPct": 2.95,
+    "alphaPct": 0.74
+   },
    "solde": null
   },
   {
@@ -45042,7 +45096,14 @@
     "cacChgPct": 1.26,
     "alphaPct": -4.93
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 80.51,
+    "chgPct": 1.54,
+    "cacChgPct": 2.95,
+    "alphaPct": -1.41
+   },
    "solde": null
   },
   {
@@ -45065,7 +45126,14 @@
     "cacChgPct": 1.06,
     "alphaPct": -4.92
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 186.3,
+    "chgPct": -3.09,
+    "cacChgPct": 2.74,
+    "alphaPct": -5.83
+   },
    "solde": null
   },
   {
@@ -45088,7 +45156,14 @@
     "cacChgPct": 1.06,
     "alphaPct": 1.26
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 39.58,
+    "chgPct": 9.46,
+    "cacChgPct": 2.74,
+    "alphaPct": 6.71
+   },
    "solde": null
   },
   {
@@ -45111,7 +45186,14 @@
     "cacChgPct": 1.06,
     "alphaPct": -0.08
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 20.84,
+    "chgPct": 2.06,
+    "cacChgPct": 2.74,
+    "alphaPct": -0.69
+   },
    "solde": null
   },
   {
@@ -45134,7 +45216,14 @@
     "cacChgPct": 1.06,
     "alphaPct": 0.56
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 236.8,
+    "chgPct": 6.67,
+    "cacChgPct": 2.74,
+    "alphaPct": 3.92
+   },
    "solde": null
   },
   {
@@ -45157,7 +45246,14 @@
     "cacChgPct": 1.06,
     "alphaPct": 0.11
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 101,
+    "chgPct": 7.22,
+    "cacChgPct": 2.74,
+    "alphaPct": 4.48
+   },
    "solde": null
   },
   {
@@ -45180,7 +45276,14 @@
     "cacChgPct": 1.06,
     "alphaPct": -0.54
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 181.8,
+    "chgPct": 5.15,
+    "cacChgPct": 2.74,
+    "alphaPct": 2.4
+   },
    "solde": null
   },
   {
@@ -45203,7 +45306,14 @@
     "cacChgPct": 1.06,
     "alphaPct": 3.87
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 105.45,
+    "chgPct": 3.94,
+    "cacChgPct": 2.74,
+    "alphaPct": 1.2
+   },
    "solde": null
   },
   {
@@ -45226,7 +45336,14 @@
     "cacChgPct": 1.06,
     "alphaPct": -4.36
    },
-   "h1m": null,
+   "h1m": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 30,
+    "prix": 80.51,
+    "chgPct": 1.92,
+    "cacChgPct": 2.74,
+    "alphaPct": -0.82
+   },
    "solde": null
   },
   {
@@ -56327,7 +56444,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 39,20 EUR (+0,93 % jour, +10,36 % sur 20j) au plus haut à 52 semaines (dist 0 %) en tendance HAUSSE_CONFIRMEE (+2,31 % de pente, écart SMA200 +18,64 %), PnL +13,3 % sous l'objectif de 39,63 EUR. Malgré un RSI14 en SURACHAT à 79,5, la dynamique reste porteuse sans élément d'invalidation.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 39.58,
+    "chgPct": 0.97,
+    "cacChgPct": 0.56,
+    "alphaPct": 0.41
+   },
    "h1m": null,
    "solde": null
   },
@@ -56343,7 +56467,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 99,90 EUR (+1,11 % jour, +9,12 % sur 20j) à -0,2 % du plus haut 52s en tendance HAUSSE_CONFIRMEE (+2,23 % de pente, écart SMA200 +13,50 %) avec un RSI14 sain à 54,6 et un PnL de +11,5 % (objectif 102,58 EUR). La thèse demeure pleinement valide.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 101,
+    "chgPct": 1.1,
+    "cacChgPct": 0.56,
+    "alphaPct": 0.54
+   },
    "h1m": null,
    "solde": null
   },
@@ -56359,7 +56490,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 99,90 EUR (+0,60 % jour, +6,75 % sur 20j) en tendance HAUSSE_CONFIRMEE (+2,59 % de pente, écart SMA200 +26,29 %) avec un RSI14 modéré à 45,9 et un PnL de +3,0 % (objectif 111,10 EUR). Actualité favorable avec l'accord de six ans auprès d'Euroapi pour la fourniture de 18 principes actifs.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 100.82,
+    "chgPct": 0.92,
+    "cacChgPct": 0.56,
+    "alphaPct": 0.36
+   },
    "h1m": null,
    "solde": null
   },
@@ -56375,7 +56513,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 179,00 EUR (+0,34 % jour, +6,87 % sur 20j) au plus haut 52s (dist 0 %) en tendance HAUSSE_CONFIRMEE (+2,76 % de pente, écart SMA200 +15,21 %), RSI14 à 59,7 et PnL de +10,7 % sous l'objectif de 185,15 EUR. Aucun signal d'essoufflement.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 181.8,
+    "chgPct": 1.56,
+    "cacChgPct": 0.56,
+    "alphaPct": 1
+   },
    "h1m": null,
    "solde": null
   },
@@ -56391,7 +56536,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 236,20 EUR (+1,29 % jour, +5,92 % sur 20j) à -0,76 % du plus haut 52s en tendance HAUSSE_CONFIRMEE (+3,01 % de pente, écart SMA200 +23,64 %), RSI14 à 54,0 et PnL de +5,1 % (objectif 257,37 EUR). La tendance haussière de fond tient.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 236.8,
+    "chgPct": 0.25,
+    "cacChgPct": 0.56,
+    "alphaPct": -0.31
+   },
    "h1m": null,
    "solde": null
   },
@@ -56407,7 +56559,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 20,84 EUR (+1,07 % jour, +2,86 % sur 20j) en tendance HAUSSE_CONFIRMEE (+1,50 % de pente, écart SMA200 +9,55 %) avec une faible volatilité de 11,2 %, RSI14 à 52,2 et PnL de +11,2 % (objectif 21,47 EUR). Profil défensif toujours porteur.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 20.84,
+    "chgPct": 0,
+    "cacChgPct": 0.56,
+    "alphaPct": -0.56
+   },
    "h1m": null,
    "solde": null
   },
@@ -56423,7 +56582,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 105,05 EUR (+0,82 % jour, +3,45 % sur 20j) juste au-dessus de sa SMA20 (écart +0,94 %) en tendance HAUSSE_CONFIRMEE (+3,39 % de pente, écart SMA200 +14,49 %), RSI14 à 54,1 et PnL de +2,6 % (objectif 117,24 EUR). Consolidation saine.",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 105.45,
+    "chgPct": 0.38,
+    "cacChgPct": 0.56,
+    "alphaPct": -0.18
+   },
    "h1m": null,
    "solde": null
   },
@@ -56439,7 +56605,14 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Cours à 185,52 EUR (+0,79 % jour, -1,56 % sur 20j) exactement au contact de sa SMA50 (écart +0,10 %, écart SMA200 +7,79 %) en tendance HAUSSE_CONFIRMEE (+1,90 % de pente) avec un RSI14 en SURVENTE à 25,7 et un PnL de +5,1 %. Le titre résiste malgré l'abandon par Vivisol de son accord avec Air Liquid",
-   "h1s": null,
+   "h1s": {
+    "date": "2026-12-30T12:20:47.679Z",
+    "jours": 7,
+    "prix": 186.3,
+    "chgPct": 0.42,
+    "cacChgPct": 0.56,
+    "alphaPct": -0.14
+   },
    "h1m": null,
    "solde": null
   },
@@ -58231,6 +58404,134 @@
    "execute": false,
    "motifRejet": "avis_de_conservation",
    "justification": "Air Liquide (+5,9 % sur PMC) se stabilise à 186,78 EUR (+0,42 % ce jour, +1,48 % sur 5j) exactement au contact de sa SMA50 (ecart_sma50_pct +0,20 %) en tendance HAUSSE_CONFIRMEE (pente +1,80 %, ecart_sma200_pct +8,14 %) avec un RSI14 bas à 32,8.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-ENX.PA-0",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "ENX.PA",
+   "nom": "Euronext",
+   "action": "CONSERVER",
+   "confiance": 82,
+   "prixSignal": 181.8,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 181,80 EUR (+0,11 % ce jour, sur son plus haut 52s) pour un gain latent de +12,5 % sur le PMC de 161,64 EUR, en tendance HAUSSE_CONFIRMEE (pente +2,66 %, chg126d +23,09 %, ecart_sma200_pct +16,39 %). Le RSI14 a 55 ne montre aucun exces avant l objectif a 185,15 EUR.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-AMUN.PA-1",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "AMUN.PA",
+   "nom": "Amundi",
+   "action": "CONSERVER",
+   "confiance": 82,
+   "prixSignal": 101,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Le titre s etablit a 101,00 EUR (+0,10 %, sur son plus haut 52s) avec un gain de +12,8 % sur le PMC de 89,56 EUR, en tendance HAUSSE_CONFIRMEE (pente +2,45 %, chg20d +5,93 %, ecart_sma200_pct +14,07 %). Le RSI14 a 56,4 reste sain et laisse le titre en direction de son objectif a 102,58 EUR.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-DIM.PA-2",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "DIM.PA",
+   "nom": "Sartorius Stedim Biotech",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "prixSignal": 236.8,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 236,80 EUR (+0,08 % ce jour, +5,4 % sur le PMC de 224,70 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,22 %, chg126d +31,41 %, ecart_sma200_pct +23,07 %). Avec un RSI14 equilibre a 50,0 et aucun catalyseur negatif, la these vers 257,37 EUR reste intacte.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-SAN.PA-3",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "SAN.PA",
+   "nom": "Sanofi",
+   "action": "CONSERVER",
+   "confiance": 80,
+   "prixSignal": 100.82,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Sanofi inscrit un plus haut 52s a 100,82 EUR (+0,32 % ce jour, +3,9 % sur le PMC de 97,00 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,68 %, chg63d +38,79 %, ecart_sma200_pct +26,67 %). Le RSI14 a 59,5 reste maitrise sous la zone de surachat, maintenant la trajectoire vers l objectif de 111,10 EUR.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-GET.PA-4",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "GET.PA",
+   "nom": "Getlink",
+   "action": "CONSERVER",
+   "confiance": 79,
+   "prixSignal": 20.84,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Cours a 20,84 EUR (-0,29 % ce jour, +11,2 % sur le PMC de 18,74 EUR) en tendance HAUSSE_CONFIRMEE (pente +1,54 %, ecart_sma200_pct +9,17 %) avec une volatilite toujours tres faible a 11,7 %. Le RSI14 a 48,9 soutient la poursuite vers l objectif de 21,47 EUR.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-PUB.PA-5",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "PUB.PA",
+   "nom": "Publicis Groupe",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 105.45,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Publicis cote 105,45 EUR (+0,09 %, +3,0 % sur le PMC de 102,36 EUR) en tendance HAUSSE_CONFIRMEE (pente +3,41 %, chg126d +22,11 %, ecart_sma200_pct +14,13 %). Le titre consolide juste au-dessus de sa SMA20 (ecart_sma20_pct +0,66 %) avec un RSI14 detendu a 37,7.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-SW.PA-6",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "SW.PA",
+   "nom": "Sodexo",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "prixSignal": 62.7,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Ouverte ce matin a 63,00 EUR, la ligne cote 62,70 EUR (+0,24 % sur la seance, -0,5 % sur PMC) en tendance HAUSSE_CONFIRMEE (pente +3,51 %, chg63d +17,31 %, volatilite 14,3 %). Le repli modere sous la SMA20 (ecart_sma20_pct -1,15 %) avec un RSI14 a 33,6 valide le maintien de la these vers 72,16 EUR.",
+   "h1s": null,
+   "h1m": null,
+   "solde": null
+  },
+  {
+   "id": "2026-12-301220-AI.PA-7",
+   "date": "2026-12-30T12:20:47.679Z",
+   "symbole": "AI.PA",
+   "nom": "Air Liquide",
+   "action": "CONSERVER",
+   "confiance": 77,
+   "prixSignal": 186.3,
+   "cacAuSignal": 8399.85,
+   "execute": false,
+   "motifRejet": "avis_de_conservation",
+   "justification": "Air Liquide cote 186,30 EUR (+0,16 % ce jour, +5,6 % sur le PMC de 176,44 EUR) en tendance HAUSSE_CONFIRMEE (pente +1,80 %, chg63d +11,93 %, ecart_sma200_pct +7,86 %). Apres un repli de 2,99 % sur 20 jours qui ramene le cours sur sa SMA50 (ecart_sma50_pct -0,05 %) et le RSI14 a 30,9, la these reste ",
    "h1s": null,
    "h1m": null,
    "solde": null
