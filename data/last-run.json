@@ -1,17 +1,28 @@
 {
- "date": "2026-12-30T08:20:44.519Z",
- "dureeS": 33,
+ "date": "2026-12-30T10:20:43.659Z",
+ "dureeS": 40,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
  "regime": "NORMAL",
  "regimeApplique": "NORMAL",
- "resume_marche": "Le CAC 40 ouvre en legere hausse de +0,26 % a 8418,12 points dans un contexte de fin d'annee calme en Europe, apres une baisse a Wall Street liee a la prudence sur l'IA et dans l'attente des minutes de la Fed. La largeur de marche demeure PARTAGEE avec 59,8 % des 122 valeurs au-dessus de leur SMA200, sans signe de tension systemique. Le portefeuille etant deja au plafond de 8 lignes pour 53,9 % investi, aucune nouvelle entree n'est requise.",
+ "resume_marche": "Le CAC 40 progresse légèrement de 0,10 % à 8 404,09 points dans une séance de fin d'année calme, évoluant à un plus haut de trois mois dans l'attente des minutes de la Fed. La largeur de marché reste équilibrée (état PARTAGEE) avec 59,8 % des 122 valeurs au-dessus de leur SMA200. Quelques valeurs font l'objet de mouvements marqués, à l'image de Kering (-4,21 % après des propos polémiques de son dirigeant relayés dans la presse) tandis que les valeurs en tendance haussière confirmée conservent une bonne tenue.",
  "signaux": [
+  {
+   "symbole": "SW.PA",
+   "action": "ACHAT",
+   "confiance": 78,
+   "justification": "Sodexo évolue en tendance HAUSSE_CONFIRMEE (pente +3,51 %, chg126d +19,64 %, chg63d +17,40 %) avec une volatilité contenue (14,3 %). Le titre offre un point d'entrée sur repli technique juste sous sa SMA20 (ecart_sma20_pct -1,08 %) et au-dessus de sa SMA50 (ecart_sma50_pct +2,22 %, ecart_sma200_pct +16,82 %), avec un RSI14 détendu à 34,2 qui repart à la hausse (+0,32 % ce jour, +1,05 % sur 5 jours",
+   "prix_entree": 62.75,
+   "stop_perte": 57.7,
+   "prise_profit": null,
+   "taille_pct": 12,
+   "invalidation": "Cassure en clôture sous 57,70 EUR, invalidant la zone de support sous la SMA50 (61,39 EUR) et la dynamique haussière de moyen terme."
+  },
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Euronext cote 181,10 EUR (+0,28 % sur 1j, +24,9 % sur 126j) sur son plus haut 52 semaines (dist_plus_haut_52s_pct 0 %) en tendance HAUSSE_CONFIRMEE (pente +2,68 %, ecart_sma200_pct +16,1 %). Avec un RSI14 sain a 54,5 et un gain latent de +12 % encore sous l'objectif de 185,15 EUR, la these haussiere reste pleinement valide.",
+   "justification": "Euronext (+12,6 % sur PMC) inscrit un plus haut annuel à 182,00 EUR (+0,22 % ce jour, +3,53 % sur 20j) en tendance HAUSSE_CONFIRMEE (pente +2,66 %, chg126d +23,22 %) avec un RSI14 sain à 55,3, toujours sous l'objectif fixé à 185,15 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -22,7 +33,7 @@
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Amundi progresse de +0,5 % a 100,80 EUR (+7,35 % sur 20j, +17,14 % sur 126j) sur son plus haut 52 semaines, confirme par l'actualite d'Ideal Investisseur mentionnant un sommet a 101,10 EUR en seance. En tendance HAUSSE_CONFIRMEE (pente +2,4 %, ecart_sma200_pct +14,02 %) avec un RSI14 non sature a 55,3 et +12,6 % de gain, la position reste porteuse.",
+   "justification": "Amundi (+12,7 % sur PMC) se maintient à son plus haut annuel de 100,90 EUR (+2,13 % sur 5j, +5,82 % sur 20j) en tendance HAUSSE_CONFIRMEE (pente +2,45 %, chg126d +15,58 %) avec un RSI14 modéré à 56,1, validant la poursuite vers l'objectif de 102,58 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -33,7 +44,7 @@
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Sartorius Stedim Biotech (237,60 EUR, +0,34 % sur 1j, +30,48 % sur 126j) evolue a 0,17 % de son plus haut 52 semaines en tendance HAUSSE_CONFIRMEE (pente +3,19 %, ecart_sma200_pct +23,68 %). Le RSI14 neutre a 49,4 laisse de la marge de progression vers l'objectif de 257,37 EUR (+5,7 % de pnl).",
+   "justification": "Sartorius Stedim Biotech (+5,7 % sur PMC) progresse de 0,34 % à 237,40 EUR, tout près de son plus haut 52 semaines (238,00 EUR), en tendance HAUSSE_CONFIRMEE (pente +3,22 %, chg126d +31,74 %) avec un RSI14 équilibré à 50,9.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -44,7 +55,7 @@
    "symbole": "SAN.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Sanofi atteint 101,26 EUR (+0,58 % sur 1j, +34,56 % sur 126j), inscrivant un plus haut 52 semaines au-dessus de la resistance des 100,80 EUR citee dans les actualites et soutenu par l'annonce du suivi du diabete avec Steto. La tendance reste HAUSSE_CONFIRMEE (pente +2,66 %, ecart_sma200_pct +27,41 %) avec un RSI14 a 60,4.",
+   "justification": "Sanofi (+3,9 % sur PMC) teste sa résistance à 100,82 EUR (+0,32 % ce jour, au plus haut 52s) en tendance HAUSSE_CONFIRMEE (pente +2,68 %, chg126d +32,99 %, RSI14 à 59,5), soutenu par les actualités du jour sur son suivi du diabète avec Stēto.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -55,7 +66,7 @@
    "symbole": "GET.PA",
    "action": "CONSERVER",
    "confiance": 79,
-   "justification": "Getlink consolide a 20,88 EUR (-0,76 % sur 1j, +14,47 % sur 126j) en tendance HAUSSE_CONFIRMEE (pente +1,53 %, ecart_sma200_pct +9,47 %) avec une volatilite toujours tres faible (11,9 %). Le RSI14 a 50,5 et la proximité de la SMA20 (+0,56 %) confirment la solidite de la ligne (+11,4 % de pnl).",
+   "justification": "Getlink (+11,4 % sur PMC) consolide à 20,88 EUR (+1,26 % sur 5j) en tendance HAUSSE_CONFIRMEE (pente +1,54 %, ecart_sma200_pct +9,38 %, chg126d +12,80 %) avec un RSI14 neutre à 50,0 et une faible volatilité (11,7 %).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -66,7 +77,7 @@
    "symbole": "PUB.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Publicis Groupe avance de +0,66 % a 106,25 EUR (+4,83 % sur 20j, +23,98 % sur 126j) en tendance HAUSSE_CONFIRMEE (pente +3,39 %, ecart_sma200_pct +15,2 %). Son RSI14 detendu a 47,2 et un ecart modere a la SMA20 (+1,55 %) maintiennent intact le potentiel vers 117,24 EUR.",
+   "justification": "Publicis (+3,4 % sur PMC) rebondit de 0,43 % à 105,80 EUR juste au-dessus de sa SMA20 (ecart_sma20_pct +0,98 %) en tendance HAUSSE_CONFIRMEE (pente +3,41 %, chg126d +22,51 %) avec un RSI14 détendu à 39,2 offrant un bon potentiel vers 117,24 EUR.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -77,18 +88,7 @@
    "symbole": "AI.PA",
    "action": "CONSERVER",
    "confiance": 77,
-   "justification": "Air Liquide s'apprecie de +0,26 % a 187,02 EUR (+2,61 % sur 5j apres -2,74 % sur 20j), prenant appui sur sa SMA50 (ecart_sma50_pct +0,48 %) en tendance HAUSSE_CONFIRMEE (pente +1,83 %, ecart_sma200_pct +8,38 %). Le RSI14 bas a 31 signale une respiration technique achevee sans remise en cause de la these (+6 % de pnl).",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": null
-  },
-  {
-   "symbole": "SCR.PA",
-   "action": "CONSERVER",
-   "confiance": 74,
-   "justification": "Scor atteint 39,70 EUR (+0,56 % sur 1j, +26,84 % sur 126j), juste au-dessus de l'objectif initial de 39,63 EUR (+14,7 % de pnl), mais Ideal Investisseur souligne son maintien au-dessus de l'ancienne resistance des 39,48 EUR. La tendance reste HAUSSE_CONFIRMEE (pente +2,37 %, ecart_sma200_pct +19,69 %) malgré un RSI14 en SURACHAT a 71,2, justifiant de laisser courir le mouvement tant qu'aucun retou",
+   "justification": "Air Liquide (+5,9 % sur PMC) se stabilise à 186,78 EUR (+0,42 % ce jour, +1,48 % sur 5j) exactement au contact de sa SMA50 (ecart_sma50_pct +0,20 %) en tendance HAUSSE_CONFIRMEE (pente +1,80 %, ecart_sma200_pct +8,14 %) avec un RSI14 bas à 32,8.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
@@ -99,36 +99,30 @@
  "signaux_ecartes": [],
  "appliques": [
   {
-   "symbole": "SCR.PA",
-   "nom": "Scor",
-   "action": "VENTE",
-   "shares": 20,
-   "prix": 39.7,
-   "montant": 793.21,
-   "pnlPct": 14.74,
-   "pnlEur": 101.21,
-   "motif": "objectif atteint"
+   "symbole": "SW.PA",
+   "nom": "Sodexo",
+   "action": "ACHAT",
+   "shares": 19,
+   "prix": 62.75,
+   "montant": 1197.02,
+   "motif": "Sodexo évolue en tendance HAUSSE_CONFIRMEE (pente +3,51 %, chg126d +19,64 %, chg63d +17,40 %) avec une volatilité contenue (14,3 %). Le titre offre un point d'entrée sur repli technique juste sous sa SMA20 (ecart_sma20_pct -1,08 %) et au-dessus de sa SMA50 (ecart_sma50_pct +2,22 %, ecart_sma200_pct +16,82 %), avec un RSI14 détendu à 34,2 qui repart à la hausse (+0,32 % ce jour, +1,05 % sur 5 jours",
+   "confiance": 78
   }
  ],
  "rejetes": [],
- "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=bourse%20Paris%20actions%20France%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Publicis%20Groupe%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Ubisoft%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Vusion%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
- ],
+ "fluxEnEchec": [],
  "meriques": {
   "ageJours": 107,
-  "nbPassages": 266,
-  "equity": 10253.52,
-  "perfPct": 2.54,
-  "cacPerfPct": 3.7,
-  "alphaPct": -1.16,
+  "nbPassages": 267,
+  "equity": 10246.45,
+  "perfPct": 2.46,
+  "cacPerfPct": 3.53,
+  "alphaPct": -1.06,
   "maxDrawdownPct": -4.2,
-  "sharpe": 1.27,
-  "expositionPct": 46.1,
+  "sharpe": 1.24,
+  "expositionPct": 57.8,
   "trades": {
-   "nbAchats": 20,
+   "nbAchats": 21,
    "nbSolde": 13,
    "tauxReussitePct": 30.8,
    "gainMoyenPct": 15.25,
@@ -138,15 +132,15 @@
    "montantPerdu": 550.83
   },
   "couts": {
-   "fraisCumules": 22.6,
-   "ttfCumule": 40.58,
-   "totalEur": 63.18,
-   "montantAchete": 13573.52,
-   "coutEnPctDuCapital": 0.63
+   "fraisCumules": 23.79,
+   "ttfCumule": 44.16,
+   "totalEur": 67.95,
+   "montantAchete": 14770.54,
+   "coutEnPctDuCapital": 0.68
   },
   "signaux": {
    "achats": {
-    "nb": 20,
+    "nb": 21,
     "nbEvalues": 19,
     "tauxReussitePct": 68.4,
     "alphaMoyen1mPct": 0.45,
@@ -189,8 +183,8 @@
   }
  },
  "stats": {
-  "equity": 10253.52,
-  "cash": 5523.58,
-  "nbPositions": 7
+  "equity": 10246.45,
+  "cash": 4326.56,
+  "nbPositions": 8
  }
 }
