@@ -1,110 +1,110 @@
 {
- "date": "2026-12-31T14:20:46.043Z",
- "dureeS": 32,
+ "date": "2026-12-31T16:20:37.700Z",
+ "dureeS": 39,
  "dryRun": false,
  "modele": "gemini-4-hydrogen",
- "regime": "NORMAL",
- "regimeApplique": "NORMAL",
- "resume_marche": "Pour cette derniere seance ecourtee de l'annee 2026, le CAC 40 recule legerement de 0,32 % a 8377,92 points dans un contexte de faible animation et de hausse du petrole liee au risque iranien. La largeur de marche demeure saine et partagee (etat PARTAGEE) avec 59,8 % des 122 valeurs au-dessus de leur SMA200. Le portefeuille affiche une valorisation de 10218,60 EUR pour 4326,56 EUR de liquidites (57,7 % investis) et atteint le plafond de 8 positions ouvertes, toutes en tendance HAUSSE_CONFIRMEE : aucun arbitrage ni nouvel achat ne se justifie.",
+ "regime": "PRUDENT",
+ "regimeApplique": "PRUDENT",
+ "resume_marche": "Le CAC 40 cede 0,32 % a 8377,92 points pour la derniere seance de 2026, dans un marche ou la largeur reste PARTAGEE avec 59,8 % des 122 valeurs au-dessus de leur SMA200. Les actualites signalent une ouverture en baisse de Wall Street sur fond de craintes geopolitiques, des tensions liees aux menaces de Donald Trump contre l'Iran et l'instauration de 15 % de droits de douane americains sur le cuivre des le 1er janvier, justifiant un regime PRUDENT. Le portefeuille etant deja au plafond de 8 positions sur 8 et toutes en tendance HAUSSE_CONFIRMEE, aucun achat ni arbitrage ne s'impose.",
  "signaux": [
   {
    "symbole": "ENX.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Le titre cote 181,20 EUR (+0,06 % sur 1j, +2,03 % sur 20j, +21,69 % sur 126j) avec un gain latent de +12,1 %, proche de l'objectif a 185,15 EUR. La tendance reste HAUSSE_CONFIRMEE (pente +2,61 %, ecart SMA200 +15,85 %) et le RSI14 a 59,8 laisse encore de la marge avant le surachat.",
+   "justification": "Euronext cote 181,20 EUR (+12,1 % sur le PMC de 161,64 EUR) a seulement -0,22 % de son plus haut a 52 semaines (181,60 EUR). La tendance reste HAUSSE_CONFIRMEE (pente +2,61 %, chg126d +21,69 %, ecart_sma200_pct +15,85 %) avec un RSI14 sain a 59,8.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure cloturee sous le stop a 149,00 EUR ou retournement sous la SMA50 (173,44 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "AMUN.PA",
    "action": "CONSERVER",
    "confiance": 82,
-   "justification": "Cours a 100,20 EUR (-0,20 % sur 1j, +4,00 % sur 20j, +12,02 % sur 126j) pour une plus-value latente de +11,9 % a proximite de l'objectif de 102,58 EUR. La structure reste solide en HAUSSE_CONFIRMEE (pente +2,50 %, ecart SMA200 +13,00 %) avec un RSI14 equilibre a 50,3.",
+   "justification": "Amundi evolue a 100,20 EUR (+11,9 % sur le PMC de 89,56 EUR) en tendance HAUSSE_CONFIRMEE (pente +2,50 %, ecart_sma200_pct +13 %, chg126d +12,02 %) avec un RSI14 neutre a 50,3. La these reste soutenue par Le Figaro Bourse ce jour indiquant que le titre au sommet historique en a encore sous le pied.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Rupture du support de la SMA50 a 95,14 EUR ou du stop a 83,50 EUR."
-  },
-  {
-   "symbole": "GET.PA",
-   "action": "CONSERVER",
-   "confiance": 79,
-   "justification": "Getlink reste stable a 20,82 EUR (0,00 % sur 1j, +0,10 % sur 20j, +11,16 % sur 126j) avec un gain de +11,1 % et une volatilite annualisee tres faible a 10,8 %. La tendance HAUSSE_CONFIRMEE (pente +1,54 %, ecart SMA200 +8,98 %) et le RSI14 a 57,7 valident le maintien vers l'objectif de 21,47 EUR.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Enfoncement du stop a 17,50 EUR ou passage durable sous la SMA200 (19,10 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "DIM.PA",
    "action": "CONSERVER",
    "confiance": 80,
-   "justification": "Sartorius Stedim Biotech cote 237,20 EUR (-0,08 % sur 1j, +3,58 % sur 20j, +32,22 % sur 126j, pnl +5,6 %), soutenu par un avis positif d'AlphaValue cite par Bourse Direct ce jour. La tendance HAUSSE_CONFIRMEE (pente +3,25 %, ecart SMA200 +23,07 %) et un RSI14 sain a 61,8 confirment la poursuite vers l'objectif de 257,37 EUR.",
+   "justification": "Sartorius Stedim Biotech se maintient a 237,20 EUR (-0,08 %, +5,6 % sur le PMC de 224,70 EUR), tout pres de son plus haut 52 semaines (238 EUR, ecart -0,34 %). La dynamique demeure HAUSSE_CONFIRMEE (pente +3,25 %, chg63d +15,03 %, chg126d +32,22 %, ecart_sma200_pct +23,07 %) avec un RSI14 non sature a 61,8.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure sous le stop a 204,00 EUR ou sous la SMA50 (226,55 EUR)."
+   "invalidation": null
   },
   {
-   "symbole": "AI.PA",
+   "symbole": "GET.PA",
    "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Air Liquide consolide moderement a 185,84 EUR (-0,32 % sur 1j, -3,87 % sur 20j, pnl +5,3 %) juste au contact de ses moyennes mobiles courtes (ecart SMA20 -0,59 %, SMA50 -0,43 %). La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,80 %, ecart SMA200 +7,49 %) avec un RSI14 detendu a 46,7.",
+   "confiance": 79,
+   "justification": "Getlink reste stable a 20,82 EUR (chg1d 0 %, +11,1 % sur le PMC de 18,74 EUR) avec une volatilite tres faible (10,8 %) a -1,05 % de son plus haut annuel. La tendance HAUSSE_CONFIRMEE est intacte (pente +1,54 %, ecart_sma200_pct +8,98 %, chg126d +11,16 %, RSI14 a 57,7).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Rupture du stop a 161,50 EUR ou cassure nette sous la SMA200 a 172,89 EUR."
-  },
-  {
-   "symbole": "PUB.PA",
-   "action": "CONSERVER",
-   "confiance": 78,
-   "justification": "Publicis Groupe evolue a 105,45 EUR (-0,19 % sur 1j, +1,10 % sur 20j, +19,64 % sur 126j, pnl +3,0 %) au-dessus de toutes ses moyennes mobiles (ecart SMA20 +0,59 %, SMA50 +2,26 %, SMA200 +13,91 %). Avec une tendance HAUSSE_CONFIRMEE (pente +3,43 %) et un RSI14 neutre a 50,2, la these vers 117,24 EUR reste intacte.",
-   "prix_entree": null,
-   "stop_perte": null,
-   "prise_profit": null,
-   "taille_pct": null,
-   "invalidation": "Cassure sous le stop a 94,50 EUR ou perte de la SMA50 (103,12 EUR)."
+   "invalidation": null
   },
   {
    "symbole": "SAN.PA",
    "action": "CONSERVER",
    "confiance": 78,
-   "justification": "Sanofi progresse a 100,78 EUR (+0,22 % sur 1j, +35,26 % sur 126j, pnl +3,9 %) a seulement -0,02 % de son plus haut sur 52 semaines (100,80 EUR). La tendance est HAUSSE_CONFIRMEE (pente +2,68 %, ecart SMA200 +26,44 %) avec une volatilite contenue a 14,8 % et un RSI14 non sature a 59,1.",
+   "justification": "Sanofi progresse a 100,78 EUR (+0,22 %, +3,9 % sur le PMC de 97 EUR) en pleine tendance HAUSSE_CONFIRMEE (pente +2,68 %, chg63d +37,87 %, chg126d +35,26 %, ecart_sma200_pct +26,44 %) avec un RSI14 a 59,1. L'actualite Ideal Investisseur du jour confirme sa surperformance defensive quand le CAC 40 recule.",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cloture sous le stop a 86,50 EUR ou rupture de la SMA50 a 90,76 EUR."
+   "invalidation": null
+  },
+  {
+   "symbole": "AI.PA",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "justification": "Air Liquide consolide a 185,84 EUR (-0,32 %, +5,3 % sur le PMC de 176,44 EUR) au contact de ses moyennes mobiles courtes (ecart_sma20_pct -0,59 %, ecart_sma50_pct -0,43 %), comme le releve Ideal Investisseur apres un repli en decembre. La tendance de fond reste HAUSSE_CONFIRMEE (pente +1,80 %, ecart_sma200_pct +7,49 %, RSI14 a 46,7, volatilite 15,1 %).",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
+  },
+  {
+   "symbole": "PUB.PA",
+   "action": "CONSERVER",
+   "confiance": 78,
+   "justification": "Publicis Groupe cote 105,45 EUR (-0,19 %, +3 % sur le PMC de 102,36 EUR) juste au-dessus de sa SMA20 (ecart_sma20_pct +0,59 %) et de sa SMA50 (+2,26 %), avec un RSI14 neutre a 50,2. La tendance reste HAUSSE_CONFIRMEE (pente +3,43 %, chg126d +19,64 %, ecart_sma200_pct +13,91 %).",
+   "prix_entree": null,
+   "stop_perte": null,
+   "prise_profit": null,
+   "taille_pct": null,
+   "invalidation": null
   },
   {
    "symbole": "SW.PA",
    "action": "CONSERVER",
    "confiance": 75,
-   "justification": "Entree la veille a 63,00 EUR, la ligne Sodexo cote 62,20 EUR (-0,32 % sur 1j, -1,3 % latent), soit en repli technique sous la SMA20 (ecart -1,92 %) mais au-dessus de la SMA50 (+1,15 %) et de la SMA200 (+15,58 %). La tendance reste HAUSSE_CONFIRMEE (pente +3,56 %, chg126d +16,48 %) avec une faible volatilite (14,3 %) et un RSI14 a 32,4 proche d'une zone de rebond.",
+   "justification": "Entree le 30/12, Sodexo cote 62,20 EUR (-0,32 %, -1,3 % sur le PMC de 63 EUR), loin de son stop a 57,70 EUR et toujours au-dessus de sa SMA50 (+1,15 %) et de sa SMA200 (+15,58 %). Le repli sous la SMA20 (-1,92 %, RSI14 a 32,4) n'invalide pas la tendance HAUSSE_CONFIRMEE (pente +3,56 %, volatilite 14,3 %).",
    "prix_entree": null,
    "stop_perte": null,
    "prise_profit": null,
    "taille_pct": null,
-   "invalidation": "Cassure cloturee sous le stop a 57,70 EUR."
+   "invalidation": null
   }
  ],
  "signaux_ecartes": [],
  "appliques": [],
  "rejetes": [],
  "fluxEnEchec": [
-  "HTTP 429 sur https://news.google.com/rss/search?q=%22Sanofi%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+  "HTTP 429 sur https://news.google.com/rss/search?q=%22Euronext%22%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
  ],
  "meriques": {
   "ageJours": 108,
-  "nbPassages": 274,
+  "nbPassages": 275,
   "equity": 10218.6,
   "perfPct": 2.19,
   "cacPerfPct": 3.2,
